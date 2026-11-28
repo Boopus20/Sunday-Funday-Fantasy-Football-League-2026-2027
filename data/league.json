@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-28T20:58:41.456767+00:00"
+    "updatedAt": "2026-11-28T21:56:39.072335+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-11-28T20:58:41.456781+00:00",
+  "updatedAt": "2026-11-28T21:56:39.072355+00:00",
   "currentWeek": 12,
   "completedMatchups": 55,
   "completedWeeks": 11,
@@ -2278,7 +2278,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 95,
+      "transactionRecordCount": 97,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 202
     },
@@ -5259,30 +5259,6 @@
         ]
       },
       {
-        "id": "b6c72fae-6bba-47d3-8cb8-4bf46b80aaa0",
-        "type": "WAIVER",
-        "status": "FAILED_INVALIDPLAYERSOURCE",
-        "executionDate": null,
-        "processDate": 1795596392963,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 5081397,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 2,
-            "playerName": null
-          },
-          {
-            "playerId": 4686728,
-            "type": "DROP",
-            "fromTeamId": 2,
-            "toTeamId": 0,
-            "playerName": "Gunnar Helm"
-          }
-        ]
-      },
-      {
         "id": "dad6c86a-953c-4afd-ae0c-de1669dabe6b",
         "type": "WAIVER",
         "status": "FAILED_PLAYERALREADYDROPPED",
@@ -5303,6 +5279,30 @@
             "fromTeamId": 7,
             "toTeamId": 0,
             "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "b6c72fae-6bba-47d3-8cb8-4bf46b80aaa0",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1795596392963,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 5081397,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 2,
+            "playerName": null
+          },
+          {
+            "playerId": 4686728,
+            "type": "DROP",
+            "fromTeamId": 2,
+            "toTeamId": 0,
+            "playerName": "Gunnar Helm"
           }
         ]
       },
@@ -5365,30 +5365,6 @@
         ]
       },
       {
-        "id": "484c4a2b-dc3d-4a26-96f3-6a30533efd95",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1795596392917,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16028,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 7,
-            "playerName": "Commanders D/ST"
-          },
-          {
-            "playerId": 4683062,
-            "type": "DROP",
-            "fromTeamId": 7,
-            "toTeamId": 0,
-            "playerName": null
-          }
-        ]
-      },
-      {
         "id": "76aa93ce-24bc-4534-aa1c-46b1dcd11c3c",
         "type": "WAIVER",
         "status": "EXECUTED",
@@ -5407,6 +5383,30 @@
             "playerId": 4600981,
             "type": "DROP",
             "fromTeamId": 3,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "484c4a2b-dc3d-4a26-96f3-6a30533efd95",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1795596392917,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16028,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 7,
+            "playerName": "Commanders D/ST"
+          },
+          {
+            "playerId": 4683062,
+            "type": "DROP",
+            "fromTeamId": 7,
             "toTeamId": 0,
             "playerName": null
           }
@@ -5509,30 +5509,6 @@
         ]
       },
       {
-        "id": "c62af3dc-b7ff-4db0-ae9d-4e58734f7f18",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16017,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 9,
-            "playerName": "Patriots D/ST"
-          },
-          {
-            "playerId": -16012,
-            "type": "DROP",
-            "fromTeamId": 9,
-            "toTeamId": 0,
-            "playerName": "Chiefs D/ST"
-          }
-        ]
-      },
-      {
         "id": "c2947422-d86a-416a-a5ef-303193702d99",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -5577,6 +5553,54 @@
             "fromTeamId": 4,
             "toTeamId": 0,
             "playerName": "Cam Ward"
+          }
+        ]
+      },
+      {
+        "id": "79bafa67-5684-4b00-ab0a-48cc8e39b66b",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4427095,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 9,
+            "playerName": "DeMario Douglas"
+          },
+          {
+            "playerId": 3046439,
+            "type": "DROP",
+            "fromTeamId": 9,
+            "toTeamId": 0,
+            "playerName": "Hunter Henry"
+          }
+        ]
+      },
+      {
+        "id": "c62af3dc-b7ff-4db0-ae9d-4e58734f7f18",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16017,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 9,
+            "playerName": "Patriots D/ST"
+          },
+          {
+            "playerId": -16012,
+            "type": "DROP",
+            "fromTeamId": 9,
+            "toTeamId": 0,
+            "playerName": "Chiefs D/ST"
           }
         ]
       },
@@ -15644,14 +15668,6 @@
     },
     {
       "teamId": 5,
-      "playerId": 4047646,
-      "playerName": "A.J. Brown",
-      "lineupSlotId": 20,
-      "acquisitionType": "DRAFT",
-      "acquisitionDate": 1785183614122
-    },
-    {
-      "teamId": 5,
       "playerId": 4361307,
       "playerName": "Trey McBride",
       "lineupSlotId": 6,
@@ -16268,14 +16284,6 @@
     },
     {
       "teamId": 9,
-      "playerId": 3046439,
-      "playerName": "Hunter Henry",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1794664859653
-    },
-    {
-      "teamId": 9,
       "playerId": 4429795,
       "playerName": "Jahmyr Gibbs",
       "lineupSlotId": 2,
@@ -16289,6 +16297,14 @@
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795736550821
+    },
+    {
+      "teamId": 9,
+      "playerId": 4427095,
+      "playerName": "DeMario Douglas",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1795900890824
     },
     {
       "teamId": 10,
