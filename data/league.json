@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-29T13:13:58.195962+00:00"
+    "updatedAt": "2026-11-29T14:16:37.350229+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-11-29T13:13:58.195980+00:00",
+  "updatedAt": "2026-11-29T14:16:37.350251+00:00",
   "currentWeek": 12,
   "completedMatchups": 55,
   "completedWeeks": 11,
@@ -2278,7 +2278,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 99,
+      "transactionRecordCount": 100,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 202
     },
@@ -5502,6 +5502,23 @@
         ]
       },
       {
+        "id": "29ea6150-2c56-4cc1-b6ec-1b9e6cf7083e",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4429086,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Michael Mayer"
+          }
+        ]
+      },
+      {
         "id": "71c4e152-4674-474e-8212-eeacd0e4db51",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -5538,7 +5555,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 1,
-            "playerName": null
+            "playerName": "Michael Mayer"
           },
           {
             "playerId": 5081397,
@@ -5689,7 +5706,7 @@
             "type": "DROP",
             "fromTeamId": 1,
             "toTeamId": 0,
-            "playerName": null
+            "playerName": "Michael Mayer"
           }
         ]
       }
@@ -16450,6 +16467,14 @@
       "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
+    },
+    {
+      "teamId": 10,
+      "playerId": 4429086,
+      "playerName": "Michael Mayer",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1795960756919
     }
   ],
   "currentRosterAsOfWeek": 12
