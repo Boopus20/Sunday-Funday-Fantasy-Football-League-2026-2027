@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-29T11:58:08.520797+00:00"
+    "updatedAt": "2026-11-29T13:13:58.195962+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-11-29T11:58:08.520819+00:00",
+  "updatedAt": "2026-11-29T13:13:58.195980+00:00",
   "currentWeek": 12,
   "completedMatchups": 55,
   "completedWeeks": 11,
@@ -2278,7 +2278,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 98,
+      "transactionRecordCount": 99,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 202
     },
@@ -15335,7 +15335,7 @@
       "teamId": 2,
       "playerId": 4361741,
       "playerName": "Brock Purdy",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -15399,7 +15399,7 @@
       "teamId": 2,
       "playerId": 15864,
       "playerName": "Geno Smith",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795700315718
     },
