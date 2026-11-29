@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-29T07:27:33.794028+00:00"
+    "updatedAt": "2026-11-29T09:01:47.203311+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-11-29T07:27:33.794048+00:00",
+  "updatedAt": "2026-11-29T09:01:47.203333+00:00",
   "currentWeek": 12,
   "completedMatchups": 55,
   "completedWeeks": 11,
@@ -2278,7 +2278,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 97,
+      "transactionRecordCount": 98,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 202
     },
@@ -5170,6 +5170,23 @@
     ],
     "transactions": [
       {
+        "id": "edc6a28f-079e-46a1-b088-cd8b0a7b2277",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1795939452451,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 5081397,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Dylan Sampson"
+          }
+        ]
+      },
+      {
         "id": "86fa856f-121c-4fe6-8b72-a19d60f5651d",
         "type": "WAIVER",
         "status": "FAILED_ROSTERLIMIT",
@@ -5295,7 +5312,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 2,
-            "playerName": null
+            "playerName": "Dylan Sampson"
           },
           {
             "playerId": 4686728,
@@ -5319,7 +5336,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 1,
-            "playerName": null
+            "playerName": "Dylan Sampson"
           }
         ]
       },
@@ -5528,7 +5545,7 @@
             "type": "DROP",
             "fromTeamId": 1,
             "toTeamId": 0,
-            "playerName": null
+            "playerName": "Dylan Sampson"
           }
         ]
       },
@@ -15777,6 +15794,14 @@
       "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795675597301
+    },
+    {
+      "teamId": 5,
+      "playerId": 5081397,
+      "playerName": "Dylan Sampson",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1795939452451
     },
     {
       "teamId": 6,
