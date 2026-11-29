@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-29T15:56:44.046917+00:00"
+    "updatedAt": "2026-11-29T16:47:22.642648+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-11-29T15:56:44.046941+00:00",
+  "updatedAt": "2026-11-29T16:47:22.642673+00:00",
   "currentWeek": 12,
   "completedMatchups": 55,
   "completedWeeks": 11,
@@ -2278,7 +2278,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 101,
+      "transactionRecordCount": 102,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 202
     },
@@ -15576,7 +15576,7 @@
       "teamId": 4,
       "playerId": 4880281,
       "playerName": "Jordyn Tyson",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183615037
     },
@@ -15616,7 +15616,7 @@
       "teamId": 4,
       "playerId": 4239993,
       "playerName": "Tee Higgins",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790358422476
     },
