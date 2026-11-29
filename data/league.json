@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-29T17:56:11.198886+00:00"
+    "updatedAt": "2026-11-29T18:29:04.360294+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-11-29T17:56:11.198910+00:00",
+  "updatedAt": "2026-11-29T18:29:04.360314+00:00",
   "currentWeek": 12,
   "completedMatchups": 55,
   "completedWeeks": 11,
@@ -2278,7 +2278,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 102,
+      "transactionRecordCount": 103,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 202
     },
@@ -16360,7 +16360,7 @@
       "teamId": 10,
       "playerId": 4432665,
       "playerName": "Brock Bowers",
-      "lineupSlotId": 6,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619129
     },
@@ -16472,7 +16472,7 @@
       "teamId": 10,
       "playerId": 4429086,
       "playerName": "Michael Mayer",
-      "lineupSlotId": 20,
+      "lineupSlotId": 6,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795960756919
     }
