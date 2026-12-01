@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T18:10:42.526193+00:00"
+    "updatedAt": "2026-12-01T20:16:17.715946+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-01T18:10:42.526216+00:00",
+  "updatedAt": "2026-12-01T20:16:17.715968+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 12,
+      "transactionRecordCount": 16,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -15715,7 +15715,7 @@
       "teamId": 2,
       "playerId": 3117251,
       "playerName": "Christian McCaffrey",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -15723,7 +15723,7 @@
       "teamId": 2,
       "playerId": 3929630,
       "playerName": "Saquon Barkley",
-      "lineupSlotId": 2,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -15731,7 +15731,7 @@
       "teamId": 2,
       "playerId": 4428331,
       "playerName": "Rashee Rice",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -15747,7 +15747,7 @@
       "teamId": 2,
       "playerId": 4429615,
       "playerName": "Zay Flowers",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -15779,7 +15779,7 @@
       "teamId": 2,
       "playerId": 4361741,
       "playerName": "Brock Purdy",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -15827,7 +15827,7 @@
       "teamId": 2,
       "playerId": -16027,
       "playerName": "Buccaneers D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795194372784
     },
@@ -15835,7 +15835,7 @@
       "teamId": 2,
       "playerId": -16019,
       "playerName": "Giants D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795596392917
     },
@@ -15843,7 +15843,7 @@
       "teamId": 2,
       "playerId": 15864,
       "playerName": "Geno Smith",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795700315718
     },
