@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T09:55:42.081724+00:00"
+    "updatedAt": "2026-12-01T12:27:24.244053+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-01T09:55:42.081746+00:00",
+  "updatedAt": "2026-12-01T12:27:24.244076+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2118,9 +2118,11 @@
         12
       ],
       "weeksWithPartialRosters": [],
-      "errors": [],
+      "errors": [
+        "ESPN rejected all three paginated transaction filter variants"
+      ],
       "draftAvailable": true,
-      "transactionsAvailable": false,
+      "transactionsAvailable": true,
       "sampleScoreFields": {},
       "playersWithScores": 1080,
       "playersMissingScores": 0,
@@ -2336,11 +2338,21 @@
         {
           "filterVariant": 0,
           "offset": 0,
-          "count": 0
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 1,
+          "offset": 0,
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 2,
+          "offset": 0,
+          "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 0,
-      "transactionHistoryComplete": true,
+      "transactionRecordCount": 1,
+      "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
     "lineupIQ": [
@@ -16463,7 +16475,7 @@
       "teamId": 7,
       "playerId": 4685702,
       "playerName": "Quinshon Judkins",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
@@ -16471,7 +16483,7 @@
       "teamId": 7,
       "playerId": 2976212,
       "playerName": "Stefon Diggs",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
