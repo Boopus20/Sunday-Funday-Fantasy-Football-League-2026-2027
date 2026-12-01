@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T12:41:24.509055+00:00"
+    "updatedAt": "2026-12-01T15:27:25.396775+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-01T12:41:24.509084+00:00",
+  "updatedAt": "2026-12-01T15:27:25.396796+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 1,
+      "transactionRecordCount": 11,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -15667,7 +15667,7 @@
       "teamId": 1,
       "playerId": 14880,
       "playerName": "Kirk Cousins",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1794990187840
     },
@@ -15705,27 +15705,11 @@
     },
     {
       "teamId": 1,
-      "playerId": 3122840,
-      "playerName": "Deshaun Watson",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795596392916
-    },
-    {
-      "teamId": 1,
       "playerId": 4871023,
       "playerName": "Carnell Tate",
       "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795809086225
-    },
-    {
-      "teamId": 1,
-      "playerId": 4432773,
-      "playerName": "Brian Thomas Jr.",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795811716795
     },
     {
       "teamId": 2,
@@ -16019,7 +16003,7 @@
       "teamId": 4,
       "playerId": 4880281,
       "playerName": "Jordyn Tyson",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183615037
     },
@@ -16059,7 +16043,7 @@
       "teamId": 4,
       "playerId": 4239993,
       "playerName": "Tee Higgins",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790358422476
     },
@@ -16083,7 +16067,7 @@
       "teamId": 4,
       "playerId": 4035538,
       "playerName": "David Montgomery",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1794148971959
     },
@@ -16091,7 +16075,7 @@
       "teamId": 4,
       "playerId": 4036378,
       "playerName": "Jordan Love",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1794148971959
     },
@@ -16099,7 +16083,7 @@
       "teamId": 4,
       "playerId": 4430737,
       "playerName": "Kyren Williams",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1794148971959
     },
@@ -16123,7 +16107,7 @@
       "teamId": 4,
       "playerId": 4433970,
       "playerName": "J.J. McCarthy",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795657842637
     },
@@ -16499,7 +16483,7 @@
       "teamId": 7,
       "playerId": -16002,
       "playerName": "Bills D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1794474702444
     },
@@ -16531,7 +16515,7 @@
       "teamId": 7,
       "playerId": -16028,
       "playerName": "Commanders D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795596392918
     },
@@ -16803,7 +16787,7 @@
       "teamId": 10,
       "playerId": 4432665,
       "playerName": "Brock Bowers",
-      "lineupSlotId": 6,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619129
     },
@@ -16910,14 +16894,6 @@
       "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
-    },
-    {
-      "teamId": 10,
-      "playerId": 4429086,
-      "playerName": "Michael Mayer",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795960756919
     }
   ],
   "currentRosterAsOfWeek": 13
