@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T20:16:17.715946+00:00"
+    "updatedAt": "2026-12-01T22:08:32.481607+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-01T20:16:17.715968+00:00",
+  "updatedAt": "2026-12-01T22:08:32.481635+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 16,
+      "transactionRecordCount": 17,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -15899,7 +15899,7 @@
       "teamId": 3,
       "playerId": 3916433,
       "playerName": "Jakobi Meyers",
-      "lineupSlotId": 4,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -15939,7 +15939,7 @@
       "teamId": 3,
       "playerId": 4685472,
       "playerName": "Tetairoa McMillan",
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
