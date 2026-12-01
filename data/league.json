@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T15:27:25.396775+00:00"
+    "updatedAt": "2026-12-01T18:10:42.526193+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-01T15:27:25.396796+00:00",
+  "updatedAt": "2026-12-01T18:10:42.526216+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 11,
+      "transactionRecordCount": 12,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -16419,7 +16419,7 @@
       "teamId": 7,
       "playerId": 4431611,
       "playerName": "Caleb Williams",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -16427,7 +16427,7 @@
       "teamId": 7,
       "playerId": 3139477,
       "playerName": "Patrick Mahomes",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
