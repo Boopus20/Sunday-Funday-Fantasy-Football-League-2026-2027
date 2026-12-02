@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-02T02:26:26.811283+00:00"
+    "updatedAt": "2026-12-02T05:20:08.432497+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-02T02:26:26.811302+00:00",
+  "updatedAt": "2026-12-02T05:20:08.432518+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 17,
+      "transactionRecordCount": 21,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -16163,7 +16163,7 @@
       "teamId": 5,
       "playerId": 4426385,
       "playerName": "Zach Charbonnet",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
       "acquisitionDate": 1791120862814
     },
@@ -16235,7 +16235,7 @@
       "teamId": 5,
       "playerId": 4239996,
       "playerName": "Travis Etienne Jr.",
-      "lineupSlotId": 2,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795675597301
     },
