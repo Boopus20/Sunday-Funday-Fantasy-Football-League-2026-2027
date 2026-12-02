@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-02T11:26:50.987954+00:00"
+    "updatedAt": "2026-12-02T14:25:53.255437+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-02T11:26:50.987976+00:00",
+  "updatedAt": "2026-12-02T14:25:53.255457+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 33,
+      "transactionRecordCount": 42,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5457,7 +5457,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 1,
-            "playerName": null
+            "playerName": "Malachi Fields"
           }
         ]
       },
@@ -5588,6 +5588,64 @@
             "fromTeamId": 4,
             "toTeamId": 0,
             "playerName": "Chargers D/ST"
+          }
+        ]
+      },
+      {
+        "id": "e25834ea-71ee-4bba-8da7-6091c6f37e38",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4576297,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "AJ Barner"
+          }
+        ]
+      },
+      {
+        "id": "d6248622-b205-40b1-9cb4-2cd374d8f987",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16009,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Packers D/ST"
+          }
+        ]
+      },
+      {
+        "id": "e62339ea-a3e6-42fb-885a-71334446ae49",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4682648,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Malachi Fields"
+          },
+          {
+            "playerId": 4360248,
+            "type": "DROP",
+            "fromTeamId": 1,
+            "toTeamId": 0,
+            "playerName": "Kyle Pitts Sr."
           }
         ]
       }
@@ -15889,14 +15947,6 @@
     },
     {
       "teamId": 1,
-      "playerId": 4360248,
-      "playerName": "Kyle Pitts Sr.",
-      "lineupSlotId": 20,
-      "acquisitionType": "TRADE",
-      "acquisitionDate": 1792642500622
-    },
-    {
-      "teamId": 1,
       "playerId": 4038815,
       "playerName": "Rico Dowdle",
       "lineupSlotId": 20,
@@ -15907,7 +15957,7 @@
       "teamId": 1,
       "playerId": 14880,
       "playerName": "Kirk Cousins",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1794990187840
     },
@@ -15955,7 +16005,7 @@
       "teamId": 1,
       "playerId": 4688380,
       "playerName": "Cam Ward",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082203
     },
@@ -15966,6 +16016,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082205
+    },
+    {
+      "teamId": 1,
+      "playerId": 4682648,
+      "playerName": "Malachi Fields",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796215910825
     },
     {
       "teamId": 2,
@@ -16531,7 +16589,7 @@
       "teamId": 6,
       "playerId": 4567750,
       "playerName": "Emeka Egbuka",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183613422
     },
@@ -16539,7 +16597,7 @@
       "teamId": 6,
       "playerId": 4696981,
       "playerName": "Cam Skattebo",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183613422
     },
@@ -16619,7 +16677,7 @@
       "teamId": 6,
       "playerId": 4373626,
       "playerName": "Tyler Allgeier",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
       "acquisitionDate": 1791394569002
     },
@@ -16635,7 +16693,7 @@
       "teamId": 6,
       "playerId": 4242335,
       "playerName": "Jonathan Taylor",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795809086225
     },
@@ -17105,14 +17163,6 @@
     },
     {
       "teamId": 10,
-      "playerId": -16030,
-      "playerName": "Jaguars D/ST",
-      "lineupSlotId": 16,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1793173944115
-    },
-    {
-      "teamId": 10,
       "playerId": 3917232,
       "playerName": "Tyler Bass",
       "lineupSlotId": 17,
@@ -17150,6 +17200,22 @@
       "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
+    },
+    {
+      "teamId": 10,
+      "playerId": -16009,
+      "playerName": "Packers D/ST",
+      "lineupSlotId": 16,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796216271767
+    },
+    {
+      "teamId": 10,
+      "playerId": 4576297,
+      "playerName": "AJ Barner",
+      "lineupSlotId": 6,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796216358255
     }
   ],
   "currentRosterAsOfWeek": 13
