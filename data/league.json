@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-02T14:25:53.255437+00:00"
+    "updatedAt": "2026-12-02T17:13:12.503662+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-02T14:25:53.255457+00:00",
+  "updatedAt": "2026-12-02T17:13:12.503683+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 42,
+      "transactionRecordCount": 45,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -16181,7 +16181,7 @@
       "teamId": 3,
       "playerId": 4047365,
       "playerName": "Josh Jacobs",
-      "lineupSlotId": 21,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -16213,7 +16213,7 @@
       "teamId": 3,
       "playerId": 3916433,
       "playerName": "Jakobi Meyers",
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -16253,7 +16253,7 @@
       "teamId": 3,
       "playerId": 4685472,
       "playerName": "Tetairoa McMillan",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -16272,14 +16272,6 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1793780071074
-    },
-    {
-      "teamId": 3,
-      "playerId": 4686422,
-      "playerName": "Xavier Hutchinson",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1794990187803
     },
     {
       "teamId": 3,
