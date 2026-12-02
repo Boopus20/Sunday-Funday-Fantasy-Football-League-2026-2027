@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-02T05:20:08.432497+00:00"
+    "updatedAt": "2026-12-02T08:40:49.556842+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-02T05:20:08.432518+00:00",
+  "updatedAt": "2026-12-02T08:40:49.556867+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 21,
+      "transactionRecordCount": 33,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5351,7 +5351,247 @@
         "playerName": "Chase McLaughlin"
       }
     ],
-    "transactions": [],
+    "transactions": [
+      {
+        "id": "25d90e66-8c4c-4d36-b330-1f0e2f2a2525",
+        "type": "WAIVER",
+        "status": "FAILED_ROSTERLIMIT",
+        "executionDate": null,
+        "processDate": 1796200082206,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16004,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Bengals D/ST"
+          }
+        ]
+      },
+      {
+        "id": "cb16d1c9-f945-427a-b0ff-e600deb9b6ef",
+        "type": "WAIVER",
+        "status": "FAILED_ROSTERLIMIT",
+        "executionDate": null,
+        "processDate": 1796200082205,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16009,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Packers D/ST"
+          }
+        ]
+      },
+      {
+        "id": "ec3b31e1-700c-4297-9cb3-f48bd177e502",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796200082205,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3912547,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Sam Darnold"
+          },
+          {
+            "playerId": 4360689,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Tyler Shough"
+          }
+        ]
+      },
+      {
+        "id": "d7369003-7ed2-41ac-ab9d-2e89eed4174b",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1796200082205,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16021,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Eagles D/ST"
+          }
+        ]
+      },
+      {
+        "id": "eba05a16-85eb-449b-a752-cea25d97dc48",
+        "type": "WAIVER",
+        "status": "FAILED_ROSTERLIMIT",
+        "executionDate": null,
+        "processDate": 1796200082205,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 5220680,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "e47f1dbb-abc3-49ae-9997-1fd896e2498c",
+        "type": "WAIVER",
+        "status": "FAILED_ROSTERLIMIT",
+        "executionDate": null,
+        "processDate": 1796200082205,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4682648,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "76811ef2-ea15-42af-a6e2-bbd92233be1d",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796200082204,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4367209,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 3,
+            "playerName": "Greg Dulcich"
+          },
+          {
+            "playerId": 4879194,
+            "type": "DROP",
+            "fromTeamId": 3,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "96765f57-10e3-4cff-bc16-b8ededdbba73",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796200082204,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16012,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 9,
+            "playerName": "Chiefs D/ST"
+          },
+          {
+            "playerId": -16017,
+            "type": "DROP",
+            "fromTeamId": 9,
+            "toTeamId": 0,
+            "playerName": "Patriots D/ST"
+          }
+        ]
+      },
+      {
+        "id": "4d27aef5-fba4-4e6d-8727-5c4da385d5b0",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796200082204,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4360698,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Joe Milton III"
+          }
+        ]
+      },
+      {
+        "id": "a79382d5-12e7-4bf1-973c-32807ab780bb",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796200082203,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3116389,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Samaje Perine"
+          },
+          {
+            "playerId": 5081397,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "fdc57143-c896-470e-bdc9-a1ea85e6e8eb",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796200082203,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4688380,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Cam Ward"
+          }
+        ]
+      },
+      {
+        "id": "7eabbe1b-101d-491a-8f6c-ad1ce118d80f",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796200082202,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16021,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 4,
+            "playerName": "Eagles D/ST"
+          },
+          {
+            "playerId": -16024,
+            "type": "DROP",
+            "fromTeamId": 4,
+            "toTeamId": 0,
+            "playerName": "Chargers D/ST"
+          }
+        ]
+      }
+    ],
     "weeklyPositions": [
       {
         "teamId": 1,
@@ -15712,6 +15952,22 @@
       "acquisitionDate": 1795809086225
     },
     {
+      "teamId": 1,
+      "playerId": 4688380,
+      "playerName": "Cam Ward",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796200082203
+    },
+    {
+      "teamId": 1,
+      "playerId": 4360698,
+      "playerName": "Joe Milton III",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796200082205
+    },
+    {
       "teamId": 2,
       "playerId": 3117251,
       "playerName": "Christian McCaffrey",
@@ -15977,11 +16233,11 @@
     },
     {
       "teamId": 3,
-      "playerId": 4879194,
-      "playerName": "Josh Cameron",
+      "playerId": 4367209,
+      "playerName": "Greg Dulcich",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1795804070716
+      "acquisitionDate": 1796200082204
     },
     {
       "teamId": 4,
@@ -16113,11 +16369,11 @@
     },
     {
       "teamId": 4,
-      "playerId": -16024,
-      "playerName": "Chargers D/ST",
+      "playerId": -16021,
+      "playerName": "Eagles D/ST",
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1795716306442
+      "acquisitionDate": 1796200082203
     },
     {
       "teamId": 5,
@@ -16150,14 +16406,6 @@
       "lineupSlotId": 0,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183614122
-    },
-    {
-      "teamId": 5,
-      "playerId": 4360689,
-      "playerName": "Tyler Shough",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1790149531422
     },
     {
       "teamId": 5,
@@ -16241,11 +16489,19 @@
     },
     {
       "teamId": 5,
-      "playerId": 5081397,
-      "playerName": "Dylan Sampson",
+      "playerId": 3116389,
+      "playerName": "Samaje Perine",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1795939452451
+      "acquisitionDate": 1796200082204
+    },
+    {
+      "teamId": 5,
+      "playerId": 3912547,
+      "playerName": "Sam Darnold",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796200082205
     },
     {
       "teamId": 6,
@@ -16761,19 +17017,19 @@
     },
     {
       "teamId": 9,
-      "playerId": -16017,
-      "playerName": "Patriots D/ST",
-      "lineupSlotId": 16,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795736550821
-    },
-    {
-      "teamId": 9,
       "playerId": 4427095,
       "playerName": "DeMario Douglas",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795900890824
+    },
+    {
+      "teamId": 9,
+      "playerId": -16012,
+      "playerName": "Chiefs D/ST",
+      "lineupSlotId": 16,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796200082204
     },
     {
       "teamId": 10,
