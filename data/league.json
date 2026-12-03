@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-03T19:57:11.399735+00:00"
+    "updatedAt": "2026-12-03T21:13:45.168921+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-03T19:57:11.399754+00:00",
+  "updatedAt": "2026-12-03T21:13:45.168945+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 52,
+      "transactionRecordCount": 54,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -16277,7 +16277,7 @@
       "teamId": 3,
       "playerId": 4047365,
       "playerName": "Josh Jacobs",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -16309,7 +16309,7 @@
       "teamId": 3,
       "playerId": 3916433,
       "playerName": "Jakobi Meyers",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -16349,7 +16349,7 @@
       "teamId": 3,
       "playerId": 4685472,
       "playerName": "Tetairoa McMillan",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -16373,7 +16373,7 @@
       "teamId": 3,
       "playerId": 4362619,
       "playerName": "Chris Rodriguez Jr.",
-      "lineupSlotId": 2,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795596392917
     },
