@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-03T08:46:13.647951+00:00"
+    "updatedAt": "2026-12-03T11:33:48.339715+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-03T08:46:13.647973+00:00",
+  "updatedAt": "2026-12-03T11:33:48.339747+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 47,
+      "transactionRecordCount": 48,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5353,6 +5353,30 @@
     ],
     "transactions": [
       {
+        "id": "0c7a5f1f-ea58-45a6-ad04-442720806bcd",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796288843024,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4879194,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 2,
+            "playerName": "Josh Cameron"
+          },
+          {
+            "playerId": -16019,
+            "type": "DROP",
+            "fromTeamId": 2,
+            "toTeamId": 0,
+            "playerName": "Giants D/ST"
+          }
+        ]
+      },
+      {
         "id": "25d90e66-8c4c-4d36-b330-1f0e2f2a2525",
         "type": "WAIVER",
         "status": "FAILED_ROSTERLIMIT",
@@ -5481,7 +5505,7 @@
             "type": "DROP",
             "fromTeamId": 3,
             "toTeamId": 0,
-            "playerName": null
+            "playerName": "Josh Cameron"
           }
         ]
       },
@@ -16195,19 +16219,19 @@
     },
     {
       "teamId": 2,
-      "playerId": -16019,
-      "playerName": "Giants D/ST",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795596392917
-    },
-    {
-      "teamId": 2,
       "playerId": 4426338,
       "playerName": "Bo Nix",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796256455368
+    },
+    {
+      "teamId": 2,
+      "playerId": 4879194,
+      "playerName": "Josh Cameron",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796288843025
     },
     {
       "teamId": 3,
