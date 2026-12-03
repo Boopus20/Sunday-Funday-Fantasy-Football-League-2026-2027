@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-03T11:33:48.339715+00:00"
+    "updatedAt": "2026-12-03T14:28:19.220878+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-03T11:33:48.339747+00:00",
+  "updatedAt": "2026-12-03T14:28:19.220902+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 48,
+      "transactionRecordCount": 49,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5394,23 +5394,6 @@
         ]
       },
       {
-        "id": "cb16d1c9-f945-427a-b0ff-e600deb9b6ef",
-        "type": "WAIVER",
-        "status": "FAILED_ROSTERLIMIT",
-        "executionDate": null,
-        "processDate": 1796200082205,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16009,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Packers D/ST"
-          }
-        ]
-      },
-      {
         "id": "ec3b31e1-700c-4297-9cb3-f48bd177e502",
         "type": "WAIVER",
         "status": "EXECUTED",
@@ -5431,6 +5414,23 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": "Tyler Shough"
+          }
+        ]
+      },
+      {
+        "id": "cb16d1c9-f945-427a-b0ff-e600deb9b6ef",
+        "type": "WAIVER",
+        "status": "FAILED_ROSTERLIMIT",
+        "executionDate": null,
+        "processDate": 1796200082205,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16009,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Packers D/ST"
           }
         ]
       },
@@ -5551,6 +5551,23 @@
         ]
       },
       {
+        "id": "fdc57143-c896-470e-bdc9-a1ea85e6e8eb",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796200082203,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4688380,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Cam Ward"
+          }
+        ]
+      },
+      {
         "id": "a79382d5-12e7-4bf1-973c-32807ab780bb",
         "type": "WAIVER",
         "status": "EXECUTED",
@@ -5571,23 +5588,6 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": null
-          }
-        ]
-      },
-      {
-        "id": "fdc57143-c896-470e-bdc9-a1ea85e6e8eb",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796200082203,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4688380,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Cam Ward"
           }
         ]
       },
@@ -5657,23 +5657,6 @@
         ]
       },
       {
-        "id": "d6248622-b205-40b1-9cb4-2cd374d8f987",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16009,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 10,
-            "playerName": "Packers D/ST"
-          }
-        ]
-      },
-      {
         "id": "e62339ea-a3e6-42fb-885a-71334446ae49",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -5694,6 +5677,47 @@
             "fromTeamId": 1,
             "toTeamId": 0,
             "playerName": "Kyle Pitts Sr."
+          }
+        ]
+      },
+      {
+        "id": "a583657c-b483-43ae-8d48-4d001f05c0c1",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 2985659,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Wil Lutz"
+          },
+          {
+            "playerId": 4571557,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Spencer Shrader"
+          }
+        ]
+      },
+      {
+        "id": "d6248622-b205-40b1-9cb4-2cd374d8f987",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16009,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Packers D/ST"
           }
         ]
       },
@@ -16571,14 +16595,6 @@
     },
     {
       "teamId": 5,
-      "playerId": 4571557,
-      "playerName": "Spencer Shrader",
-      "lineupSlotId": 17,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1794386366369
-    },
-    {
-      "teamId": 5,
       "playerId": -16034,
       "playerName": "Texans D/ST",
       "lineupSlotId": 20,
@@ -16624,6 +16640,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082205
+    },
+    {
+      "teamId": 5,
+      "playerId": 2985659,
+      "playerName": "Wil Lutz",
+      "lineupSlotId": 17,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796303938978
     },
     {
       "teamId": 6,
