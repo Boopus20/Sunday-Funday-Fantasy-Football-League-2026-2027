@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-03T14:28:19.220878+00:00"
+    "updatedAt": "2026-12-03T17:13:54.401730+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-03T14:28:19.220902+00:00",
+  "updatedAt": "2026-12-03T17:13:54.401745+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 49,
+      "transactionRecordCount": 50,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -16845,7 +16845,7 @@
       "teamId": 7,
       "playerId": 4262921,
       "playerName": "Justin Jefferson",
-      "lineupSlotId": 4,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1792642500622
     },
@@ -16869,7 +16869,7 @@
       "teamId": 7,
       "playerId": 2976212,
       "playerName": "Stefon Diggs",
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
