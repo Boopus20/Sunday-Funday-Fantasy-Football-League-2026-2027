@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-03T21:54:02.807860+00:00"
+    "updatedAt": "2026-12-03T22:55:06.953375+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-03T21:54:02.807883+00:00",
+  "updatedAt": "2026-12-03T22:55:06.953396+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 56,
+      "transactionRecordCount": 58,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5653,6 +5653,30 @@
             "fromTeamId": 8,
             "toTeamId": 0,
             "playerName": "Rams D/ST"
+          }
+        ]
+      },
+      {
+        "id": "2ee97d8a-58b8-405c-adce-90e08851ae31",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3915411,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Ty Johnson"
+          },
+          {
+            "playerId": 14880,
+            "type": "DROP",
+            "fromTeamId": 1,
+            "toTeamId": 0,
+            "playerName": "Kirk Cousins"
           }
         ]
       },
@@ -16051,14 +16075,6 @@
     },
     {
       "teamId": 1,
-      "playerId": 14880,
-      "playerName": "Kirk Cousins",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1794990187840
-    },
-    {
-      "teamId": 1,
       "playerId": -16025,
       "playerName": "49ers D/ST",
       "lineupSlotId": 16,
@@ -16078,14 +16094,6 @@
       "playerId": 4361050,
       "playerName": "Isaiah Likely",
       "lineupSlotId": 6,
-      "acquisitionType": "TRADE",
-      "acquisitionDate": 1795559167615
-    },
-    {
-      "teamId": 1,
-      "playerId": 4362238,
-      "playerName": "Chase Brown",
-      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
     },
@@ -16120,6 +16128,22 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796215910825
+    },
+    {
+      "teamId": 1,
+      "playerId": 3915411,
+      "playerName": "Ty Johnson",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796335963327
+    },
+    {
+      "teamId": 1,
+      "playerId": 4569173,
+      "playerName": "Rhamondre Stevenson",
+      "lineupSlotId": 23,
+      "acquisitionType": "TRADE",
+      "acquisitionDate": 1796338156841
     },
     {
       "teamId": 2,
@@ -16291,14 +16315,6 @@
     },
     {
       "teamId": 3,
-      "playerId": 4569173,
-      "playerName": "Rhamondre Stevenson",
-      "lineupSlotId": 2,
-      "acquisitionType": "DRAFT",
-      "acquisitionDate": 1785183611589
-    },
-    {
-      "teamId": 3,
       "playerId": 4432620,
       "playerName": "Parker Washington",
       "lineupSlotId": 20,
@@ -16384,6 +16400,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082204
+    },
+    {
+      "teamId": 3,
+      "playerId": 4362238,
+      "playerName": "Chase Brown",
+      "lineupSlotId": 2,
+      "acquisitionType": "TRADE",
+      "acquisitionDate": 1796338156841
     },
     {
       "teamId": 4,
