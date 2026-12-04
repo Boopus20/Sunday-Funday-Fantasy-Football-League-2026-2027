@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-04T12:18:15.710398+00:00"
+    "updatedAt": "2026-12-04T14:30:13.939096+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-04T12:18:15.710425+00:00",
+  "updatedAt": "2026-12-04T14:30:13.939117+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 60,
+      "transactionRecordCount": 61,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5701,6 +5701,30 @@
             "fromTeamId": 1,
             "toTeamId": 0,
             "playerName": "Kirk Cousins"
+          }
+        ]
+      },
+      {
+        "id": "79ae92da-fe61-483e-8791-eb76b45c3ed0",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3050478,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Jake Elliott"
+          },
+          {
+            "playerId": 2985659,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Wil Lutz"
           }
         ]
       },
@@ -16683,11 +16707,11 @@
     },
     {
       "teamId": 5,
-      "playerId": 2985659,
-      "playerName": "Wil Lutz",
+      "playerId": 3050478,
+      "playerName": "Jake Elliott",
       "lineupSlotId": 17,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796303938978
+      "acquisitionDate": 1796389055048
     },
     {
       "teamId": 6,
