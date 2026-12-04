@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-03T23:44:54.397158+00:00"
+    "updatedAt": "2026-12-04T01:23:50.102835+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-03T23:44:54.397182+00:00",
+  "updatedAt": "2026-12-04T01:23:50.102856+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 58,
+      "transactionRecordCount": 59,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -16373,7 +16373,7 @@
       "teamId": 3,
       "playerId": 4430539,
       "playerName": "Brenton Strange",
-      "lineupSlotId": 6,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1793173944113
     },
@@ -16397,7 +16397,7 @@
       "teamId": 3,
       "playerId": 4367209,
       "playerName": "Greg Dulcich",
-      "lineupSlotId": 20,
+      "lineupSlotId": 6,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082204
     },
