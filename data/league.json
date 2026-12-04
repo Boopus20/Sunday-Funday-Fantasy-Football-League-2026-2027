@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-04T17:20:21.803489+00:00"
+    "updatedAt": "2026-12-04T19:21:22.265610+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-04T17:20:21.803511+00:00",
+  "updatedAt": "2026-12-04T19:21:22.265630+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 62,
+      "transactionRecordCount": 63,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5797,6 +5797,30 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": "Spencer Shrader"
+          }
+        ]
+      },
+      {
+        "id": "35223f51-16f4-433b-a9eb-433f4e6062e8",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16005,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Browns D/ST"
+          },
+          {
+            "playerId": 4597500,
+            "type": "DROP",
+            "fromTeamId": 10,
+            "toTeamId": 0,
+            "playerName": null
           }
         ]
       },
@@ -17363,14 +17387,6 @@
     },
     {
       "teamId": 10,
-      "playerId": 4597500,
-      "playerName": "Adonai Mitchell",
-      "lineupSlotId": 20,
-      "acquisitionType": "TRADE",
-      "acquisitionDate": 1795559167614
-    },
-    {
-      "teamId": 10,
       "playerId": 4595348,
       "playerName": "Malik Nabers",
       "lineupSlotId": 4,
@@ -17392,6 +17408,14 @@
       "lineupSlotId": 6,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796216358255
+    },
+    {
+      "teamId": 10,
+      "playerId": -16005,
+      "playerName": "Browns D/ST",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796408061204
     }
   ],
   "currentRosterAsOfWeek": 13
