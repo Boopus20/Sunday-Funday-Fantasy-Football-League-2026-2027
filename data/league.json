@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-04T16:15:10.772374+00:00"
+    "updatedAt": "2026-12-04T17:20:21.803489+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-04T16:15:10.772402+00:00",
+  "updatedAt": "2026-12-04T17:20:21.803511+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 61,
+      "transactionRecordCount": 62,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5701,6 +5701,30 @@
             "fromTeamId": 1,
             "toTeamId": 0,
             "playerName": "Kirk Cousins"
+          }
+        ]
+      },
+      {
+        "id": "eeb8b434-4b79-45ee-ada6-89374549ad45",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4040761,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 2,
+            "playerName": "Devin Singletary"
+          },
+          {
+            "playerId": 4696044,
+            "type": "DROP",
+            "fromTeamId": 2,
+            "toTeamId": 0,
+            "playerName": null
           }
         ]
       },
@@ -16299,14 +16323,6 @@
     },
     {
       "teamId": 2,
-      "playerId": 4696044,
-      "playerName": "Kaelon Black",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1793796399803
-    },
-    {
-      "teamId": 2,
       "playerId": -16027,
       "playerName": "Buccaneers D/ST",
       "lineupSlotId": 16,
@@ -16328,6 +16344,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796288843025
+    },
+    {
+      "teamId": 2,
+      "playerId": 4040761,
+      "playerName": "Devin Singletary",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796404186228
     },
     {
       "teamId": 3,
