@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-04T07:39:46.239349+00:00"
+    "updatedAt": "2026-12-04T09:26:00.501952+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-04T07:39:46.239374+00:00",
+  "updatedAt": "2026-12-04T09:26:00.501970+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 59,
+      "transactionRecordCount": 60,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5353,6 +5353,30 @@
     ],
     "transactions": [
       {
+        "id": "5935598d-0bbe-4279-8291-6c2b76abc06e",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796373528676,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4360248,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 3,
+            "playerName": "Kyle Pitts Sr."
+          },
+          {
+            "playerId": 4367209,
+            "type": "DROP",
+            "fromTeamId": 3,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
         "id": "0c7a5f1f-ea58-45a6-ad04-442720806bcd",
         "type": "WAIVER",
         "status": "EXECUTED",
@@ -5498,7 +5522,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 3,
-            "playerName": "Greg Dulcich"
+            "playerName": null
           },
           {
             "playerId": 4879194,
@@ -16395,19 +16419,19 @@
     },
     {
       "teamId": 3,
-      "playerId": 4367209,
-      "playerName": "Greg Dulcich",
-      "lineupSlotId": 6,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796200082204
-    },
-    {
-      "teamId": 3,
       "playerId": 4362238,
       "playerName": "Chase Brown",
       "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1796338156841
+    },
+    {
+      "teamId": 3,
+      "playerId": 4360248,
+      "playerName": "Kyle Pitts Sr.",
+      "lineupSlotId": 6,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796373528676
     },
     {
       "teamId": 4,
