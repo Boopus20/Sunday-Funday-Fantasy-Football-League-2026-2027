@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-04T21:01:40.909583+00:00"
+    "updatedAt": "2026-12-04T22:01:45.422725+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-04T21:01:40.909604+00:00",
+  "updatedAt": "2026-12-04T22:01:45.422746+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 63,
+      "transactionRecordCount": 65,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -16253,7 +16253,7 @@
       "teamId": 2,
       "playerId": 3929630,
       "playerName": "Saquon Barkley",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -16373,7 +16373,7 @@
       "teamId": 2,
       "playerId": 4040761,
       "playerName": "Devin Singletary",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796404186228
     },
@@ -16413,7 +16413,7 @@
       "teamId": 3,
       "playerId": 4432620,
       "playerName": "Parker Washington",
-      "lineupSlotId": 20,
+      "lineupSlotId": 21,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
