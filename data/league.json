@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-05T14:55:52.220258+00:00"
+    "updatedAt": "2026-12-05T22:19:09.257224+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-05T14:55:52.220281+00:00",
+  "updatedAt": "2026-12-05T22:19:09.257244+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 66,
+      "transactionRecordCount": 67,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -17333,7 +17333,7 @@
       "teamId": 10,
       "playerId": 4612826,
       "playerName": "Ladd McConkey",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -17413,7 +17413,7 @@
       "teamId": 10,
       "playerId": 4595348,
       "playerName": "Malik Nabers",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
     },
