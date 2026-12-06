@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-05T22:19:09.257224+00:00"
+    "updatedAt": "2026-12-06T03:57:25.488251+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-05T22:19:09.257244+00:00",
+  "updatedAt": "2026-12-06T03:57:25.488271+00:00",
   "currentWeek": 13,
   "completedMatchups": 60,
   "completedWeeks": 12,
@@ -2351,7 +2351,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 67,
+      "transactionRecordCount": 68,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 208
     },
@@ -5845,6 +5845,30 @@
             "fromTeamId": 10,
             "toTeamId": 0,
             "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "b83d168b-0097-4015-99b8-b711e958773f",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4241463,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Jerry Jeudy"
+          },
+          {
+            "playerId": 4685512,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": "Jadarian Price"
           }
         ]
       },
@@ -16827,14 +16851,6 @@
     },
     {
       "teamId": 6,
-      "playerId": 4685512,
-      "playerName": "Jadarian Price",
-      "lineupSlotId": 20,
-      "acquisitionType": "DRAFT",
-      "acquisitionDate": 1785183613422
-    },
-    {
-      "teamId": 6,
       "playerId": 3916148,
       "playerName": "Tony Pollard",
       "lineupSlotId": 2,
@@ -16920,6 +16936,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795809086225
+    },
+    {
+      "teamId": 6,
+      "playerId": 4241463,
+      "playerName": "Jerry Jeudy",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796515536271
     },
     {
       "teamId": 7,
