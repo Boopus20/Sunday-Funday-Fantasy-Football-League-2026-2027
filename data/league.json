@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-08T10:46:15.572591+00:00"
+    "updatedAt": "2026-12-08T16:44:00.745544+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-08T10:46:15.572613+00:00",
+  "updatedAt": "2026-12-08T16:44:00.745562+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2180,9 +2180,11 @@
         13
       ],
       "weeksWithPartialRosters": [],
-      "errors": [],
+      "errors": [
+        "ESPN rejected all three paginated transaction filter variants"
+      ],
       "draftAvailable": true,
-      "transactionsAvailable": false,
+      "transactionsAvailable": true,
       "sampleScoreFields": {},
       "playersWithScores": 1170,
       "playersMissingScores": 0,
@@ -2409,11 +2411,21 @@
         {
           "filterVariant": 0,
           "offset": 0,
-          "count": 0
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 1,
+          "offset": 0,
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 2,
+          "offset": 0,
+          "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 0,
-      "transactionHistoryComplete": true,
+      "transactionRecordCount": 18,
+      "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
     "lineupIQ": [
@@ -16637,14 +16649,6 @@
     },
     {
       "teamId": 1,
-      "playerId": 3915411,
-      "playerName": "Ty Johnson",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796335963327
-    },
-    {
-      "teamId": 1,
       "playerId": 4569173,
       "playerName": "Rhamondre Stevenson",
       "lineupSlotId": 2,
@@ -16663,7 +16667,7 @@
       "teamId": 2,
       "playerId": 3929630,
       "playerName": "Saquon Barkley",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -16679,7 +16683,7 @@
       "teamId": 2,
       "playerId": 4361579,
       "playerName": "Javonte Williams",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -16687,7 +16691,7 @@
       "teamId": 2,
       "playerId": 4429615,
       "playerName": "Zay Flowers",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -16743,7 +16747,7 @@
       "teamId": 2,
       "playerId": -16026,
       "playerName": "Seahawks D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -16759,7 +16763,7 @@
       "teamId": 2,
       "playerId": -16027,
       "playerName": "Buccaneers D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795194372784
     },
@@ -16783,7 +16787,7 @@
       "teamId": 2,
       "playerId": 4040761,
       "playerName": "Devin Singletary",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796404186228
     },
@@ -17231,7 +17235,7 @@
       "teamId": 6,
       "playerId": 4360310,
       "playerName": "Trevor Lawrence",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183613422
     },
@@ -17263,7 +17267,7 @@
       "teamId": 6,
       "playerId": 4685720,
       "playerName": "Bryce Young",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1789563587584
     },
@@ -17311,7 +17315,7 @@
       "teamId": 7,
       "playerId": 4374302,
       "playerName": "Amon-Ra St. Brown",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616249
     },
@@ -17327,7 +17331,7 @@
       "teamId": 7,
       "playerId": 4596448,
       "playerName": "Bucky Irving",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -17335,7 +17339,7 @@
       "teamId": 7,
       "playerId": 4432708,
       "playerName": "Marvin Harrison Jr.",
-      "lineupSlotId": 21,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -17343,7 +17347,7 @@
       "teamId": 7,
       "playerId": 4431611,
       "playerName": "Caleb Williams",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -17367,7 +17371,7 @@
       "teamId": 7,
       "playerId": 4262921,
       "playerName": "Justin Jefferson",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1792642500622
     },
@@ -17375,7 +17379,7 @@
       "teamId": 7,
       "playerId": 5083076,
       "playerName": "Harold Fannin Jr.",
-      "lineupSlotId": 6,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1792642500622
     },
@@ -17391,7 +17395,7 @@
       "teamId": 7,
       "playerId": 2976212,
       "playerName": "Stefon Diggs",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
@@ -17399,7 +17403,7 @@
       "teamId": 7,
       "playerId": 4689936,
       "playerName": "Jake Bates",
-      "lineupSlotId": 17,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1793803278625
     },
@@ -17407,7 +17411,7 @@
       "teamId": 7,
       "playerId": -16002,
       "playerName": "Bills D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1794474702444
     },
@@ -17434,14 +17438,6 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795121239654
-    },
-    {
-      "teamId": 7,
-      "playerId": -16028,
-      "playerName": "Commanders D/ST",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795596392918
     },
     {
       "teamId": 8,
@@ -17687,7 +17683,7 @@
       "teamId": 9,
       "playerId": -16012,
       "playerName": "Chiefs D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082204
     },
@@ -17695,7 +17691,7 @@
       "teamId": 9,
       "playerId": -16030,
       "playerName": "Jaguars D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796430880416
     },
@@ -17802,14 +17798,6 @@
       "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
-    },
-    {
-      "teamId": 10,
-      "playerId": -16009,
-      "playerName": "Packers D/ST",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796216271767
     },
     {
       "teamId": 10,
