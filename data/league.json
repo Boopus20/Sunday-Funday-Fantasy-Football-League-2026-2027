@@ -1,55 +1,55 @@
 {
   "live": {
-    "week": 13,
+    "week": 14,
     "games": [
       {
-        "week": 13,
-        "homeId": 5,
-        "awayId": 7,
-        "homeScore": null,
-        "awayScore": null,
-        "homeProjected": null,
-        "awayProjected": null,
-        "final": false,
-        "status": "awaiting_verified_live_scores"
-      },
-      {
-        "week": 13,
-        "homeId": 1,
-        "awayId": 6,
-        "homeScore": null,
-        "awayScore": null,
-        "homeProjected": null,
-        "awayProjected": null,
-        "final": false,
-        "status": "awaiting_verified_live_scores"
-      },
-      {
-        "week": 13,
-        "homeId": 2,
-        "awayId": 3,
-        "homeScore": null,
-        "awayScore": null,
-        "homeProjected": null,
-        "awayProjected": null,
-        "final": false,
-        "status": "awaiting_verified_live_scores"
-      },
-      {
-        "week": 13,
-        "homeId": 9,
-        "awayId": 4,
-        "homeScore": null,
-        "awayScore": null,
-        "homeProjected": null,
-        "awayProjected": null,
-        "final": false,
-        "status": "awaiting_verified_live_scores"
-      },
-      {
-        "week": 13,
-        "homeId": 8,
+        "week": 14,
+        "homeId": 4,
         "awayId": 10,
+        "homeScore": null,
+        "awayScore": null,
+        "homeProjected": null,
+        "awayProjected": null,
+        "final": false,
+        "status": "awaiting_verified_live_scores"
+      },
+      {
+        "week": 14,
+        "homeId": 5,
+        "awayId": 2,
+        "homeScore": null,
+        "awayScore": null,
+        "homeProjected": null,
+        "awayProjected": null,
+        "final": false,
+        "status": "awaiting_verified_live_scores"
+      },
+      {
+        "week": 14,
+        "homeId": 3,
+        "awayId": 9,
+        "homeScore": null,
+        "awayScore": null,
+        "homeProjected": null,
+        "awayProjected": null,
+        "final": false,
+        "status": "awaiting_verified_live_scores"
+      },
+      {
+        "week": 14,
+        "homeId": 7,
+        "awayId": 1,
+        "homeScore": null,
+        "awayScore": null,
+        "homeProjected": null,
+        "awayProjected": null,
+        "final": false,
+        "status": "awaiting_verified_live_scores"
+      },
+      {
+        "week": 14,
+        "homeId": 8,
+        "awayId": 6,
         "homeScore": null,
         "awayScore": null,
         "homeProjected": null,
@@ -133,28 +133,28 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-08T05:01:51.514210+00:00"
+    "updatedAt": "2026-12-08T10:46:15.572591+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-08T05:01:51.514232+00:00",
-  "currentWeek": 13,
-  "completedMatchups": 60,
-  "completedWeeks": 12,
+  "updatedAt": "2026-12-08T10:46:15.572613+00:00",
+  "currentWeek": 14,
+  "completedMatchups": 65,
+  "completedWeeks": 13,
   "teams": [
     {
       "id": 1,
       "name": "Luke Tates 49inch D",
       "shortName": "Luke Tates 49in",
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "pointsFor": 1385.64,
-      "pointsAgainst": 1640.44,
-      "allPlayWins": 39,
-      "allPlayLosses": 69,
+      "pointsFor": 1508.04,
+      "pointsAgainst": 1775.4,
+      "allPlayWins": 44,
+      "allPlayLosses": 73,
       "allPlayTies": 0,
-      "medianWins": 3,
+      "medianWins": 4,
       "medianLosses": 9,
       "medianTies": 0,
       "weeklyScores": [
@@ -229,32 +229,38 @@
           "points": 130.04,
           "opponentId": 9,
           "opponentPoints": 190.94
+        },
+        {
+          "week": 13,
+          "points": 122.4,
+          "opponentId": 6,
+          "opponentPoints": 134.96
         }
       ],
-      "averagePoints": 115.47,
+      "averagePoints": 116.0,
       "bestWeek": 164.34,
       "worstWeek": 83.46,
-      "pointsPerWeekStdDev": 22.67,
-      "opponentAverage": 136.7,
-      "topHalfWeeks": 3,
+      "pointsPerWeekStdDev": 21.86,
+      "opponentAverage": 136.57,
+      "topHalfWeeks": 4,
       "winsByOneScore": 2,
       "lossesByOneScore": 1,
-      "expectedWins": 4.333,
-      "luck": -0.333
+      "expectedWins": 4.889,
+      "luck": -0.889
     },
     {
       "id": 2,
       "name": "Krafting Javontasty Rice",
       "shortName": "Krafting Javont",
-      "wins": 5,
+      "wins": 6,
       "losses": 7,
       "ties": 0,
-      "pointsFor": 1526.2,
-      "pointsAgainst": 1512.38,
-      "allPlayWins": 61,
-      "allPlayLosses": 47,
+      "pointsFor": 1659.92,
+      "pointsAgainst": 1609.0,
+      "allPlayWins": 69,
+      "allPlayLosses": 48,
       "allPlayTies": 0,
-      "medianWins": 9,
+      "medianWins": 10,
       "medianLosses": 3,
       "medianTies": 0,
       "weeklyScores": [
@@ -329,33 +335,39 @@
           "points": 143.72,
           "opponentId": 7,
           "opponentPoints": 149.26
+        },
+        {
+          "week": 13,
+          "points": 133.72,
+          "opponentId": 3,
+          "opponentPoints": 96.62
         }
       ],
-      "averagePoints": 127.18,
+      "averagePoints": 127.69,
       "bestWeek": 163.16,
       "worstWeek": 81.76,
-      "pointsPerWeekStdDev": 20.99,
-      "opponentAverage": 126.03,
-      "topHalfWeeks": 9,
+      "pointsPerWeekStdDev": 20.24,
+      "opponentAverage": 123.77,
+      "topHalfWeeks": 10,
       "winsByOneScore": 1,
       "lossesByOneScore": 3,
-      "expectedWins": 6.778,
-      "luck": -1.778
+      "expectedWins": 7.667,
+      "luck": -1.667
     },
     {
       "id": 3,
       "name": "Jeantanyahu can CeeDeez nuts",
       "shortName": "Jeantanyahu can",
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointsFor": 1543.12,
-      "pointsAgainst": 1544.58,
-      "allPlayWins": 52,
-      "allPlayLosses": 56,
+      "pointsFor": 1639.74,
+      "pointsAgainst": 1678.3,
+      "allPlayWins": 54,
+      "allPlayLosses": 63,
       "allPlayTies": 0,
       "medianWins": 5,
-      "medianLosses": 7,
+      "medianLosses": 8,
       "medianTies": 0,
       "weeklyScores": [
         {
@@ -429,33 +441,39 @@
           "points": 141.04,
           "opponentId": 5,
           "opponentPoints": 131.64
+        },
+        {
+          "week": 13,
+          "points": 96.62,
+          "opponentId": 2,
+          "opponentPoints": 133.72
         }
       ],
-      "averagePoints": 128.59,
+      "averagePoints": 126.13,
       "bestWeek": 180.4,
       "worstWeek": 93.62,
-      "pointsPerWeekStdDev": 23.86,
-      "opponentAverage": 128.72,
+      "pointsPerWeekStdDev": 24.46,
+      "opponentAverage": 129.1,
       "topHalfWeeks": 5,
       "winsByOneScore": 3,
       "lossesByOneScore": 0,
-      "expectedWins": 5.778,
-      "luck": 0.222
+      "expectedWins": 6.0,
+      "luck": 0.0
     },
     {
       "id": 4,
       "name": "Love at First Sight",
       "shortName": "Love at First S",
       "wins": 2,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "pointsFor": 1294.68,
-      "pointsAgainst": 1567.24,
-      "allPlayWins": 35,
-      "allPlayLosses": 73,
+      "pointsFor": 1379.94,
+      "pointsAgainst": 1687.82,
+      "allPlayWins": 36,
+      "allPlayLosses": 81,
       "allPlayTies": 0,
       "medianWins": 3,
-      "medianLosses": 9,
+      "medianLosses": 10,
       "medianTies": 0,
       "weeklyScores": [
         {
@@ -529,32 +547,38 @@
           "points": 75.52,
           "opponentId": 8,
           "opponentPoints": 118.32
+        },
+        {
+          "week": 13,
+          "points": 85.26,
+          "opponentId": 9,
+          "opponentPoints": 120.58
         }
       ],
-      "averagePoints": 107.89,
+      "averagePoints": 106.15,
       "bestWeek": 147.38,
       "worstWeek": 75.52,
       "pointsPerWeekStdDev": 21.79,
-      "opponentAverage": 130.6,
+      "opponentAverage": 129.83,
       "topHalfWeeks": 3,
       "winsByOneScore": 0,
       "lossesByOneScore": 1,
-      "expectedWins": 3.889,
-      "luck": -1.889
+      "expectedWins": 4.0,
+      "luck": -2.0
     },
     {
       "id": 5,
       "name": "Chasing My Brown Brides Milk",
       "shortName": "Chasing My Brow",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pointsFor": 1527.26,
-      "pointsAgainst": 1577.56,
-      "allPlayWins": 56,
-      "allPlayLosses": 52,
+      "pointsFor": 1654.0,
+      "pointsAgainst": 1709.52,
+      "allPlayWins": 62,
+      "allPlayLosses": 55,
       "allPlayTies": 0,
-      "medianWins": 6,
+      "medianWins": 7,
       "medianLosses": 6,
       "medianTies": 0,
       "weeklyScores": [
@@ -629,32 +653,38 @@
           "points": 131.64,
           "opponentId": 3,
           "opponentPoints": 141.04
+        },
+        {
+          "week": 13,
+          "points": 126.74,
+          "opponentId": 7,
+          "opponentPoints": 131.96
         }
       ],
-      "averagePoints": 127.27,
+      "averagePoints": 127.23,
       "bestWeek": 159.38,
       "worstWeek": 90.98,
-      "pointsPerWeekStdDev": 18.6,
-      "opponentAverage": 131.46,
-      "topHalfWeeks": 6,
+      "pointsPerWeekStdDev": 17.87,
+      "opponentAverage": 131.5,
+      "topHalfWeeks": 7,
       "winsByOneScore": 3,
-      "lossesByOneScore": 3,
-      "expectedWins": 6.222,
-      "luck": -1.222
+      "lossesByOneScore": 4,
+      "expectedWins": 6.889,
+      "luck": -1.889
     },
     {
       "id": 6,
       "name": "Win or lose we skattebooze",
       "shortName": "Win or lose we ",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1540.22,
-      "pointsAgainst": 1339.3,
-      "allPlayWins": 61,
+      "pointsFor": 1675.18,
+      "pointsAgainst": 1461.7,
+      "allPlayWins": 70,
       "allPlayLosses": 47,
       "allPlayTies": 0,
-      "medianWins": 7,
+      "medianWins": 8,
       "medianLosses": 5,
       "medianTies": 0,
       "weeklyScores": [
@@ -729,32 +759,38 @@
           "points": 153.02,
           "opponentId": 10,
           "opponentPoints": 120.7
+        },
+        {
+          "week": 13,
+          "points": 134.96,
+          "opponentId": 1,
+          "opponentPoints": 122.4
         }
       ],
-      "averagePoints": 128.35,
+      "averagePoints": 128.86,
       "bestWeek": 155.98,
       "worstWeek": 72.76,
-      "pointsPerWeekStdDev": 24.94,
-      "opponentAverage": 111.61,
-      "topHalfWeeks": 7,
+      "pointsPerWeekStdDev": 24.03,
+      "opponentAverage": 112.44,
+      "topHalfWeeks": 8,
       "winsByOneScore": 0,
       "lossesByOneScore": 3,
-      "expectedWins": 6.778,
+      "expectedWins": 7.778,
       "luck": 0.222
     },
     {
       "id": 7,
       "name": "Buck Me With Huge Brown Diggs",
       "shortName": "Buck Me With Hu",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1454.12,
-      "pointsAgainst": 1466.54,
-      "allPlayWins": 47,
-      "allPlayLosses": 61,
+      "pointsFor": 1586.08,
+      "pointsAgainst": 1593.28,
+      "allPlayWins": 54,
+      "allPlayLosses": 63,
       "allPlayTies": 0,
-      "medianWins": 5,
+      "medianWins": 6,
       "medianLosses": 7,
       "medianTies": 0,
       "weeklyScores": [
@@ -829,33 +865,39 @@
           "points": 149.26,
           "opponentId": 2,
           "opponentPoints": 143.72
+        },
+        {
+          "week": 13,
+          "points": 131.96,
+          "opponentId": 5,
+          "opponentPoints": 126.74
         }
       ],
-      "averagePoints": 121.18,
+      "averagePoints": 122.01,
       "bestWeek": 161.1,
       "worstWeek": 67.78,
-      "pointsPerWeekStdDev": 27.33,
-      "opponentAverage": 122.21,
-      "topHalfWeeks": 5,
-      "winsByOneScore": 2,
+      "pointsPerWeekStdDev": 26.41,
+      "opponentAverage": 122.56,
+      "topHalfWeeks": 6,
+      "winsByOneScore": 3,
       "lossesByOneScore": 0,
-      "expectedWins": 5.222,
-      "luck": 1.778
+      "expectedWins": 6.0,
+      "luck": 2.0
     },
     {
       "id": 8,
       "name": "hamburger",
       "shortName": "hamburger",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pointsFor": 1500.88,
-      "pointsAgainst": 1355.88,
+      "pointsFor": 1580.9,
+      "pointsAgainst": 1456.88,
       "allPlayWins": 51,
-      "allPlayLosses": 57,
+      "allPlayLosses": 66,
       "allPlayTies": 0,
       "medianWins": 6,
-      "medianLosses": 6,
+      "medianLosses": 7,
       "medianTies": 0,
       "weeklyScores": [
         {
@@ -929,13 +971,19 @@
           "points": 118.32,
           "opponentId": 4,
           "opponentPoints": 75.52
+        },
+        {
+          "week": 13,
+          "points": 80.02,
+          "opponentId": 10,
+          "opponentPoints": 101.0
         }
       ],
-      "averagePoints": 125.07,
+      "averagePoints": 121.61,
       "bestWeek": 151.1,
-      "worstWeek": 98.82,
-      "pointsPerWeekStdDev": 14.28,
-      "opponentAverage": 112.99,
+      "worstWeek": 80.02,
+      "pointsPerWeekStdDev": 18.23,
+      "opponentAverage": 112.07,
       "topHalfWeeks": 6,
       "winsByOneScore": 2,
       "lossesByOneScore": 3,
@@ -946,16 +994,16 @@
       "id": 9,
       "name": "Gibbs me King-Sized Willy's",
       "shortName": "Gibbs me King-S",
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
-      "pointsFor": 1681.4,
-      "pointsAgainst": 1580.82,
-      "allPlayWins": 70,
-      "allPlayLosses": 38,
+      "pointsFor": 1801.98,
+      "pointsAgainst": 1666.08,
+      "allPlayWins": 74,
+      "allPlayLosses": 43,
       "allPlayTies": 0,
       "medianWins": 8,
-      "medianLosses": 4,
+      "medianLosses": 5,
       "medianTies": 0,
       "weeklyScores": [
         {
@@ -1029,33 +1077,39 @@
           "points": 190.94,
           "opponentId": 1,
           "opponentPoints": 130.04
+        },
+        {
+          "week": 13,
+          "points": 120.58,
+          "opponentId": 4,
+          "opponentPoints": 85.26
         }
       ],
-      "averagePoints": 140.12,
+      "averagePoints": 138.61,
       "bestWeek": 190.94,
       "worstWeek": 82.5,
-      "pointsPerWeekStdDev": 33.74,
-      "opponentAverage": 131.74,
+      "pointsPerWeekStdDev": 32.83,
+      "opponentAverage": 128.16,
       "topHalfWeeks": 8,
       "winsByOneScore": 0,
       "lossesByOneScore": 0,
-      "expectedWins": 7.778,
-      "luck": 1.222
+      "expectedWins": 8.222,
+      "luck": 1.778
     },
     {
       "id": 10,
       "name": "Brock Solid",
       "shortName": "Brock Solid",
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0,
-      "pointsFor": 1599.72,
-      "pointsAgainst": 1468.5,
-      "allPlayWins": 68,
-      "allPlayLosses": 40,
+      "pointsFor": 1700.72,
+      "pointsAgainst": 1548.52,
+      "allPlayWins": 71,
+      "allPlayLosses": 46,
       "allPlayTies": 0,
       "medianWins": 8,
-      "medianLosses": 4,
+      "medianLosses": 5,
       "medianTies": 0,
       "weeklyScores": [
         {
@@ -1129,69 +1183,75 @@
           "points": 120.7,
           "opponentId": 6,
           "opponentPoints": 153.02
+        },
+        {
+          "week": 13,
+          "points": 101.0,
+          "opponentId": 8,
+          "opponentPoints": 80.02
         }
       ],
-      "averagePoints": 133.31,
+      "averagePoints": 130.82,
       "bestWeek": 174.66,
       "worstWeek": 80.14,
-      "pointsPerWeekStdDev": 26.2,
-      "opponentAverage": 122.38,
+      "pointsPerWeekStdDev": 26.6,
+      "opponentAverage": 119.12,
       "topHalfWeeks": 8,
       "winsByOneScore": 2,
       "lossesByOneScore": 1,
-      "expectedWins": 7.556,
-      "luck": 0.444
+      "expectedWins": 7.889,
+      "luck": 1.111
     }
   ],
   "scheduleSwap": {
     "1": {
       "1": {
         "wins": 4,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "2": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 1
       },
       "3": {
         "wins": 1,
-        "losses": 9,
+        "losses": 10,
         "ties": 2
       },
       "4": {
-        "wins": 4,
+        "wins": 5,
         "losses": 6,
         "ties": 2
       },
       "5": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 1
       },
       "6": {
         "wins": 7,
         "losses": 4,
-        "ties": 1
+        "ties": 2
       },
       "7": {
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "8": {
-        "wins": 4,
+        "wins": 5,
         "losses": 6,
         "ties": 2
       },
       "9": {
-        "wins": 3,
+        "wins": 4,
         "losses": 8,
         "ties": 1
       },
       "10": {
-        "wins": 4,
+        "wins": 5,
         "losses": 6,
         "ties": 2
       }
@@ -1199,51 +1259,51 @@
     "2": {
       "1": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 1
       },
       "2": {
-        "wins": 5,
+        "wins": 6,
         "losses": 7,
         "ties": 0
       },
       "3": {
         "wins": 5,
         "losses": 6,
-        "ties": 1
+        "ties": 2
       },
       "4": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 1
       },
       "5": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 1
       },
       "6": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 2
       },
       "7": {
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
         "ties": 2
       },
       "8": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 1
       },
       "9": {
-        "wins": 6,
+        "wins": 7,
         "losses": 4,
         "ties": 2
       },
       "10": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 1
       }
@@ -1251,51 +1311,51 @@
     "3": {
       "1": {
         "wins": 3,
-        "losses": 7,
+        "losses": 8,
         "ties": 2
       },
       "2": {
         "wins": 4,
         "losses": 7,
-        "ties": 1
+        "ties": 2
       },
       "3": {
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "4": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 1
       },
       "5": {
         "wins": 4,
-        "losses": 6,
+        "losses": 7,
         "ties": 2
       },
       "6": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 1
       },
       "7": {
         "wins": 4,
-        "losses": 6,
+        "losses": 7,
         "ties": 2
       },
       "8": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 1
       },
       "9": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 1
       },
       "10": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 1
       }
@@ -1303,51 +1363,51 @@
     "4": {
       "1": {
         "wins": 1,
-        "losses": 9,
+        "losses": 10,
         "ties": 2
       },
       "2": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 1
       },
       "3": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 1
       },
       "4": {
         "wins": 2,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "5": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 1
       },
       "6": {
         "wins": 6,
-        "losses": 4,
+        "losses": 5,
         "ties": 2
       },
       "7": {
         "wins": 3,
-        "losses": 7,
+        "losses": 8,
         "ties": 2
       },
       "8": {
         "wins": 5,
-        "losses": 5,
+        "losses": 6,
         "ties": 2
       },
       "9": {
         "wins": 3,
         "losses": 9,
-        "ties": 0
+        "ties": 1
       },
       "10": {
-        "wins": 3,
+        "wins": 4,
         "losses": 8,
         "ties": 1
       }
@@ -1355,51 +1415,51 @@
     "5": {
       "1": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 1
       },
       "2": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 1
       },
       "3": {
         "wins": 4,
-        "losses": 6,
+        "losses": 7,
         "ties": 2
       },
       "4": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 1
       },
       "5": {
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "6": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 1
       },
       "7": {
         "wins": 5,
         "losses": 6,
-        "ties": 1
+        "ties": 2
       },
       "8": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 1
       },
       "9": {
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
         "ties": 2
       },
       "10": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 2
       }
@@ -1408,50 +1468,50 @@
       "1": {
         "wins": 6,
         "losses": 5,
-        "ties": 1
+        "ties": 2
       },
       "2": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 2
       },
       "3": {
-        "wins": 3,
+        "wins": 4,
         "losses": 8,
         "ties": 1
       },
       "4": {
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
         "ties": 2
       },
       "5": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 1
       },
       "6": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0
       },
       "7": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 1
       },
       "8": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 1
       },
       "9": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 1
       },
       "10": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 2
       }
@@ -1459,51 +1519,51 @@
     "7": {
       "1": {
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "2": {
-        "wins": 4,
+        "wins": 5,
         "losses": 6,
         "ties": 2
       },
       "3": {
         "wins": 6,
-        "losses": 4,
+        "losses": 5,
         "ties": 2
       },
       "4": {
-        "wins": 4,
+        "wins": 5,
         "losses": 6,
         "ties": 2
       },
       "5": {
         "wins": 3,
         "losses": 8,
-        "ties": 1
+        "ties": 2
       },
       "6": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 1
       },
       "7": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0
       },
       "8": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 1
       },
       "9": {
-        "wins": 3,
+        "wins": 4,
         "losses": 7,
         "ties": 2
       },
       "10": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 1
       }
@@ -1511,103 +1571,103 @@
     "8": {
       "1": {
         "wins": 2,
-        "losses": 8,
+        "losses": 9,
         "ties": 2
       },
       "2": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 1
       },
       "3": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 1
       },
       "4": {
         "wins": 5,
-        "losses": 5,
+        "losses": 6,
         "ties": 2
       },
       "5": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 1
       },
       "6": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 1
       },
       "7": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 1
       },
       "8": {
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "9": {
         "wins": 4,
-        "losses": 6,
+        "losses": 7,
         "ties": 2
       },
       "10": {
         "wins": 5,
         "losses": 6,
-        "ties": 1
+        "ties": 2
       }
     },
     "9": {
       "1": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 1
       },
       "2": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 2
       },
       "3": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 1
       },
       "4": {
         "wins": 8,
         "losses": 4,
-        "ties": 0
+        "ties": 1
       },
       "5": {
         "wins": 7,
-        "losses": 3,
+        "losses": 4,
         "ties": 2
       },
       "6": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 1
       },
       "7": {
         "wins": 6,
-        "losses": 4,
+        "losses": 5,
         "ties": 2
       },
       "8": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 2
       },
       "9": {
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0
       },
       "10": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 1
       }
@@ -1615,51 +1675,51 @@
     "10": {
       "1": {
         "wins": 4,
-        "losses": 6,
+        "losses": 7,
         "ties": 2
       },
       "2": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 1
       },
       "3": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 1
       },
       "4": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 1
       },
       "5": {
         "wins": 6,
-        "losses": 4,
+        "losses": 5,
         "ties": 2
       },
       "6": {
         "wins": 8,
-        "losses": 2,
+        "losses": 3,
         "ties": 2
       },
       "7": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 1
       },
       "8": {
         "wins": 8,
         "losses": 3,
-        "ties": 1
+        "ties": 2
       },
       "9": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 1
       },
       "10": {
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "ties": 0
       }
@@ -2030,31 +2090,31 @@
       "week": 13,
       "homeId": 5,
       "awayId": 7,
-      "completed": false
+      "completed": true
     },
     {
       "week": 13,
       "homeId": 1,
       "awayId": 6,
-      "completed": false
+      "completed": true
     },
     {
       "week": 13,
       "homeId": 2,
       "awayId": 3,
-      "completed": false
+      "completed": true
     },
     {
       "week": 13,
       "homeId": 9,
       "awayId": 4,
-      "completed": false
+      "completed": true
     },
     {
       "week": 13,
       "homeId": 8,
       "awayId": 10,
-      "completed": false
+      "completed": true
     },
     {
       "week": 14,
@@ -2101,7 +2161,8 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
       "weeksWithCompleteRosters": [
         1,
@@ -2115,16 +2176,15 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
       "weeksWithPartialRosters": [],
-      "errors": [
-        "ESPN rejected all three paginated transaction filter variants"
-      ],
+      "errors": [],
       "draftAvailable": true,
-      "transactionsAvailable": true,
+      "transactionsAvailable": false,
       "sampleScoreFields": {},
-      "playersWithScores": 1080,
+      "playersWithScores": 1170,
       "playersMissingScores": 0,
       "optimizationDiagnostics": {
         "1": {
@@ -2234,6 +2294,15 @@
           "eligibleMissing": 0,
           "optimized": 10,
           "benchScoresAvailable": 7
+        },
+        "13": {
+          "teams": 10,
+          "candidates": 150,
+          "missingStarters": 0,
+          "scoreMismatch": 0,
+          "eligibleMissing": 0,
+          "optimized": 10,
+          "benchScoresAvailable": 5
         }
       },
       "weeksWithValidLineups": [
@@ -2248,7 +2317,8 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
       "rosterLookupEntryCounts": {
         "1": 163,
@@ -2262,7 +2332,8 @@
         "9": 166,
         "10": 166,
         "11": 166,
-        "12": 166
+        "12": 166,
+        "13": 164
       },
       "rosterShape": [
         {
@@ -2338,27 +2409,17 @@
         {
           "filterVariant": 0,
           "offset": 0,
-          "error": "HTTP Error 400: "
-        },
-        {
-          "filterVariant": 1,
-          "offset": 0,
-          "error": "HTTP Error 400: "
-        },
-        {
-          "filterVariant": 2,
-          "offset": 0,
-          "error": "HTTP Error 400: "
+          "count": 0
         }
       ],
-      "transactionRecordCount": 83,
-      "transactionHistoryComplete": false,
-      "playerNamesResolved": 208
+      "transactionRecordCount": 0,
+      "transactionHistoryComplete": true,
+      "playerNamesResolved": 211
     },
     "lineupIQ": [
       {
         "teamId": 1,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -2419,11 +2480,16 @@
             "week": 12,
             "actualStarterPoints": 130.04,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 122.4,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1674.02,
-        "benchPointsLost": 288.38,
-        "efficiency": 82.8,
+        "optimalPoints": 1812.72,
+        "benchPointsLost": 304.68,
+        "efficiency": 83.2,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -2497,13 +2563,19 @@
             "actual": 130.04,
             "optimal": 151.0,
             "leftOnBench": 20.96
+          },
+          {
+            "week": 13,
+            "actual": 122.4,
+            "optimal": 138.7,
+            "leftOnBench": 16.3
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 2,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -2564,11 +2636,16 @@
             "week": 12,
             "actualStarterPoints": 143.72,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 133.72,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1738.54,
-        "benchPointsLost": 212.34,
-        "efficiency": 87.8,
+        "optimalPoints": 1904.66,
+        "benchPointsLost": 244.74,
+        "efficiency": 87.2,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -2642,13 +2719,19 @@
             "actual": 143.72,
             "optimal": 150.92,
             "leftOnBench": 7.2
+          },
+          {
+            "week": 13,
+            "actual": 133.72,
+            "optimal": 166.12,
+            "leftOnBench": 32.4
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 3,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -2709,11 +2792,16 @@
             "week": 12,
             "actualStarterPoints": 141.04,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 96.62,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1824.96,
-        "benchPointsLost": 281.84,
-        "efficiency": 84.6,
+        "optimalPoints": 1944.78,
+        "benchPointsLost": 305.04,
+        "efficiency": 84.3,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -2787,13 +2875,19 @@
             "actual": 141.04,
             "optimal": 175.54,
             "leftOnBench": 34.5
+          },
+          {
+            "week": 13,
+            "actual": 96.62,
+            "optimal": 119.82,
+            "leftOnBench": 23.2
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 4,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -2854,11 +2948,16 @@
             "week": 12,
             "actualStarterPoints": 75.52,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 85.26,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1563.88,
-        "benchPointsLost": 269.2,
-        "efficiency": 82.8,
+        "optimalPoints": 1678.94,
+        "benchPointsLost": 299.0,
+        "efficiency": 82.2,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -2932,13 +3031,19 @@
             "actual": 75.52,
             "optimal": 124.82,
             "leftOnBench": 49.3
+          },
+          {
+            "week": 13,
+            "actual": 85.26,
+            "optimal": 115.06,
+            "leftOnBench": 29.8
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 5,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -2999,11 +3104,16 @@
             "week": 12,
             "actualStarterPoints": 131.64,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 126.74,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1679.74,
-        "benchPointsLost": 152.48,
-        "efficiency": 90.9,
+        "optimalPoints": 1810.48,
+        "benchPointsLost": 156.48,
+        "efficiency": 91.4,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -3077,13 +3187,19 @@
             "actual": 131.64,
             "optimal": 150.54,
             "leftOnBench": 18.9
+          },
+          {
+            "week": 13,
+            "actual": 126.74,
+            "optimal": 130.74,
+            "leftOnBench": 4.0
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 6,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -3144,11 +3260,16 @@
             "week": 12,
             "actualStarterPoints": 153.02,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 134.96,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1736.16,
-        "benchPointsLost": 195.94,
-        "efficiency": 88.7,
+        "optimalPoints": 1880.76,
+        "benchPointsLost": 205.58,
+        "efficiency": 89.1,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -3222,13 +3343,19 @@
             "actual": 153.02,
             "optimal": 183.56,
             "leftOnBench": 30.54
+          },
+          {
+            "week": 13,
+            "actual": 134.96,
+            "optimal": 144.6,
+            "leftOnBench": 9.64
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 7,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -3289,11 +3416,16 @@
             "week": 12,
             "actualStarterPoints": 149.26,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 131.96,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1672.72,
-        "benchPointsLost": 218.6,
-        "efficiency": 86.9,
+        "optimalPoints": 1818.88,
+        "benchPointsLost": 232.8,
+        "efficiency": 87.2,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -3367,13 +3499,19 @@
             "actual": 149.26,
             "optimal": 177.4,
             "leftOnBench": 28.14
+          },
+          {
+            "week": 13,
+            "actual": 131.96,
+            "optimal": 146.16,
+            "leftOnBench": 14.2
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 8,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -3434,11 +3572,16 @@
             "week": 12,
             "actualStarterPoints": 118.32,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 80.02,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1714.34,
-        "benchPointsLost": 213.46,
-        "efficiency": 87.5,
+        "optimalPoints": 1834.76,
+        "benchPointsLost": 253.86,
+        "efficiency": 86.2,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -3512,13 +3655,19 @@
             "actual": 118.32,
             "optimal": 130.42,
             "leftOnBench": 12.1
+          },
+          {
+            "week": 13,
+            "actual": 80.02,
+            "optimal": 120.42,
+            "leftOnBench": 40.4
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 9,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -3579,11 +3728,16 @@
             "week": 12,
             "actualStarterPoints": 190.94,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 120.58,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1843.54,
-        "benchPointsLost": 162.14,
-        "efficiency": 91.2,
+        "optimalPoints": 1969.22,
+        "benchPointsLost": 167.24,
+        "efficiency": 91.5,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -3657,13 +3811,19 @@
             "actual": 190.94,
             "optimal": 200.04,
             "leftOnBench": 9.1
+          },
+          {
+            "week": 13,
+            "actual": 120.58,
+            "optimal": 125.68,
+            "leftOnBench": 5.1
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       },
       {
         "teamId": 10,
-        "weeksWithScoredStarters": 12,
+        "weeksWithScoredStarters": 13,
         "weekly": [
           {
             "week": 1,
@@ -3724,11 +3884,16 @@
             "week": 12,
             "actualStarterPoints": 120.7,
             "scoredStarters": 9
+          },
+          {
+            "week": 13,
+            "actualStarterPoints": 101.0,
+            "scoredStarters": 9
           }
         ],
-        "optimalPoints": 1786.02,
-        "benchPointsLost": 186.3,
-        "efficiency": 89.6,
+        "optimalPoints": 1910.62,
+        "benchPointsLost": 209.9,
+        "efficiency": 89.0,
         "note": "Optimal totals cover verified weeks only; efficiency is a percentage.",
         "optimalWeekly": [
           {
@@ -3802,271 +3967,277 @@
             "actual": 120.7,
             "optimal": 138.36,
             "leftOnBench": 17.66
+          },
+          {
+            "week": 13,
+            "actual": 101.0,
+            "optimal": 124.6,
+            "leftOnBench": 23.6
           }
         ],
-        "weeksWithOptimizedLineups": 12
+        "weeksWithOptimizedLineups": 13
       }
     ],
     "positionPoints": [
       {
         "teamId": 1,
         "slots": {
-          "K": 86.0,
-          "RB1": 236.9,
-          "D/ST": 97.0,
-          "QB": 210.16,
-          "WR1": 219.3,
-          "TE": 62.7,
-          "WR2": 175.3,
-          "FLEX": 115.28,
-          "RB2": 183.0
+          "K": 90.0,
+          "RB1": 251.2,
+          "D/ST": 104.0,
+          "QB": 219.96,
+          "WR1": 224.6,
+          "TE": 81.4,
+          "WR2": 208.0,
+          "FLEX": 130.88,
+          "RB2": 198.0
         },
         "gamesBySlot": {
-          "K": 12,
-          "RB1": 12,
-          "D/ST": 12,
-          "QB": 12,
-          "WR1": 12,
-          "TE": 12,
-          "WR2": 12,
-          "FLEX": 12,
-          "RB2": 12
+          "K": 13,
+          "RB1": 13,
+          "D/ST": 13,
+          "QB": 13,
+          "WR1": 13,
+          "TE": 13,
+          "WR2": 13,
+          "FLEX": 13,
+          "RB2": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 2,
         "slots": {
-          "QB": 236.3,
-          "RB1": 125.4,
-          "WR1": 195.0,
-          "D/ST": 107.0,
-          "FLEX": 187.0,
-          "WR2": 198.0,
-          "RB2": 244.1,
-          "TE": 106.4,
-          "K": 127.0
+          "QB": 267.62,
+          "RB1": 133.0,
+          "WR1": 226.9,
+          "D/ST": 118.0,
+          "FLEX": 198.2,
+          "WR2": 207.2,
+          "RB2": 268.9,
+          "TE": 110.1,
+          "K": 130.0
         },
         "gamesBySlot": {
-          "QB": 12,
-          "RB1": 12,
-          "WR1": 12,
-          "D/ST": 12,
-          "FLEX": 12,
-          "WR2": 12,
-          "RB2": 12,
-          "TE": 12,
-          "K": 12
+          "QB": 13,
+          "RB1": 13,
+          "WR1": 13,
+          "D/ST": 13,
+          "FLEX": 13,
+          "WR2": 13,
+          "RB2": 13,
+          "TE": 13,
+          "K": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 3,
         "slots": {
-          "D/ST": 114.0,
-          "RB1": 134.4,
-          "TE": 108.1,
-          "WR1": 230.9,
-          "RB2": 206.3,
-          "K": 112.0,
-          "FLEX": 196.9,
-          "WR2": 224.7,
-          "QB": 215.82
+          "D/ST": 120.0,
+          "RB1": 145.1,
+          "TE": 115.5,
+          "WR1": 248.2,
+          "RB2": 216.6,
+          "K": 125.0,
+          "FLEX": 200.1,
+          "WR2": 245.6,
+          "QB": 223.64
         },
         "gamesBySlot": {
-          "D/ST": 12,
-          "RB1": 12,
-          "TE": 12,
-          "WR1": 12,
-          "RB2": 12,
-          "K": 12,
-          "FLEX": 12,
-          "WR2": 12,
-          "QB": 12
+          "D/ST": 13,
+          "RB1": 13,
+          "TE": 13,
+          "WR1": 13,
+          "RB2": 13,
+          "K": 13,
+          "FLEX": 13,
+          "WR2": 13,
+          "QB": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 4,
         "slots": {
-          "D/ST": 50.0,
-          "FLEX": 160.2,
-          "WR1": 198.9,
-          "WR2": 112.9,
-          "K": 75.0,
-          "TE": 134.1,
-          "QB": 231.68,
-          "RB1": 155.6,
-          "RB2": 176.3
+          "D/ST": 58.0,
+          "FLEX": 165.8,
+          "WR1": 208.3,
+          "WR2": 114.9,
+          "K": 90.0,
+          "TE": 139.4,
+          "QB": 257.44,
+          "RB1": 158.1,
+          "RB2": 188.0
         },
         "gamesBySlot": {
-          "D/ST": 12,
-          "FLEX": 12,
-          "WR1": 12,
-          "WR2": 12,
-          "K": 12,
-          "TE": 12,
-          "QB": 12,
-          "RB1": 12,
-          "RB2": 12
+          "D/ST": 13,
+          "FLEX": 13,
+          "WR1": 13,
+          "WR2": 13,
+          "K": 13,
+          "TE": 13,
+          "QB": 13,
+          "RB1": 13,
+          "RB2": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 5,
         "slots": {
-          "WR1": 182.0,
-          "FLEX": 129.6,
-          "WR2": 163.6,
-          "RB1": 198.6,
-          "TE": 207.0,
-          "K": 111.0,
-          "QB": 305.96,
-          "RB2": 141.5,
-          "D/ST": 88.0
+          "WR1": 213.2,
+          "FLEX": 145.0,
+          "WR2": 168.1,
+          "RB1": 227.1,
+          "TE": 220.4,
+          "K": 119.0,
+          "QB": 318.2,
+          "RB2": 145.0,
+          "D/ST": 98.0
         },
         "gamesBySlot": {
-          "WR1": 12,
-          "FLEX": 12,
-          "WR2": 12,
-          "RB1": 12,
-          "TE": 12,
-          "K": 12,
-          "QB": 12,
-          "RB2": 12,
-          "D/ST": 12
+          "WR1": 13,
+          "FLEX": 13,
+          "WR2": 13,
+          "RB1": 13,
+          "TE": 13,
+          "K": 13,
+          "QB": 13,
+          "RB2": 13,
+          "D/ST": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 6,
         "slots": {
-          "TE": 170.7,
-          "WR1": 190.5,
-          "RB1": 114.2,
-          "RB2": 190.8,
-          "FLEX": 225.9,
-          "QB": 217.42,
-          "K": 130.0,
-          "WR2": 191.7,
-          "D/ST": 109.0
+          "TE": 185.5,
+          "WR1": 213.3,
+          "RB1": 138.0,
+          "RB2": 204.5,
+          "FLEX": 236.6,
+          "QB": 227.98,
+          "K": 133.0,
+          "WR2": 219.3,
+          "D/ST": 117.0
         },
         "gamesBySlot": {
-          "TE": 12,
-          "WR1": 12,
-          "RB1": 12,
-          "RB2": 12,
-          "FLEX": 12,
-          "QB": 12,
-          "K": 12,
-          "WR2": 12,
-          "D/ST": 12
+          "TE": 13,
+          "WR1": 13,
+          "RB1": 13,
+          "RB2": 13,
+          "FLEX": 13,
+          "QB": 13,
+          "K": 13,
+          "WR2": 13,
+          "D/ST": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 7,
         "slots": {
-          "RB1": 181.9,
-          "RB2": 227.0,
-          "D/ST": 83.0,
-          "FLEX": 136.1,
-          "K": 108.0,
-          "QB": 224.52,
-          "TE": 110.6,
-          "WR1": 162.5,
-          "WR2": 220.5
+          "RB1": 186.8,
+          "RB2": 247.8,
+          "D/ST": 88.0,
+          "FLEX": 180.0,
+          "K": 115.0,
+          "QB": 245.68,
+          "TE": 121.7,
+          "WR1": 168.5,
+          "WR2": 232.6
         },
         "gamesBySlot": {
-          "RB1": 12,
-          "RB2": 12,
-          "D/ST": 12,
-          "FLEX": 12,
-          "K": 12,
-          "QB": 12,
-          "TE": 12,
-          "WR1": 12,
-          "WR2": 12
+          "RB1": 13,
+          "RB2": 13,
+          "D/ST": 13,
+          "FLEX": 13,
+          "K": 13,
+          "QB": 13,
+          "TE": 13,
+          "WR1": 13,
+          "WR2": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 8,
         "slots": {
-          "FLEX": 127.6,
-          "RB1": 125.8,
-          "TE": 89.1,
-          "D/ST": 67.0,
-          "K": 93.0,
-          "WR1": 201.4,
-          "QB": 200.62,
-          "RB2": 267.2,
-          "WR2": 329.16
+          "FLEX": 131.0,
+          "RB1": 142.6,
+          "TE": 95.5,
+          "D/ST": 70.0,
+          "K": 102.0,
+          "WR1": 203.3,
+          "QB": 215.94,
+          "RB2": 286.2,
+          "WR2": 334.36
         },
         "gamesBySlot": {
-          "FLEX": 12,
-          "RB1": 12,
-          "TE": 12,
-          "D/ST": 12,
-          "K": 12,
-          "WR1": 12,
-          "QB": 12,
-          "RB2": 12,
-          "WR2": 12
+          "FLEX": 13,
+          "RB1": 13,
+          "TE": 13,
+          "D/ST": 13,
+          "K": 13,
+          "WR1": 13,
+          "QB": 13,
+          "RB2": 13,
+          "WR2": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 9,
         "slots": {
-          "RB1": 363.5,
-          "QB": 265.12,
-          "TE": 124.6,
-          "FLEX": 158.78,
-          "WR1": 179.0,
-          "WR2": 146.0,
-          "K": 107.0,
-          "RB2": 273.4,
-          "D/ST": 64.0
+          "RB1": 387.0,
+          "QB": 286.8,
+          "TE": 135.4,
+          "FLEX": 168.68,
+          "WR1": 186.5,
+          "WR2": 162.0,
+          "K": 117.0,
+          "RB2": 286.6,
+          "D/ST": 72.0
         },
         "gamesBySlot": {
-          "RB1": 12,
-          "QB": 12,
-          "TE": 12,
-          "FLEX": 12,
-          "WR1": 12,
-          "WR2": 12,
-          "K": 12,
-          "RB2": 12,
-          "D/ST": 12
+          "RB1": 13,
+          "QB": 13,
+          "TE": 13,
+          "FLEX": 13,
+          "WR1": 13,
+          "WR2": 13,
+          "K": 13,
+          "RB2": 13,
+          "D/ST": 13
         },
-        "weeks": 12
+        "weeks": 13
       },
       {
         "teamId": 10,
         "slots": {
-          "FLEX": 197.0,
-          "RB1": 269.0,
-          "D/ST": 94.0,
-          "TE": 214.7,
-          "K": 108.0,
-          "WR1": 181.4,
-          "WR2": 163.5,
-          "RB2": 172.2,
-          "QB": 199.92
+          "FLEX": 205.5,
+          "RB1": 284.2,
+          "D/ST": 104.0,
+          "TE": 231.3,
+          "K": 115.0,
+          "WR1": 203.7,
+          "WR2": 168.2,
+          "RB2": 188.5,
+          "QB": 200.32
         },
         "gamesBySlot": {
-          "FLEX": 12,
-          "RB1": 12,
-          "D/ST": 12,
-          "TE": 12,
-          "K": 12,
-          "WR1": 12,
-          "WR2": 12,
-          "RB2": 12,
-          "QB": 12
+          "FLEX": 13,
+          "RB1": 13,
+          "D/ST": 13,
+          "TE": 13,
+          "K": 13,
+          "WR1": 13,
+          "WR2": 13,
+          "RB2": 13,
+          "QB": 13
         },
-        "weeks": 12
+        "weeks": 13
       }
     ],
     "draftPicks": [
@@ -5351,593 +5522,7 @@
         "playerName": "Chase McLaughlin"
       }
     ],
-    "transactions": [
-      {
-        "id": "5935598d-0bbe-4279-8291-6c2b76abc06e",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796373528676,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4360248,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 3,
-            "playerName": "Kyle Pitts Sr."
-          },
-          {
-            "playerId": 4367209,
-            "type": "DROP",
-            "fromTeamId": 3,
-            "toTeamId": 0,
-            "playerName": null
-          }
-        ]
-      },
-      {
-        "id": "0c7a5f1f-ea58-45a6-ad04-442720806bcd",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796288843024,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4879194,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 2,
-            "playerName": "Josh Cameron"
-          },
-          {
-            "playerId": -16019,
-            "type": "DROP",
-            "fromTeamId": 2,
-            "toTeamId": 0,
-            "playerName": "Giants D/ST"
-          }
-        ]
-      },
-      {
-        "id": "25d90e66-8c4c-4d36-b330-1f0e2f2a2525",
-        "type": "WAIVER",
-        "status": "FAILED_ROSTERLIMIT",
-        "executionDate": null,
-        "processDate": 1796200082206,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16004,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Bengals D/ST"
-          }
-        ]
-      },
-      {
-        "id": "ec3b31e1-700c-4297-9cb3-f48bd177e502",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796200082205,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 3912547,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 5,
-            "playerName": "Sam Darnold"
-          },
-          {
-            "playerId": 4360689,
-            "type": "DROP",
-            "fromTeamId": 5,
-            "toTeamId": 0,
-            "playerName": "Tyler Shough"
-          }
-        ]
-      },
-      {
-        "id": "cb16d1c9-f945-427a-b0ff-e600deb9b6ef",
-        "type": "WAIVER",
-        "status": "FAILED_ROSTERLIMIT",
-        "executionDate": null,
-        "processDate": 1796200082205,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16009,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Packers D/ST"
-          }
-        ]
-      },
-      {
-        "id": "d7369003-7ed2-41ac-ab9d-2e89eed4174b",
-        "type": "WAIVER",
-        "status": "FAILED_INVALIDPLAYERSOURCE",
-        "executionDate": null,
-        "processDate": 1796200082205,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16021,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Eagles D/ST"
-          }
-        ]
-      },
-      {
-        "id": "eba05a16-85eb-449b-a752-cea25d97dc48",
-        "type": "WAIVER",
-        "status": "FAILED_ROSTERLIMIT",
-        "executionDate": null,
-        "processDate": 1796200082205,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 5220680,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": null
-          }
-        ]
-      },
-      {
-        "id": "e47f1dbb-abc3-49ae-9997-1fd896e2498c",
-        "type": "WAIVER",
-        "status": "FAILED_ROSTERLIMIT",
-        "executionDate": null,
-        "processDate": 1796200082205,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4682648,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Malachi Fields"
-          }
-        ]
-      },
-      {
-        "id": "76811ef2-ea15-42af-a6e2-bbd92233be1d",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796200082204,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4367209,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 3,
-            "playerName": null
-          },
-          {
-            "playerId": 4879194,
-            "type": "DROP",
-            "fromTeamId": 3,
-            "toTeamId": 0,
-            "playerName": "Josh Cameron"
-          }
-        ]
-      },
-      {
-        "id": "96765f57-10e3-4cff-bc16-b8ededdbba73",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796200082204,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16012,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 9,
-            "playerName": "Chiefs D/ST"
-          },
-          {
-            "playerId": -16017,
-            "type": "DROP",
-            "fromTeamId": 9,
-            "toTeamId": 0,
-            "playerName": "Patriots D/ST"
-          }
-        ]
-      },
-      {
-        "id": "4d27aef5-fba4-4e6d-8727-5c4da385d5b0",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796200082204,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4360698,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Joe Milton III"
-          }
-        ]
-      },
-      {
-        "id": "fdc57143-c896-470e-bdc9-a1ea85e6e8eb",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796200082203,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4688380,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Cam Ward"
-          }
-        ]
-      },
-      {
-        "id": "a79382d5-12e7-4bf1-973c-32807ab780bb",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796200082203,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 3116389,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 5,
-            "playerName": "Samaje Perine"
-          },
-          {
-            "playerId": 5081397,
-            "type": "DROP",
-            "fromTeamId": 5,
-            "toTeamId": 0,
-            "playerName": null
-          }
-        ]
-      },
-      {
-        "id": "7eabbe1b-101d-491a-8f6c-ad1ce118d80f",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1796200082202,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16021,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 4,
-            "playerName": "Eagles D/ST"
-          },
-          {
-            "playerId": -16024,
-            "type": "DROP",
-            "fromTeamId": 4,
-            "toTeamId": 0,
-            "playerName": "Chargers D/ST"
-          }
-        ]
-      },
-      {
-        "id": "e25834ea-71ee-4bba-8da7-6091c6f37e38",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4576297,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 10,
-            "playerName": "AJ Barner"
-          }
-        ]
-      },
-      {
-        "id": "fbb1145d-52fa-4fc7-b94b-055fb961a339",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16008,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 8,
-            "playerName": "Lions D/ST"
-          },
-          {
-            "playerId": -16014,
-            "type": "DROP",
-            "fromTeamId": 8,
-            "toTeamId": 0,
-            "playerName": "Rams D/ST"
-          }
-        ]
-      },
-      {
-        "id": "8deaf7a9-9cfd-4afd-92d6-90527020c3d6",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16004,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 8,
-            "playerName": "Bengals D/ST"
-          },
-          {
-            "playerId": -16008,
-            "type": "DROP",
-            "fromTeamId": 8,
-            "toTeamId": 0,
-            "playerName": "Lions D/ST"
-          }
-        ]
-      },
-      {
-        "id": "2ee97d8a-58b8-405c-adce-90e08851ae31",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 3915411,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Ty Johnson"
-          },
-          {
-            "playerId": 14880,
-            "type": "DROP",
-            "fromTeamId": 1,
-            "toTeamId": 0,
-            "playerName": "Kirk Cousins"
-          }
-        ]
-      },
-      {
-        "id": "eeb8b434-4b79-45ee-ada6-89374549ad45",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4040761,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 2,
-            "playerName": "Devin Singletary"
-          },
-          {
-            "playerId": 4696044,
-            "type": "DROP",
-            "fromTeamId": 2,
-            "toTeamId": 0,
-            "playerName": null
-          }
-        ]
-      },
-      {
-        "id": "79ae92da-fe61-483e-8791-eb76b45c3ed0",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 3050478,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 5,
-            "playerName": "Jake Elliott"
-          },
-          {
-            "playerId": 2985659,
-            "type": "DROP",
-            "fromTeamId": 5,
-            "toTeamId": 0,
-            "playerName": "Wil Lutz"
-          }
-        ]
-      },
-      {
-        "id": "e62339ea-a3e6-42fb-885a-71334446ae49",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4682648,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Malachi Fields"
-          },
-          {
-            "playerId": 4360248,
-            "type": "DROP",
-            "fromTeamId": 1,
-            "toTeamId": 0,
-            "playerName": "Kyle Pitts Sr."
-          }
-        ]
-      },
-      {
-        "id": "fdaa1469-b79c-431f-9c22-d6ae35a11c41",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16030,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 9,
-            "playerName": "Jaguars D/ST"
-          },
-          {
-            "playerId": 4371733,
-            "type": "DROP",
-            "fromTeamId": 9,
-            "toTeamId": 0,
-            "playerName": null
-          }
-        ]
-      },
-      {
-        "id": "a583657c-b483-43ae-8d48-4d001f05c0c1",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 2985659,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 5,
-            "playerName": "Wil Lutz"
-          },
-          {
-            "playerId": 4571557,
-            "type": "DROP",
-            "fromTeamId": 5,
-            "toTeamId": 0,
-            "playerName": "Spencer Shrader"
-          }
-        ]
-      },
-      {
-        "id": "35223f51-16f4-433b-a9eb-433f4e6062e8",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16005,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 10,
-            "playerName": "Browns D/ST"
-          },
-          {
-            "playerId": 4597500,
-            "type": "DROP",
-            "fromTeamId": 10,
-            "toTeamId": 0,
-            "playerName": null
-          }
-        ]
-      },
-      {
-        "id": "b83d168b-0097-4015-99b8-b711e958773f",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4241463,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 6,
-            "playerName": "Jerry Jeudy"
-          },
-          {
-            "playerId": 4685512,
-            "type": "DROP",
-            "fromTeamId": 6,
-            "toTeamId": 0,
-            "playerName": "Jadarian Price"
-          }
-        ]
-      },
-      {
-        "id": "d6248622-b205-40b1-9cb4-2cd374d8f987",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16009,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 10,
-            "playerName": "Packers D/ST"
-          }
-        ]
-      },
-      {
-        "id": "9713b066-c8fb-462f-bda7-d06508734c67",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4426338,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 2,
-            "playerName": "Bo Nix"
-          },
-          {
-            "playerId": 15864,
-            "type": "DROP",
-            "fromTeamId": 2,
-            "toTeamId": 0,
-            "playerName": "Geno Smith"
-          }
-        ]
-      }
-    ],
+    "transactions": [],
     "weeklyPositions": [
       {
         "teamId": 1,
@@ -6763,6 +6348,75 @@
             "playerId": 4362238,
             "name": "Chase Brown",
             "slot": "FLEX",
+            "points": 4.0
+          }
+        ]
+      },
+      {
+        "teamId": 1,
+        "week": 13,
+        "slots": {
+          "QB": 9.8,
+          "TE": 18.7,
+          "FLEX": 15.6,
+          "D/ST": 7.0,
+          "K": 4.0
+        },
+        "RB": 29.3,
+        "WR": 38.0,
+        "players": [
+          {
+            "playerId": 4569173,
+            "name": "Rhamondre Stevenson",
+            "slot": "FLEX",
+            "points": 15.6
+          },
+          {
+            "playerId": 4426354,
+            "name": "George Pickens",
+            "slot": "WR",
+            "points": 5.3
+          },
+          {
+            "playerId": 4871023,
+            "name": "Carnell Tate",
+            "slot": "WR",
+            "points": 32.7
+          },
+          {
+            "playerId": 4379399,
+            "name": "James Cook III",
+            "slot": "RB",
+            "points": 14.3
+          },
+          {
+            "playerId": 4360698,
+            "name": "Joe Milton III",
+            "slot": "QB",
+            "points": 9.8
+          },
+          {
+            "playerId": 4361050,
+            "name": "Isaiah Likely",
+            "slot": "TE",
+            "points": 18.7
+          },
+          {
+            "playerId": -16025,
+            "name": "49ers D/ST",
+            "slot": "D/ST",
+            "points": 7.0
+          },
+          {
+            "playerId": 4429096,
+            "name": "Blake Corum",
+            "slot": "RB",
+            "points": 15.0
+          },
+          {
+            "playerId": 3953687,
+            "name": "Brandon Aubrey",
+            "slot": "K",
             "points": 4.0
           }
         ]
@@ -7596,6 +7250,75 @@
         ]
       },
       {
+        "teamId": 2,
+        "week": 13,
+        "slots": {
+          "QB": 31.32,
+          "TE": 3.7,
+          "FLEX": 11.2,
+          "D/ST": 11.0,
+          "K": 3.0
+        },
+        "RB": 32.4,
+        "WR": 41.1,
+        "players": [
+          {
+            "playerId": 4431299,
+            "name": "Rome Odunze",
+            "slot": "WR",
+            "points": 31.9
+          },
+          {
+            "playerId": 4040761,
+            "name": "Devin Singletary",
+            "slot": "FLEX",
+            "points": 11.2
+          },
+          {
+            "playerId": 4428331,
+            "name": "Rashee Rice",
+            "slot": "WR",
+            "points": 9.2
+          },
+          {
+            "playerId": 4361579,
+            "name": "Javonte Williams",
+            "slot": "RB",
+            "points": 7.6
+          },
+          {
+            "playerId": -16027,
+            "name": "Buccaneers D/ST",
+            "slot": "D/ST",
+            "points": 11.0
+          },
+          {
+            "playerId": 3117251,
+            "name": "Christian McCaffrey",
+            "slot": "RB",
+            "points": 24.8
+          },
+          {
+            "playerId": 4572680,
+            "name": "Tucker Kraft",
+            "slot": "TE",
+            "points": 3.7
+          },
+          {
+            "playerId": 4686361,
+            "name": "Cam Little",
+            "slot": "K",
+            "points": 3.0
+          },
+          {
+            "playerId": 4361741,
+            "name": "Brock Purdy",
+            "slot": "QB",
+            "points": 31.32
+          }
+        ]
+      },
+      {
         "teamId": 3,
         "week": 1,
         "slots": {
@@ -8420,6 +8143,75 @@
             "name": "Vikings D/ST",
             "slot": "D/ST",
             "points": 17.0
+          }
+        ]
+      },
+      {
+        "teamId": 3,
+        "week": 13,
+        "slots": {
+          "QB": 7.82,
+          "TE": 7.4,
+          "FLEX": 3.2,
+          "D/ST": 6.0,
+          "K": 13.0
+        },
+        "RB": 21.0,
+        "WR": 38.2,
+        "players": [
+          {
+            "playerId": 4567104,
+            "name": "Will Reichard",
+            "slot": "K",
+            "points": 13.0
+          },
+          {
+            "playerId": 4047365,
+            "name": "Josh Jacobs",
+            "slot": "RB",
+            "points": 10.7
+          },
+          {
+            "playerId": 4362619,
+            "name": "Chris Rodriguez Jr.",
+            "slot": "FLEX",
+            "points": 3.2
+          },
+          {
+            "playerId": 4360248,
+            "name": "Kyle Pitts Sr.",
+            "slot": "TE",
+            "points": 7.4
+          },
+          {
+            "playerId": 3916433,
+            "name": "Jakobi Meyers",
+            "slot": "WR",
+            "points": 17.3
+          },
+          {
+            "playerId": 4362238,
+            "name": "Chase Brown",
+            "slot": "RB",
+            "points": 10.3
+          },
+          {
+            "playerId": 4241389,
+            "name": "CeeDee Lamb",
+            "slot": "WR",
+            "points": 20.9
+          },
+          {
+            "playerId": 2577417,
+            "name": "Dak Prescott",
+            "slot": "QB",
+            "points": 7.82
+          },
+          {
+            "playerId": -16016,
+            "name": "Vikings D/ST",
+            "slot": "D/ST",
+            "points": 6.0
           }
         ]
       },
@@ -9252,6 +9044,75 @@
         ]
       },
       {
+        "teamId": 4,
+        "week": 13,
+        "slots": {
+          "QB": 25.76,
+          "TE": 5.3,
+          "FLEX": 5.6,
+          "D/ST": 8.0,
+          "K": 15.0
+        },
+        "RB": 14.2,
+        "WR": 11.4,
+        "players": [
+          {
+            "playerId": 16737,
+            "name": "Mike Evans",
+            "slot": "WR",
+            "points": 9.4
+          },
+          {
+            "playerId": 4430737,
+            "name": "Kyren Williams",
+            "slot": "RB",
+            "points": 2.5
+          },
+          {
+            "playerId": 4362081,
+            "name": "Cameron Dicker",
+            "slot": "K",
+            "points": 15.0
+          },
+          {
+            "playerId": -16021,
+            "name": "Eagles D/ST",
+            "slot": "D/ST",
+            "points": 8.0
+          },
+          {
+            "playerId": 4569987,
+            "name": "Jaylen Warren",
+            "slot": "RB",
+            "points": 11.7
+          },
+          {
+            "playerId": 4036378,
+            "name": "Jordan Love",
+            "slot": "QB",
+            "points": 25.76
+          },
+          {
+            "playerId": 4430027,
+            "name": "Sam LaPorta",
+            "slot": "TE",
+            "points": 5.3
+          },
+          {
+            "playerId": 4711533,
+            "name": "Ollie Gordon II",
+            "slot": "FLEX",
+            "points": 5.6
+          },
+          {
+            "playerId": 4695883,
+            "name": "Jalen Coker",
+            "slot": "WR",
+            "points": 2.0
+          }
+        ]
+      },
+      {
         "teamId": 5,
         "week": 1,
         "slots": {
@@ -10076,6 +9937,75 @@
             "name": "Nico Collins",
             "slot": "WR",
             "points": 18.2
+          }
+        ]
+      },
+      {
+        "teamId": 5,
+        "week": 13,
+        "slots": {
+          "QB": 12.24,
+          "TE": 13.4,
+          "FLEX": 15.4,
+          "D/ST": 10.0,
+          "K": 8.0
+        },
+        "RB": 32.0,
+        "WR": 35.7,
+        "players": [
+          {
+            "playerId": 3050478,
+            "name": "Jake Elliott",
+            "slot": "K",
+            "points": 8.0
+          },
+          {
+            "playerId": 4426385,
+            "name": "Zach Charbonnet",
+            "slot": "RB",
+            "points": 28.5
+          },
+          {
+            "playerId": -16007,
+            "name": "Broncos D/ST",
+            "slot": "D/ST",
+            "points": 10.0
+          },
+          {
+            "playerId": 4362628,
+            "name": "Ja'Marr Chase",
+            "slot": "WR",
+            "points": 31.2
+          },
+          {
+            "playerId": 4259545,
+            "name": "D'Andre Swift",
+            "slot": "RB",
+            "points": 3.5
+          },
+          {
+            "playerId": 4361307,
+            "name": "Trey McBride",
+            "slot": "TE",
+            "points": 13.4
+          },
+          {
+            "playerId": 4239996,
+            "name": "Travis Etienne Jr.",
+            "slot": "FLEX",
+            "points": 15.4
+          },
+          {
+            "playerId": 3915511,
+            "name": "Joe Burrow",
+            "slot": "QB",
+            "points": 12.24
+          },
+          {
+            "playerId": 4258173,
+            "name": "Nico Collins",
+            "slot": "WR",
+            "points": 4.5
           }
         ]
       },
@@ -10908,6 +10838,75 @@
         ]
       },
       {
+        "teamId": 6,
+        "week": 13,
+        "slots": {
+          "QB": 10.56,
+          "TE": 14.8,
+          "FLEX": 10.7,
+          "D/ST": 8.0,
+          "K": 3.0
+        },
+        "RB": 37.5,
+        "WR": 50.4,
+        "players": [
+          {
+            "playerId": 4567750,
+            "name": "Emeka Egbuka",
+            "slot": "FLEX",
+            "points": 10.7
+          },
+          {
+            "playerId": 4360310,
+            "name": "Trevor Lawrence",
+            "slot": "QB",
+            "points": 10.56
+          },
+          {
+            "playerId": 4426502,
+            "name": "Drake London",
+            "slot": "WR",
+            "points": 22.8
+          },
+          {
+            "playerId": -16023,
+            "name": "Steelers D/ST",
+            "slot": "D/ST",
+            "points": 8.0
+          },
+          {
+            "playerId": 4701936,
+            "name": "Matthew Golden",
+            "slot": "WR",
+            "points": 27.6
+          },
+          {
+            "playerId": 4373626,
+            "name": "Tyler Allgeier",
+            "slot": "RB",
+            "points": 23.8
+          },
+          {
+            "playerId": 2971573,
+            "name": "Ka'imi Fairbairn",
+            "slot": "K",
+            "points": 3.0
+          },
+          {
+            "playerId": 3040151,
+            "name": "George Kittle",
+            "slot": "TE",
+            "points": 14.8
+          },
+          {
+            "playerId": 3916148,
+            "name": "Tony Pollard",
+            "slot": "RB",
+            "points": 13.7
+          }
+        ]
+      },
+      {
         "teamId": 7,
         "week": 1,
         "slots": {
@@ -11732,6 +11731,75 @@
             "name": "Amon-Ra St. Brown",
             "slot": "WR",
             "points": 23.6
+          }
+        ]
+      },
+      {
+        "teamId": 7,
+        "week": 13,
+        "slots": {
+          "QB": 21.16,
+          "TE": 11.1,
+          "FLEX": 43.9,
+          "D/ST": 5.0,
+          "K": 7.0
+        },
+        "RB": 25.7,
+        "WR": 18.1,
+        "players": [
+          {
+            "playerId": -16002,
+            "name": "Bills D/ST",
+            "slot": "D/ST",
+            "points": 5.0
+          },
+          {
+            "playerId": 4685382,
+            "name": "Omarion Hampton",
+            "slot": "RB",
+            "points": 4.9
+          },
+          {
+            "playerId": 4596448,
+            "name": "Bucky Irving",
+            "slot": "RB",
+            "points": 20.8
+          },
+          {
+            "playerId": 4689936,
+            "name": "Jake Bates",
+            "slot": "K",
+            "points": 7.0
+          },
+          {
+            "playerId": 4262921,
+            "name": "Justin Jefferson",
+            "slot": "FLEX",
+            "points": 43.9
+          },
+          {
+            "playerId": 4431611,
+            "name": "Caleb Williams",
+            "slot": "QB",
+            "points": 21.16
+          },
+          {
+            "playerId": 2976212,
+            "name": "Stefon Diggs",
+            "slot": "WR",
+            "points": 6.0
+          },
+          {
+            "playerId": 5083076,
+            "name": "Harold Fannin Jr.",
+            "slot": "TE",
+            "points": 11.1
+          },
+          {
+            "playerId": 4374302,
+            "name": "Amon-Ra St. Brown",
+            "slot": "WR",
+            "points": 12.1
           }
         ]
       },
@@ -12564,6 +12632,75 @@
         ]
       },
       {
+        "teamId": 8,
+        "week": 13,
+        "slots": {
+          "QB": 15.32,
+          "TE": 6.4,
+          "FLEX": 3.4,
+          "D/ST": 3.0,
+          "K": 9.0
+        },
+        "RB": 35.8,
+        "WR": 7.1,
+        "players": [
+          {
+            "playerId": -16004,
+            "name": "Bengals D/ST",
+            "slot": "D/ST",
+            "points": 3.0
+          },
+          {
+            "playerId": 17427,
+            "name": "Cairo Santos",
+            "slot": "K",
+            "points": 9.0
+          },
+          {
+            "playerId": 3046779,
+            "name": "Jared Goff",
+            "slot": "QB",
+            "points": 15.32
+          },
+          {
+            "playerId": 15847,
+            "name": "Travis Kelce",
+            "slot": "TE",
+            "points": 6.4
+          },
+          {
+            "playerId": 4426388,
+            "name": "Jameson Williams",
+            "slot": "FLEX",
+            "points": 3.4
+          },
+          {
+            "playerId": 4361370,
+            "name": "Chris Olave",
+            "slot": "WR",
+            "points": 1.9
+          },
+          {
+            "playerId": 3042519,
+            "name": "Aaron Jones Sr.",
+            "slot": "RB",
+            "points": 16.8
+          },
+          {
+            "playerId": 4567048,
+            "name": "Kenneth Walker III",
+            "slot": "RB",
+            "points": 19.0
+          },
+          {
+            "playerId": 4430878,
+            "name": "Jaxon Smith-Njigba",
+            "slot": "WR",
+            "points": 5.2
+          }
+        ]
+      },
+      {
         "teamId": 9,
         "week": 1,
         "slots": {
@@ -13388,6 +13525,75 @@
             "name": "Chuba Hubbard",
             "slot": "RB",
             "points": 46.0
+          }
+        ]
+      },
+      {
+        "teamId": 9,
+        "week": 13,
+        "slots": {
+          "QB": 21.68,
+          "TE": 10.8,
+          "FLEX": 9.9,
+          "D/ST": 8.0,
+          "K": 10.0
+        },
+        "RB": 36.7,
+        "WR": 23.5,
+        "players": [
+          {
+            "playerId": 4429795,
+            "name": "Jahmyr Gibbs",
+            "slot": "RB",
+            "points": 23.5
+          },
+          {
+            "playerId": 3918298,
+            "name": "Josh Allen",
+            "slot": "QB",
+            "points": 21.68
+          },
+          {
+            "playerId": 3915416,
+            "name": "DJ Moore",
+            "slot": "WR",
+            "points": 7.5
+          },
+          {
+            "playerId": 4241478,
+            "name": "DeVonta Smith",
+            "slot": "WR",
+            "points": 16.0
+          },
+          {
+            "playerId": 4036133,
+            "name": "T.J. Hockenson",
+            "slot": "TE",
+            "points": 10.8
+          },
+          {
+            "playerId": 3150744,
+            "name": "Chase McLaughlin",
+            "slot": "K",
+            "points": 10.0
+          },
+          {
+            "playerId": 4241416,
+            "name": "Chuba Hubbard",
+            "slot": "RB",
+            "points": 13.2
+          },
+          {
+            "playerId": -16012,
+            "name": "Chiefs D/ST",
+            "slot": "D/ST",
+            "points": 8.0
+          },
+          {
+            "playerId": 4047650,
+            "name": "DK Metcalf",
+            "slot": "FLEX",
+            "points": 9.9
           }
         ]
       },
@@ -14218,6 +14424,75 @@
             "points": 7.1
           }
         ]
+      },
+      {
+        "teamId": 10,
+        "week": 13,
+        "slots": {
+          "QB": 0.4,
+          "TE": 16.6,
+          "FLEX": 8.5,
+          "D/ST": 10.0,
+          "K": 7.0
+        },
+        "RB": 31.5,
+        "WR": 27.0,
+        "players": [
+          {
+            "playerId": 4248528,
+            "name": "Christian Watson",
+            "slot": "WR",
+            "points": 22.3
+          },
+          {
+            "playerId": 4595348,
+            "name": "Malik Nabers",
+            "slot": "WR",
+            "points": 4.7
+          },
+          {
+            "playerId": 4430807,
+            "name": "Bijan Robinson",
+            "slot": "RB",
+            "points": 15.2
+          },
+          {
+            "playerId": -16009,
+            "name": "Packers D/ST",
+            "slot": "D/ST",
+            "points": 10.0
+          },
+          {
+            "playerId": 4685278,
+            "name": "Luther Burden III",
+            "slot": "FLEX",
+            "points": 8.5
+          },
+          {
+            "playerId": 3917232,
+            "name": "Tyler Bass",
+            "slot": "K",
+            "points": 7.0
+          },
+          {
+            "playerId": 4576297,
+            "name": "AJ Barner",
+            "slot": "TE",
+            "points": 16.6
+          },
+          {
+            "playerId": 4702555,
+            "name": "Jonah Coleman",
+            "slot": "RB",
+            "points": 16.3
+          },
+          {
+            "playerId": 4426348,
+            "name": "Jayden Daniels",
+            "slot": "QB",
+            "points": 0.4
+          }
+        ]
       }
     ],
     "playerProduction": [
@@ -14232,8 +14507,8 @@
         "teamId": 1,
         "playerId": 4379399,
         "playerName": "James Cook III",
-        "starts": 11,
-        "starterPoints": 218.8
+        "starts": 12,
+        "starterPoints": 233.1
       },
       {
         "teamId": 1,
@@ -14316,8 +14591,8 @@
         "teamId": 1,
         "playerId": 4426354,
         "playerName": "George Pickens",
-        "starts": 9,
-        "starterPoints": 173.5
+        "starts": 10,
+        "starterPoints": 178.8
       },
       {
         "teamId": 1,
@@ -14344,8 +14619,8 @@
         "teamId": 1,
         "playerId": 3953687,
         "playerName": "Brandon Aubrey",
-        "starts": 9,
-        "starterPoints": 82.0
+        "starts": 10,
+        "starterPoints": 86.0
       },
       {
         "teamId": 1,
@@ -14428,8 +14703,8 @@
         "teamId": 1,
         "playerId": 4429096,
         "playerName": "Blake Corum",
-        "starts": 2,
-        "starterPoints": 53.4
+        "starts": 3,
+        "starterPoints": 68.4
       },
       {
         "teamId": 1,
@@ -14442,8 +14717,8 @@
         "teamId": 1,
         "playerId": -16025,
         "playerName": "49ers D/ST",
-        "starts": 2,
-        "starterPoints": 30.0
+        "starts": 3,
+        "starterPoints": 37.0
       },
       {
         "teamId": 1,
@@ -14463,15 +14738,15 @@
         "teamId": 1,
         "playerId": 4871023,
         "playerName": "Carnell Tate",
-        "starts": 1,
-        "starterPoints": 24.1
+        "starts": 2,
+        "starterPoints": 56.8
       },
       {
         "teamId": 1,
         "playerId": 4361050,
         "playerName": "Isaiah Likely",
-        "starts": 1,
-        "starterPoints": 4.0
+        "starts": 2,
+        "starterPoints": 22.7
       },
       {
         "teamId": 1,
@@ -14479,6 +14754,20 @@
         "playerName": "Chase Brown",
         "starts": 1,
         "starterPoints": 4.0
+      },
+      {
+        "teamId": 1,
+        "playerId": 4569173,
+        "playerName": "Rhamondre Stevenson",
+        "starts": 1,
+        "starterPoints": 15.6
+      },
+      {
+        "teamId": 1,
+        "playerId": 4360698,
+        "playerName": "Joe Milton III",
+        "starts": 1,
+        "starterPoints": 9.8
       },
       {
         "teamId": 2,
@@ -14498,8 +14787,8 @@
         "teamId": 2,
         "playerId": 4428331,
         "playerName": "Rashee Rice",
-        "starts": 8,
-        "starterPoints": 90.7
+        "starts": 9,
+        "starterPoints": 99.9
       },
       {
         "teamId": 2,
@@ -14512,8 +14801,8 @@
         "teamId": 2,
         "playerId": 4361579,
         "playerName": "Javonte Williams",
-        "starts": 11,
-        "starterPoints": 199.4
+        "starts": 12,
+        "starterPoints": 207.0
       },
       {
         "teamId": 2,
@@ -14526,22 +14815,22 @@
         "teamId": 2,
         "playerId": 3117251,
         "playerName": "Christian McCaffrey",
-        "starts": 11,
-        "starterPoints": 248.3
+        "starts": 12,
+        "starterPoints": 273.1
       },
       {
         "teamId": 2,
         "playerId": 4572680,
         "playerName": "Tucker Kraft",
-        "starts": 7,
-        "starterPoints": 67.2
+        "starts": 8,
+        "starterPoints": 70.9
       },
       {
         "teamId": 2,
         "playerId": 4686361,
         "playerName": "Cam Little",
-        "starts": 11,
-        "starterPoints": 126.0
+        "starts": 12,
+        "starterPoints": 129.0
       },
       {
         "teamId": 2,
@@ -14561,15 +14850,15 @@
         "teamId": 2,
         "playerId": 4361741,
         "playerName": "Brock Purdy",
-        "starts": 9,
-        "starterPoints": 206.06
+        "starts": 10,
+        "starterPoints": 237.38
       },
       {
         "teamId": 2,
         "playerId": 4431299,
         "playerName": "Rome Odunze",
-        "starts": 2,
-        "starterPoints": 31.7
+        "starts": 3,
+        "starterPoints": 63.6
       },
       {
         "teamId": 2,
@@ -14610,8 +14899,8 @@
         "teamId": 2,
         "playerId": 4040761,
         "playerName": "Devin Singletary",
-        "starts": 1,
-        "starterPoints": 5.9
+        "starts": 2,
+        "starterPoints": 17.1
       },
       {
         "teamId": 2,
@@ -14647,6 +14936,13 @@
         "playerName": "Geno Smith",
         "starts": 1,
         "starterPoints": 13.52
+      },
+      {
+        "teamId": 2,
+        "playerId": -16027,
+        "playerName": "Buccaneers D/ST",
+        "starts": 1,
+        "starterPoints": 11.0
       },
       {
         "teamId": 3,
@@ -14701,8 +14997,8 @@
         "teamId": 3,
         "playerId": 4241389,
         "playerName": "CeeDee Lamb",
-        "starts": 12,
-        "starterPoints": 284.6
+        "starts": 13,
+        "starterPoints": 305.5
       },
       {
         "teamId": 3,
@@ -14722,15 +15018,15 @@
         "teamId": 3,
         "playerId": -16016,
         "playerName": "Vikings D/ST",
-        "starts": 7,
-        "starterPoints": 76.0
+        "starts": 8,
+        "starterPoints": 82.0
       },
       {
         "teamId": 3,
         "playerId": 4567104,
         "playerName": "Will Reichard",
-        "starts": 8,
-        "starterPoints": 75.0
+        "starts": 9,
+        "starterPoints": 88.0
       },
       {
         "teamId": 3,
@@ -14750,8 +15046,8 @@
         "teamId": 3,
         "playerId": 2577417,
         "playerName": "Dak Prescott",
-        "starts": 8,
-        "starterPoints": 173.78
+        "starts": 9,
+        "starterPoints": 181.6
       },
       {
         "teamId": 3,
@@ -14778,8 +15074,8 @@
         "teamId": 3,
         "playerId": 4047365,
         "playerName": "Josh Jacobs",
-        "starts": 3,
-        "starterPoints": 43.8
+        "starts": 4,
+        "starterPoints": 54.5
       },
       {
         "teamId": 3,
@@ -14813,15 +15109,29 @@
         "teamId": 3,
         "playerId": 4362619,
         "playerName": "Chris Rodriguez Jr.",
-        "starts": 1,
-        "starterPoints": 21.8
+        "starts": 2,
+        "starterPoints": 25.0
       },
       {
         "teamId": 3,
         "playerId": 3916433,
         "playerName": "Jakobi Meyers",
+        "starts": 2,
+        "starterPoints": 29.3
+      },
+      {
+        "teamId": 3,
+        "playerId": 4360248,
+        "playerName": "Kyle Pitts Sr.",
         "starts": 1,
-        "starterPoints": 12.0
+        "starterPoints": 7.4
+      },
+      {
+        "teamId": 3,
+        "playerId": 4362238,
+        "playerName": "Chase Brown",
+        "starts": 1,
+        "starterPoints": 10.3
       },
       {
         "teamId": 4,
@@ -14834,8 +15144,8 @@
         "teamId": 4,
         "playerId": 16737,
         "playerName": "Mike Evans",
-        "starts": 5,
-        "starterPoints": 71.9
+        "starts": 6,
+        "starterPoints": 81.3
       },
       {
         "teamId": 4,
@@ -14862,8 +15172,8 @@
         "teamId": 4,
         "playerId": 4430027,
         "playerName": "Sam LaPorta",
-        "starts": 11,
-        "starterPoints": 119.3
+        "starts": 12,
+        "starterPoints": 124.6
       },
       {
         "teamId": 4,
@@ -14890,8 +15200,8 @@
         "teamId": 4,
         "playerId": 4569987,
         "playerName": "Jaylen Warren",
-        "starts": 9,
-        "starterPoints": 148.4
+        "starts": 10,
+        "starterPoints": 160.1
       },
       {
         "teamId": 4,
@@ -14911,8 +15221,8 @@
         "teamId": 4,
         "playerId": 4695883,
         "playerName": "Jalen Coker",
-        "starts": 5,
-        "starterPoints": 37.6
+        "starts": 6,
+        "starterPoints": 39.6
       },
       {
         "teamId": 4,
@@ -14953,8 +15263,8 @@
         "teamId": 4,
         "playerId": 4711533,
         "playerName": "Ollie Gordon II",
-        "starts": 7,
-        "starterPoints": 90.9
+        "starts": 8,
+        "starterPoints": 96.5
       },
       {
         "teamId": 4,
@@ -15016,15 +15326,15 @@
         "teamId": 4,
         "playerId": 4430737,
         "playerName": "Kyren Williams",
-        "starts": 2,
-        "starterPoints": 14.3
+        "starts": 3,
+        "starterPoints": 16.8
       },
       {
         "teamId": 4,
         "playerId": 4036378,
         "playerName": "Jordan Love",
-        "starts": 2,
-        "starterPoints": 48.98
+        "starts": 3,
+        "starterPoints": 74.74
       },
       {
         "teamId": 4,
@@ -15058,8 +15368,8 @@
         "teamId": 4,
         "playerId": 4362081,
         "playerName": "Cameron Dicker",
-        "starts": 2,
-        "starterPoints": 12.0
+        "starts": 3,
+        "starterPoints": 27.0
       },
       {
         "teamId": 4,
@@ -15097,6 +15407,13 @@
         "starterPoints": 1.0
       },
       {
+        "teamId": 4,
+        "playerId": -16021,
+        "playerName": "Eagles D/ST",
+        "starts": 1,
+        "starterPoints": 8.0
+      },
+      {
         "teamId": 5,
         "playerId": 4047646,
         "playerName": "A.J. Brown",
@@ -15114,22 +15431,22 @@
         "teamId": 5,
         "playerId": 4362628,
         "playerName": "Ja'Marr Chase",
-        "starts": 11,
-        "starterPoints": 211.4
+        "starts": 12,
+        "starterPoints": 242.6
       },
       {
         "teamId": 5,
         "playerId": 4259545,
         "playerName": "D'Andre Swift",
-        "starts": 11,
-        "starterPoints": 196.9
+        "starts": 12,
+        "starterPoints": 200.4
       },
       {
         "teamId": 5,
         "playerId": 4361307,
         "playerName": "Trey McBride",
-        "starts": 12,
-        "starterPoints": 207.0
+        "starts": 13,
+        "starterPoints": 220.4
       },
       {
         "teamId": 5,
@@ -15142,15 +15459,15 @@
         "teamId": 5,
         "playerId": 3915511,
         "playerName": "Joe Burrow",
-        "starts": 8,
-        "starterPoints": 214.84
+        "starts": 9,
+        "starterPoints": 227.08
       },
       {
         "teamId": 5,
         "playerId": 4239996,
         "playerName": "Travis Etienne Jr.",
-        "starts": 4,
-        "starterPoints": 41.4
+        "starts": 5,
+        "starterPoints": 56.8
       },
       {
         "teamId": 5,
@@ -15261,8 +15578,8 @@
         "teamId": 5,
         "playerId": -16007,
         "playerName": "Broncos D/ST",
-        "starts": 3,
-        "starterPoints": 15.0
+        "starts": 4,
+        "starterPoints": 25.0
       },
       {
         "teamId": 5,
@@ -15275,8 +15592,8 @@
         "teamId": 5,
         "playerId": 4426385,
         "playerName": "Zach Charbonnet",
-        "starts": 3,
-        "starterPoints": 29.0
+        "starts": 4,
+        "starterPoints": 57.5
       },
       {
         "teamId": 5,
@@ -15289,8 +15606,8 @@
         "teamId": 5,
         "playerId": 4258173,
         "playerName": "Nico Collins",
-        "starts": 4,
-        "starterPoints": 72.9
+        "starts": 5,
+        "starterPoints": 77.4
       },
       {
         "teamId": 5,
@@ -15305,6 +15622,13 @@
         "playerName": "Deebo Samuel Sr.",
         "starts": 1,
         "starterPoints": 7.7
+      },
+      {
+        "teamId": 5,
+        "playerId": 3050478,
+        "playerName": "Jake Elliott",
+        "starts": 1,
+        "starterPoints": 8.0
       },
       {
         "teamId": 6,
@@ -15338,15 +15662,15 @@
         "teamId": 6,
         "playerId": 4567750,
         "playerName": "Emeka Egbuka",
-        "starts": 4,
-        "starterPoints": 36.6
+        "starts": 5,
+        "starterPoints": 47.3
       },
       {
         "teamId": 6,
         "playerId": 4360310,
         "playerName": "Trevor Lawrence",
-        "starts": 9,
-        "starterPoints": 168.7
+        "starts": 10,
+        "starterPoints": 179.26
       },
       {
         "teamId": 6,
@@ -15359,15 +15683,15 @@
         "teamId": 6,
         "playerId": 4426502,
         "playerName": "Drake London",
-        "starts": 11,
-        "starterPoints": 163.3
+        "starts": 12,
+        "starterPoints": 186.1
       },
       {
         "teamId": 6,
         "playerId": -16023,
         "playerName": "Steelers D/ST",
-        "starts": 10,
-        "starterPoints": 95.0
+        "starts": 11,
+        "starterPoints": 103.0
       },
       {
         "teamId": 6,
@@ -15387,15 +15711,15 @@
         "teamId": 6,
         "playerId": 4701936,
         "playerName": "Matthew Golden",
-        "starts": 9,
-        "starterPoints": 163.5
+        "starts": 10,
+        "starterPoints": 191.1
       },
       {
         "teamId": 6,
         "playerId": 3040151,
         "playerName": "George Kittle",
-        "starts": 9,
-        "starterPoints": 138.4
+        "starts": 10,
+        "starterPoints": 153.2
       },
       {
         "teamId": 6,
@@ -15408,22 +15732,22 @@
         "teamId": 6,
         "playerId": 2971573,
         "playerName": "Ka'imi Fairbairn",
-        "starts": 7,
-        "starterPoints": 86.0
+        "starts": 8,
+        "starterPoints": 89.0
       },
       {
         "teamId": 6,
         "playerId": 4373626,
         "playerName": "Tyler Allgeier",
-        "starts": 3,
-        "starterPoints": 20.3
+        "starts": 4,
+        "starterPoints": 44.1
       },
       {
         "teamId": 6,
         "playerId": 3916148,
         "playerName": "Tony Pollard",
-        "starts": 6,
-        "starterPoints": 127.9
+        "starts": 7,
+        "starterPoints": 141.6
       },
       {
         "teamId": 6,
@@ -15464,8 +15788,8 @@
         "teamId": 7,
         "playerId": 4685382,
         "playerName": "Omarion Hampton",
-        "starts": 10,
-        "starterPoints": 113.9
+        "starts": 11,
+        "starterPoints": 118.8
       },
       {
         "teamId": 7,
@@ -15485,22 +15809,22 @@
         "teamId": 7,
         "playerId": 4596448,
         "playerName": "Bucky Irving",
-        "starts": 11,
-        "starterPoints": 215.8
+        "starts": 12,
+        "starterPoints": 236.6
       },
       {
         "teamId": 7,
         "playerId": 4689936,
         "playerName": "Jake Bates",
-        "starts": 9,
-        "starterPoints": 87.0
+        "starts": 10,
+        "starterPoints": 94.0
       },
       {
         "teamId": 7,
         "playerId": 4431611,
         "playerName": "Caleb Williams",
-        "starts": 5,
-        "starterPoints": 95.84
+        "starts": 6,
+        "starterPoints": 117.0
       },
       {
         "teamId": 7,
@@ -15513,8 +15837,8 @@
         "teamId": 7,
         "playerId": 4374302,
         "playerName": "Amon-Ra St. Brown",
-        "starts": 11,
-        "starterPoints": 225.7
+        "starts": 12,
+        "starterPoints": 237.8
       },
       {
         "teamId": 7,
@@ -15583,15 +15907,15 @@
         "teamId": 7,
         "playerId": 4262921,
         "playerName": "Justin Jefferson",
-        "starts": 6,
-        "starterPoints": 77.0
+        "starts": 7,
+        "starterPoints": 120.9
       },
       {
         "teamId": 7,
         "playerId": 5083076,
         "playerName": "Harold Fannin Jr.",
-        "starts": 5,
-        "starterPoints": 77.7
+        "starts": 6,
+        "starterPoints": 88.8
       },
       {
         "teamId": 7,
@@ -15618,8 +15942,8 @@
         "teamId": 7,
         "playerId": -16002,
         "playerName": "Bills D/ST",
-        "starts": 2,
-        "starterPoints": 20.0
+        "starts": 3,
+        "starterPoints": 25.0
       },
       {
         "teamId": 7,
@@ -15632,8 +15956,8 @@
         "teamId": 7,
         "playerId": 2976212,
         "playerName": "Stefon Diggs",
-        "starts": 1,
-        "starterPoints": 8.5
+        "starts": 2,
+        "starterPoints": 14.5
       },
       {
         "teamId": 7,
@@ -15681,8 +16005,8 @@
         "teamId": 8,
         "playerId": 4361370,
         "playerName": "Chris Olave",
-        "starts": 11,
-        "starterPoints": 196.5
+        "starts": 12,
+        "starterPoints": 198.4
       },
       {
         "teamId": 8,
@@ -15695,15 +16019,15 @@
         "teamId": 8,
         "playerId": 4567048,
         "playerName": "Kenneth Walker III",
-        "starts": 8,
-        "starterPoints": 206.4
+        "starts": 9,
+        "starterPoints": 225.4
       },
       {
         "teamId": 8,
         "playerId": 4430878,
         "playerName": "Jaxon Smith-Njigba",
-        "starts": 11,
-        "starterPoints": 307.96
+        "starts": 12,
+        "starterPoints": 313.16
       },
       {
         "teamId": 8,
@@ -15716,15 +16040,15 @@
         "teamId": 8,
         "playerId": 3046779,
         "playerName": "Jared Goff",
-        "starts": 9,
-        "starterPoints": 166.74
+        "starts": 10,
+        "starterPoints": 182.06
       },
       {
         "teamId": 8,
         "playerId": 15847,
         "playerName": "Travis Kelce",
-        "starts": 4,
-        "starterPoints": 31.7
+        "starts": 5,
+        "starterPoints": 38.1
       },
       {
         "teamId": 8,
@@ -15737,8 +16061,8 @@
         "teamId": 8,
         "playerId": 3042519,
         "playerName": "Aaron Jones Sr.",
-        "starts": 5,
-        "starterPoints": 55.6
+        "starts": 6,
+        "starterPoints": 72.4
       },
       {
         "teamId": 8,
@@ -15772,8 +16096,8 @@
         "teamId": 8,
         "playerId": 4426388,
         "playerName": "Jameson Williams",
-        "starts": 5,
-        "starterPoints": 64.3
+        "starts": 6,
+        "starterPoints": 67.7
       },
       {
         "teamId": 8,
@@ -15793,8 +16117,8 @@
         "teamId": 8,
         "playerId": 17427,
         "playerName": "Cairo Santos",
-        "starts": 2,
-        "starterPoints": 16.0
+        "starts": 3,
+        "starterPoints": 25.0
       },
       {
         "teamId": 8,
@@ -15804,18 +16128,25 @@
         "starterPoints": 6.0
       },
       {
+        "teamId": 8,
+        "playerId": -16004,
+        "playerName": "Bengals D/ST",
+        "starts": 1,
+        "starterPoints": 3.0
+      },
+      {
         "teamId": 9,
         "playerId": 4429795,
         "playerName": "Jahmyr Gibbs",
-        "starts": 11,
-        "starterPoints": 342.4
+        "starts": 12,
+        "starterPoints": 365.9
       },
       {
         "teamId": 9,
         "playerId": 3918298,
         "playerName": "Josh Allen",
-        "starts": 11,
-        "starterPoints": 244.72
+        "starts": 12,
+        "starterPoints": 266.4
       },
       {
         "teamId": 9,
@@ -15849,8 +16180,8 @@
         "teamId": 9,
         "playerId": 3150744,
         "playerName": "Chase McLaughlin",
-        "starts": 11,
-        "starterPoints": 102.0
+        "starts": 12,
+        "starterPoints": 112.0
       },
       {
         "teamId": 9,
@@ -15870,8 +16201,8 @@
         "teamId": 9,
         "playerId": 3915416,
         "playerName": "DJ Moore",
-        "starts": 7,
-        "starterPoints": 71.8
+        "starts": 8,
+        "starterPoints": 79.3
       },
       {
         "teamId": 9,
@@ -15884,8 +16215,8 @@
         "teamId": 9,
         "playerId": 4241416,
         "playerName": "Chuba Hubbard",
-        "starts": 9,
-        "starterPoints": 220.7
+        "starts": 10,
+        "starterPoints": 233.9
       },
       {
         "teamId": 9,
@@ -15912,8 +16243,8 @@
         "teamId": 9,
         "playerId": 4047650,
         "playerName": "DK Metcalf",
-        "starts": 2,
-        "starterPoints": 12.9
+        "starts": 3,
+        "starterPoints": 22.8
       },
       {
         "teamId": 9,
@@ -15926,8 +16257,8 @@
         "teamId": 9,
         "playerId": 4241478,
         "playerName": "DeVonta Smith",
-        "starts": 2,
-        "starterPoints": 66.5
+        "starts": 3,
+        "starterPoints": 82.5
       },
       {
         "teamId": 9,
@@ -15940,15 +16271,15 @@
         "teamId": 9,
         "playerId": 4036133,
         "playerName": "T.J. Hockenson",
-        "starts": 4,
-        "starterPoints": 52.9
+        "starts": 5,
+        "starterPoints": 63.7
       },
       {
         "teamId": 9,
         "playerId": -16012,
         "playerName": "Chiefs D/ST",
-        "starts": 4,
-        "starterPoints": 31.0
+        "starts": 5,
+        "starterPoints": 39.0
       },
       {
         "teamId": 9,
@@ -15982,15 +16313,15 @@
         "teamId": 10,
         "playerId": 4248528,
         "playerName": "Christian Watson",
-        "starts": 10,
-        "starterPoints": 191.6
+        "starts": 11,
+        "starterPoints": 213.9
       },
       {
         "teamId": 10,
         "playerId": 4430807,
         "playerName": "Bijan Robinson",
-        "starts": 11,
-        "starterPoints": 232.0
+        "starts": 12,
+        "starterPoints": 247.2
       },
       {
         "teamId": 10,
@@ -16017,8 +16348,8 @@
         "teamId": 10,
         "playerId": 4685278,
         "playerName": "Luther Burden III",
-        "starts": 9,
-        "starterPoints": 117.9
+        "starts": 10,
+        "starterPoints": 126.4
       },
       {
         "teamId": 10,
@@ -16038,8 +16369,8 @@
         "teamId": 10,
         "playerId": 4426348,
         "playerName": "Jayden Daniels",
-        "starts": 9,
-        "starterPoints": 164.12
+        "starts": 10,
+        "starterPoints": 164.52
       },
       {
         "teamId": 10,
@@ -16101,8 +16432,8 @@
         "teamId": 10,
         "playerId": -16009,
         "playerName": "Packers D/ST",
-        "starts": 1,
-        "starterPoints": 10.0
+        "starts": 2,
+        "starterPoints": 20.0
       },
       {
         "teamId": 10,
@@ -16136,8 +16467,8 @@
         "teamId": 10,
         "playerId": 3917232,
         "playerName": "Tyler Bass",
-        "starts": 5,
-        "starterPoints": 64.0
+        "starts": 6,
+        "starterPoints": 71.0
       },
       {
         "teamId": 10,
@@ -16150,8 +16481,8 @@
         "teamId": 10,
         "playerId": 4702555,
         "playerName": "Jonah Coleman",
-        "starts": 3,
-        "starterPoints": 70.9
+        "starts": 4,
+        "starterPoints": 87.2
       },
       {
         "teamId": 10,
@@ -16164,8 +16495,8 @@
         "teamId": 10,
         "playerId": 4595348,
         "playerName": "Malik Nabers",
-        "starts": 1,
-        "starterPoints": 11.7
+        "starts": 2,
+        "starterPoints": 16.4
       },
       {
         "teamId": 10,
@@ -16173,6 +16504,13 @@
         "playerName": "Michael Mayer",
         "starts": 1,
         "starterPoints": 18.3
+      },
+      {
+        "teamId": 10,
+        "playerId": 4576297,
+        "playerName": "AJ Barner",
+        "starts": 1,
+        "starterPoints": 16.6
       }
     ]
   },
@@ -16181,7 +16519,7 @@
       "teamId": 1,
       "playerId": 4379399,
       "playerName": "James Cook III",
-      "lineupSlotId": 2,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183609888
     },
@@ -16197,7 +16535,7 @@
       "teamId": 1,
       "playerId": 4426354,
       "playerName": "George Pickens",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790358422476
     },
@@ -16213,7 +16551,7 @@
       "teamId": 1,
       "playerId": 3953687,
       "playerName": "Brandon Aubrey",
-      "lineupSlotId": 17,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790698956994
     },
@@ -16277,7 +16615,7 @@
       "teamId": 1,
       "playerId": 4688380,
       "playerName": "Cam Ward",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082203
     },
@@ -16285,7 +16623,7 @@
       "teamId": 1,
       "playerId": 4360698,
       "playerName": "Joe Milton III",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082205
     },
@@ -16309,7 +16647,7 @@
       "teamId": 1,
       "playerId": 4569173,
       "playerName": "Rhamondre Stevenson",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1796338156841
     },
@@ -16453,7 +16791,7 @@
       "teamId": 3,
       "playerId": 4241389,
       "playerName": "CeeDee Lamb",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -16461,7 +16799,7 @@
       "teamId": 3,
       "playerId": 4890973,
       "playerName": "Ashton Jeanty",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -16509,7 +16847,7 @@
       "teamId": 3,
       "playerId": 2577417,
       "playerName": "Dak Prescott",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790698956994
     },
@@ -16525,7 +16863,7 @@
       "teamId": 3,
       "playerId": 4882093,
       "playerName": "Bhayshul Tuten",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -16533,7 +16871,7 @@
       "teamId": 3,
       "playerId": 4685472,
       "playerName": "Tetairoa McMillan",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -16549,7 +16887,7 @@
       "teamId": 3,
       "playerId": 4432577,
       "playerName": "C.J. Stroud",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1793780071074
     },
@@ -16557,7 +16895,7 @@
       "teamId": 3,
       "playerId": 4362619,
       "playerName": "Chris Rodriguez Jr.",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795596392917
     },
@@ -16565,7 +16903,7 @@
       "teamId": 3,
       "playerId": 4362238,
       "playerName": "Chase Brown",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1796338156841
     },
@@ -16941,7 +17279,7 @@
       "teamId": 6,
       "playerId": 4373626,
       "playerName": "Tyler Allgeier",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1791394569002
     },
@@ -16957,7 +17295,7 @@
       "teamId": 6,
       "playerId": 4242335,
       "playerName": "Jonathan Taylor",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795809086225
     },
@@ -17237,7 +17575,7 @@
       "teamId": 9,
       "playerId": 3043078,
       "playerName": "Derrick Henry",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -17253,7 +17591,7 @@
       "teamId": 9,
       "playerId": 4569618,
       "playerName": "Garrett Wilson",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -17261,7 +17599,7 @@
       "teamId": 9,
       "playerId": 3915416,
       "playerName": "DJ Moore",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -17269,7 +17607,7 @@
       "teamId": 9,
       "playerId": 4047650,
       "playerName": "DK Metcalf",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -17373,7 +17711,7 @@
       "teamId": 10,
       "playerId": 4432665,
       "playerName": "Brock Bowers",
-      "lineupSlotId": 20,
+      "lineupSlotId": 6,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619129
     },
@@ -17381,7 +17719,7 @@
       "teamId": 10,
       "playerId": 4612826,
       "playerName": "Ladd McConkey",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -17389,7 +17727,7 @@
       "teamId": 10,
       "playerId": 4685278,
       "playerName": "Luther Burden III",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -17405,7 +17743,7 @@
       "teamId": 10,
       "playerId": 4426348,
       "playerName": "Jayden Daniels",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -17413,7 +17751,7 @@
       "teamId": 10,
       "playerId": 4688813,
       "playerName": "Josh Downs",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -17453,7 +17791,7 @@
       "teamId": 10,
       "playerId": 4837248,
       "playerName": "Fernando Mendoza",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795055648203
     },
@@ -17461,7 +17799,7 @@
       "teamId": 10,
       "playerId": 4595348,
       "playerName": "Malik Nabers",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
     },
@@ -17469,7 +17807,7 @@
       "teamId": 10,
       "playerId": -16009,
       "playerName": "Packers D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796216271767
     },
@@ -17477,7 +17815,7 @@
       "teamId": 10,
       "playerId": 4576297,
       "playerName": "AJ Barner",
-      "lineupSlotId": 6,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796216358255
     },
@@ -17485,10 +17823,10 @@
       "teamId": 10,
       "playerId": -16005,
       "playerName": "Browns D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796408061204
     }
   ],
-  "currentRosterAsOfWeek": 13
+  "currentRosterAsOfWeek": 14
 }
