@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-09T02:37:54.894377+00:00"
+    "updatedAt": "2026-12-09T16:45:27.436420+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-09T02:37:54.894398+00:00",
+  "updatedAt": "2026-12-09T16:45:27.436445+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 24,
+      "transactionRecordCount": 49,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -5536,6 +5536,400 @@
     ],
     "transactions": [
       {
+        "id": "e0a2e8f7-47a4-409e-adc4-b962c4af11a5",
+        "type": "WAIVER",
+        "status": "FAILED_PLAYERALREADYDROPPED",
+        "executionDate": null,
+        "processDate": 1796807198006,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4686422,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 3,
+            "playerName": null
+          },
+          {
+            "playerId": 4430539,
+            "type": "DROP",
+            "fromTeamId": 3,
+            "toTeamId": 0,
+            "playerName": "Brenton Strange"
+          }
+        ]
+      },
+      {
+        "id": "ff14d8b7-9856-4625-8e93-2bf3b7eca422",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1796807198005,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16003,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Bears D/ST"
+          },
+          {
+            "playerId": -16034,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Texans D/ST"
+          }
+        ]
+      },
+      {
+        "id": "5d8cb2d3-1289-419d-8a9c-537f1d471c49",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796807198005,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4912274,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 3,
+            "playerName": "Sione Vaki"
+          }
+        ]
+      },
+      {
+        "id": "2db0f553-4ad7-4ea4-93ec-2bec8a7181ca",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1796807198005,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4912274,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 2,
+            "playerName": "Sione Vaki"
+          },
+          {
+            "playerId": 4426338,
+            "type": "DROP",
+            "fromTeamId": 2,
+            "toTeamId": 0,
+            "playerName": "Bo Nix"
+          }
+        ]
+      },
+      {
+        "id": "68e06cd8-8f5a-49ad-a5ce-487133cf4dfe",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796807198005,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4568490,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 3,
+            "playerName": "RJ Harvey"
+          },
+          {
+            "playerId": 4430539,
+            "type": "DROP",
+            "fromTeamId": 3,
+            "toTeamId": 0,
+            "playerName": "Brenton Strange"
+          }
+        ]
+      },
+      {
+        "id": "b8b16c65-4eb1-4188-ace9-7421036887bd",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1796807198005,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4600981,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 7,
+            "playerName": "Pat Bryant"
+          },
+          {
+            "playerId": 4432708,
+            "type": "DROP",
+            "fromTeamId": 7,
+            "toTeamId": 0,
+            "playerName": "Marvin Harrison Jr."
+          }
+        ]
+      },
+      {
+        "id": "5724bb75-847f-4bfa-a4d8-93c13821c414",
+        "type": "WAIVER",
+        "status": "FAILED_PLAYERALREADYDROPPED",
+        "executionDate": null,
+        "processDate": 1796807198005,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4243331,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 2,
+            "playerName": null
+          },
+          {
+            "playerId": 4426338,
+            "type": "DROP",
+            "fromTeamId": 2,
+            "toTeamId": 0,
+            "playerName": "Bo Nix"
+          }
+        ]
+      },
+      {
+        "id": "e180cd18-94b7-4745-b559-bd8c4983ec79",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1796807198005,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16003,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 7,
+            "playerName": "Bears D/ST"
+          },
+          {
+            "playerId": 4361411,
+            "type": "DROP",
+            "fromTeamId": 7,
+            "toTeamId": 0,
+            "playerName": "Pat Freiermuth"
+          }
+        ]
+      },
+      {
+        "id": "36ec2097-ff9a-4903-a96b-4df9c83e8b24",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1796807198004,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16003,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "Bears D/ST"
+          },
+          {
+            "playerId": -16004,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Bengals D/ST"
+          }
+        ]
+      },
+      {
+        "id": "d3e4e407-566f-4722-b807-8e54b38e9aaa",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796807198004,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4571557,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 7,
+            "playerName": "Spencer Shrader"
+          },
+          {
+            "playerId": 4689936,
+            "type": "DROP",
+            "fromTeamId": 7,
+            "toTeamId": 0,
+            "playerName": "Jake Bates"
+          }
+        ]
+      },
+      {
+        "id": "8450b71f-50e1-4670-9f2e-d49b74250418",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1796807198004,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4571557,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Spencer Shrader"
+          },
+          {
+            "playerId": 3050478,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Jake Elliott"
+          }
+        ]
+      },
+      {
+        "id": "888e6ba4-dfcb-4756-a4f4-1f9129a17f8e",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796807198004,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4600981,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 3,
+            "playerName": "Pat Bryant"
+          },
+          {
+            "playerId": 4362619,
+            "type": "DROP",
+            "fromTeamId": 3,
+            "toTeamId": 0,
+            "playerName": "Chris Rodriguez Jr."
+          }
+        ]
+      },
+      {
+        "id": "762f5f0d-51cc-4901-bb6b-47931c20c8c2",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796807198004,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16003,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 2,
+            "playerName": "Bears D/ST"
+          },
+          {
+            "playerId": 4426338,
+            "type": "DROP",
+            "fromTeamId": 2,
+            "toTeamId": 0,
+            "playerName": "Bo Nix"
+          }
+        ]
+      },
+      {
+        "id": "57a53611-9878-4b39-9139-bd8999a9a730",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796807198003,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4242557,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Colby Parkinson"
+          },
+          {
+            "playerId": 3912547,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "65dce165-fa5e-4862-9934-57ee8c8239bd",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1796807198003,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4258620,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Andre Szmyt"
+          },
+          {
+            "playerId": 4038815,
+            "type": "DROP",
+            "fromTeamId": 1,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "f704fc4b-2349-43e9-bccf-11ab06401559",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4432762,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Shedeur Sanders"
+          }
+        ]
+      },
+      {
+        "id": "f7ca7e09-8177-41d9-b312-e1733a9e908f",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 5081397,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Dylan Sampson"
+          },
+          {
+            "playerId": 4682648,
+            "type": "DROP",
+            "fromTeamId": 1,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
         "id": "f624cebb-7536-4561-af94-37332b2b3370",
         "type": "WAIVER",
         "status": "CANCELED",
@@ -5584,6 +5978,23 @@
         ]
       },
       {
+        "id": "897f977a-ccdf-41c5-964c-e67a8bb0bfd8",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4597500,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Adonai Mitchell"
+          }
+        ]
+      },
+      {
         "id": "477e4c28-84c8-4e68-931e-a5a6fa8b329d",
         "type": "WAIVER",
         "status": "CANCELED",
@@ -5596,7 +6007,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 3,
-            "playerName": null
+            "playerName": "Pat Bryant"
           }
         ]
       }
@@ -16651,14 +17062,6 @@
     },
     {
       "teamId": 1,
-      "playerId": 4038815,
-      "playerName": "Rico Dowdle",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1792663703900
-    },
-    {
-      "teamId": 1,
       "playerId": -16025,
       "playerName": "49ers D/ST",
       "lineupSlotId": 16,
@@ -16707,19 +17110,35 @@
     },
     {
       "teamId": 1,
-      "playerId": 4682648,
-      "playerName": "Malachi Fields",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796215910825
-    },
-    {
-      "teamId": 1,
       "playerId": 4569173,
       "playerName": "Rhamondre Stevenson",
       "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1796338156841
+    },
+    {
+      "teamId": 1,
+      "playerId": 4258620,
+      "playerName": "Andre Szmyt",
+      "lineupSlotId": 17,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796807198003
+    },
+    {
+      "teamId": 1,
+      "playerId": 4597500,
+      "playerName": "Adonai Mitchell",
+      "lineupSlotId": 4,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796825464571
+    },
+    {
+      "teamId": 1,
+      "playerId": 5081397,
+      "playerName": "Dylan Sampson",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796830771139
     },
     {
       "teamId": 2,
@@ -16835,14 +17254,6 @@
     },
     {
       "teamId": 2,
-      "playerId": 4426338,
-      "playerName": "Bo Nix",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796256455368
-    },
-    {
-      "teamId": 2,
       "playerId": 4879194,
       "playerName": "Josh Cameron",
       "lineupSlotId": 20,
@@ -16856,6 +17267,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796404186228
+    },
+    {
+      "teamId": 2,
+      "playerId": -16003,
+      "playerName": "Bears D/ST",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796807198004
     },
     {
       "teamId": 3,
@@ -16947,27 +17366,11 @@
     },
     {
       "teamId": 3,
-      "playerId": 4430539,
-      "playerName": "Brenton Strange",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1793173944113
-    },
-    {
-      "teamId": 3,
       "playerId": 4432577,
       "playerName": "C.J. Stroud",
       "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1793780071074
-    },
-    {
-      "teamId": 3,
-      "playerId": 4362619,
-      "playerName": "Chris Rodriguez Jr.",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795596392917
     },
     {
       "teamId": 3,
@@ -16984,6 +17387,30 @@
       "lineupSlotId": 6,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796373528676
+    },
+    {
+      "teamId": 3,
+      "playerId": 4600981,
+      "playerName": "Pat Bryant",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796807198004
+    },
+    {
+      "teamId": 3,
+      "playerId": 4912274,
+      "playerName": "Sione Vaki",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796807198005
+    },
+    {
+      "teamId": 3,
+      "playerId": 4568490,
+      "playerName": "RJ Harvey",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796807198006
     },
     {
       "teamId": 4,
@@ -17227,19 +17654,19 @@
     },
     {
       "teamId": 5,
-      "playerId": 3912547,
-      "playerName": "Sam Darnold",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796200082205
-    },
-    {
-      "teamId": 5,
       "playerId": 3050478,
       "playerName": "Jake Elliott",
       "lineupSlotId": 17,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796389055048
+    },
+    {
+      "teamId": 5,
+      "playerId": 4242557,
+      "playerName": "Colby Parkinson",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796807198004
     },
     {
       "teamId": 6,
@@ -17381,7 +17808,7 @@
       "teamId": 7,
       "playerId": 4374302,
       "playerName": "Amon-Ra St. Brown",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616249
     },
@@ -17397,7 +17824,7 @@
       "teamId": 7,
       "playerId": 4596448,
       "playerName": "Bucky Irving",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -17421,7 +17848,7 @@
       "teamId": 7,
       "playerId": 3139477,
       "playerName": "Patrick Mahomes",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -17437,7 +17864,7 @@
       "teamId": 7,
       "playerId": 4262921,
       "playerName": "Justin Jefferson",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1792642500622
     },
@@ -17445,7 +17872,7 @@
       "teamId": 7,
       "playerId": 5083076,
       "playerName": "Harold Fannin Jr.",
-      "lineupSlotId": 20,
+      "lineupSlotId": 6,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1792642500622
     },
@@ -17453,7 +17880,7 @@
       "teamId": 7,
       "playerId": 4685702,
       "playerName": "Quinshon Judkins",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
@@ -17467,17 +17894,9 @@
     },
     {
       "teamId": 7,
-      "playerId": 4689936,
-      "playerName": "Jake Bates",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1793803278625
-    },
-    {
-      "teamId": 7,
       "playerId": -16002,
       "playerName": "Bills D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1794474702444
     },
@@ -17504,6 +17923,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795121239654
+    },
+    {
+      "teamId": 7,
+      "playerId": 4571557,
+      "playerName": "Spencer Shrader",
+      "lineupSlotId": 17,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796807198004
     },
     {
       "teamId": 8,
@@ -17880,6 +18307,14 @@
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796408061204
+    },
+    {
+      "teamId": 10,
+      "playerId": 4432762,
+      "playerName": "Shedeur Sanders",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796821448747
     }
   ],
   "currentRosterAsOfWeek": 14
