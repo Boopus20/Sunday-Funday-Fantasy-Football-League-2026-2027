@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-08T16:44:00.745544+00:00"
+    "updatedAt": "2026-12-09T02:37:54.894377+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-08T16:44:00.745562+00:00",
+  "updatedAt": "2026-12-09T02:37:54.894398+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 18,
+      "transactionRecordCount": 24,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -5534,7 +5534,73 @@
         "playerName": "Chase McLaughlin"
       }
     ],
-    "transactions": [],
+    "transactions": [
+      {
+        "id": "f624cebb-7536-4561-af94-37332b2b3370",
+        "type": "WAIVER",
+        "status": "CANCELED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4568490,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 3,
+            "playerName": "RJ Harvey"
+          },
+          {
+            "playerId": 4362619,
+            "type": "DROP",
+            "fromTeamId": 3,
+            "toTeamId": 0,
+            "playerName": "Chris Rodriguez Jr."
+          }
+        ]
+      },
+      {
+        "id": "17ca82e7-4c0f-48cb-a400-9f59ebcde4cf",
+        "type": "WAIVER",
+        "status": "CANCELED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4568490,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "RJ Harvey"
+          },
+          {
+            "playerId": 4431431,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Corey Kiner"
+          }
+        ]
+      },
+      {
+        "id": "477e4c28-84c8-4e68-931e-a5a6fa8b329d",
+        "type": "WAIVER",
+        "status": "CANCELED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4600981,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 3,
+            "playerName": null
+          }
+        ]
+      }
+    ],
     "weeklyPositions": [
       {
         "teamId": 1,
@@ -17467,7 +17533,7 @@
       "teamId": 8,
       "playerId": 4427366,
       "playerName": "Breece Hall",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616904
     },
@@ -17539,7 +17605,7 @@
       "teamId": 8,
       "playerId": 3042519,
       "playerName": "Aaron Jones Sr.",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1791298864925
     },
@@ -17715,7 +17781,7 @@
       "teamId": 10,
       "playerId": 4612826,
       "playerName": "Ladd McConkey",
-      "lineupSlotId": 4,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -17747,7 +17813,7 @@
       "teamId": 10,
       "playerId": 4688813,
       "playerName": "Josh Downs",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -17795,7 +17861,7 @@
       "teamId": 10,
       "playerId": 4595348,
       "playerName": "Malik Nabers",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
     },
