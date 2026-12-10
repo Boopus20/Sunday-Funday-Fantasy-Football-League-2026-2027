@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-09T16:45:27.436420+00:00"
+    "updatedAt": "2026-12-10T06:52:50.758229+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-09T16:45:27.436445+00:00",
+  "updatedAt": "2026-12-10T06:52:50.758249+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 49,
+      "transactionRecordCount": 54,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -5978,6 +5978,30 @@
         ]
       },
       {
+        "id": "645aa81b-65b6-4b1b-8b19-a909b0b22109",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4249087,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Matt Gay"
+          },
+          {
+            "playerId": 3050478,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Jake Elliott"
+          }
+        ]
+      },
+      {
         "id": "897f977a-ccdf-41c5-964c-e67a8bb0bfd8",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6008,6 +6032,30 @@
             "fromTeamId": 0,
             "toTeamId": 3,
             "playerName": "Pat Bryant"
+          }
+        ]
+      },
+      {
+        "id": "8f09dc02-7c68-43e2-bbbc-6074d30c39a9",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4569682,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Audric Estime"
+          },
+          {
+            "playerId": 4241463,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": null
           }
         ]
       }
@@ -17304,7 +17352,7 @@
       "teamId": 3,
       "playerId": 4431459,
       "playerName": "Tyler Warren",
-      "lineupSlotId": 20,
+      "lineupSlotId": 6,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -17384,7 +17432,7 @@
       "teamId": 3,
       "playerId": 4360248,
       "playerName": "Kyle Pitts Sr.",
-      "lineupSlotId": 6,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796373528676
     },
@@ -17494,14 +17542,6 @@
     },
     {
       "teamId": 4,
-      "playerId": 4035538,
-      "playerName": "David Montgomery",
-      "lineupSlotId": 20,
-      "acquisitionType": "TRADE",
-      "acquisitionDate": 1794148971959
-    },
-    {
-      "teamId": 4,
       "playerId": 4036378,
       "playerName": "Jordan Love",
       "lineupSlotId": 0,
@@ -17552,7 +17592,7 @@
       "teamId": 5,
       "playerId": 4361307,
       "playerName": "Trey McBride",
-      "lineupSlotId": 6,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183614122
     },
@@ -17654,19 +17694,19 @@
     },
     {
       "teamId": 5,
-      "playerId": 3050478,
-      "playerName": "Jake Elliott",
-      "lineupSlotId": 17,
+      "playerId": 4242557,
+      "playerName": "Colby Parkinson",
+      "lineupSlotId": 6,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796389055048
+      "acquisitionDate": 1796807198004
     },
     {
       "teamId": 5,
-      "playerId": 4242557,
-      "playerName": "Colby Parkinson",
-      "lineupSlotId": 20,
+      "playerId": 4249087,
+      "playerName": "Matt Gay",
+      "lineupSlotId": 17,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796807198004
+      "acquisitionDate": 1796864927272
     },
     {
       "teamId": 6,
@@ -17798,11 +17838,11 @@
     },
     {
       "teamId": 6,
-      "playerId": 4241463,
-      "playerName": "Jerry Jeudy",
+      "playerId": 4569682,
+      "playerName": "Audric Estime",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796515536271
+      "acquisitionDate": 1796840462546
     },
     {
       "teamId": 7,
