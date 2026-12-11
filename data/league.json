@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-11T00:12:03.428180+00:00"
+    "updatedAt": "2026-12-11T07:59:44.094110+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-11T00:12:03.428202+00:00",
+  "updatedAt": "2026-12-11T07:59:44.094130+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 56,
+      "transactionRecordCount": 63,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -6002,6 +6002,30 @@
         ]
       },
       {
+        "id": "4e382314-45c2-49d8-a744-73f05a5e0791",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4430539,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 2,
+            "playerName": "Brenton Strange"
+          },
+          {
+            "playerId": 4040761,
+            "type": "DROP",
+            "fromTeamId": 2,
+            "toTeamId": 0,
+            "playerName": "Devin Singletary"
+          }
+        ]
+      },
+      {
         "id": "93aa8396-67f8-4c44-83ef-eb4bf4585928",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6080,6 +6104,23 @@
             "fromTeamId": 6,
             "toTeamId": 0,
             "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "8953337b-e63e-4b07-a368-523279dfa0fb",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4682745,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 4,
+            "playerName": "Jaylen Wright"
           }
         ]
       }
@@ -17272,7 +17313,7 @@
       "teamId": 2,
       "playerId": 4572680,
       "playerName": "Tucker Kraft",
-      "lineupSlotId": 6,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -17288,7 +17329,7 @@
       "teamId": 2,
       "playerId": 4385690,
       "playerName": "Dalton Kincaid",
-      "lineupSlotId": 20,
+      "lineupSlotId": 6,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -17304,7 +17345,7 @@
       "teamId": 2,
       "playerId": -16026,
       "playerName": "Seahawks D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -17334,19 +17375,19 @@
     },
     {
       "teamId": 2,
-      "playerId": 4040761,
-      "playerName": "Devin Singletary",
-      "lineupSlotId": 20,
+      "playerId": -16003,
+      "playerName": "Bears D/ST",
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796404186228
+      "acquisitionDate": 1796807198004
     },
     {
       "teamId": 2,
-      "playerId": -16003,
-      "playerName": "Bears D/ST",
+      "playerId": 4430539,
+      "playerName": "Brenton Strange",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796807198004
+      "acquisitionDate": 1796963231705
     },
     {
       "teamId": 3,
@@ -17424,7 +17465,7 @@
       "teamId": 3,
       "playerId": 4882093,
       "playerName": "Bhayshul Tuten",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -17480,7 +17521,7 @@
       "teamId": 3,
       "playerId": 4568490,
       "playerName": "RJ Harvey",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198006
     },
@@ -17528,7 +17569,7 @@
       "teamId": 4,
       "playerId": 4695883,
       "playerName": "Jalen Coker",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1789542364751
     },
@@ -17544,7 +17585,7 @@
       "teamId": 4,
       "playerId": 4239993,
       "playerName": "Tee Higgins",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790358422476
     },
@@ -17552,7 +17593,7 @@
       "teamId": 4,
       "playerId": 4711533,
       "playerName": "Ollie Gordon II",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1790755002662
     },
@@ -17584,7 +17625,7 @@
       "teamId": 4,
       "playerId": 4373678,
       "playerName": "Khalil Shakir",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1794400857453
     },
@@ -17603,6 +17644,14 @@
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082203
+    },
+    {
+      "teamId": 4,
+      "playerId": 4682745,
+      "playerName": "Jaylen Wright",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1796951352484
     },
     {
       "teamId": 5,
