@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-10T06:52:50.758229+00:00"
+    "updatedAt": "2026-12-11T00:12:03.428180+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-10T06:52:50.758249+00:00",
+  "updatedAt": "2026-12-11T00:12:03.428202+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 54,
+      "transactionRecordCount": 56,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -5998,6 +5998,30 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": "Jake Elliott"
+          }
+        ]
+      },
+      {
+        "id": "93aa8396-67f8-4c44-83ef-eb4bf4585928",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16013,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "Raiders D/ST"
+          },
+          {
+            "playerId": -16004,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Bengals D/ST"
           }
         ]
       },
@@ -18094,17 +18118,17 @@
     },
     {
       "teamId": 8,
-      "playerId": -16004,
-      "playerName": "Bengals D/ST",
+      "playerId": -16013,
+      "playerName": "Raiders D/ST",
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796565567775
+      "acquisitionDate": 1796909699210
     },
     {
       "teamId": 9,
       "playerId": 3043078,
       "playerName": "Derrick Henry",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -18200,7 +18224,7 @@
       "teamId": 9,
       "playerId": 4429795,
       "playerName": "Jahmyr Gibbs",
-      "lineupSlotId": 2,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795675597301
     },
