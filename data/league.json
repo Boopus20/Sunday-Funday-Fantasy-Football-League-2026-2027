@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-11T15:07:05.776408+00:00"
+    "updatedAt": "2026-12-12T07:44:14.967625+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-11T15:07:05.776428+00:00",
+  "updatedAt": "2026-12-12T07:44:14.967646+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 63,
+      "transactionRecordCount": 68,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -5548,7 +5548,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 3,
-            "playerName": null
+            "playerName": "Xavier Hutchinson"
           },
           {
             "playerId": 4430539,
@@ -5925,7 +5925,7 @@
             "type": "DROP",
             "fromTeamId": 1,
             "toTeamId": 0,
-            "playerName": null
+            "playerName": "Malachi Fields"
           }
         ]
       },
@@ -6002,6 +6002,30 @@
         ]
       },
       {
+        "id": "a7b75876-6d17-44b9-b6da-54fa17f8330a",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4883647,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": null
+          },
+          {
+            "playerId": 4360698,
+            "type": "DROP",
+            "fromTeamId": 1,
+            "toTeamId": 0,
+            "playerName": "Joe Milton III"
+          }
+        ]
+      },
+      {
         "id": "4e382314-45c2-49d8-a744-73f05a5e0791",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6050,6 +6074,23 @@
         ]
       },
       {
+        "id": "e306bbd8-022e-49bd-8ac3-662790f0c820",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4682648,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 7,
+            "playerName": "Malachi Fields"
+          }
+        ]
+      },
+      {
         "id": "897f977a-ccdf-41c5-964c-e67a8bb0bfd8",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6080,6 +6121,30 @@
             "fromTeamId": 0,
             "toTeamId": 3,
             "playerName": "Pat Bryant"
+          }
+        ]
+      },
+      {
+        "id": "f13b44bc-3f02-459c-a046-4bd5a2bb4950",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4686422,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Xavier Hutchinson"
+          },
+          {
+            "playerId": 4883647,
+            "type": "DROP",
+            "fromTeamId": 1,
+            "toTeamId": 0,
+            "playerName": null
           }
         ]
       },
@@ -17215,14 +17280,6 @@
     },
     {
       "teamId": 1,
-      "playerId": 4360698,
-      "playerName": "Joe Milton III",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796200082205
-    },
-    {
-      "teamId": 1,
       "playerId": 4569173,
       "playerName": "Rhamondre Stevenson",
       "lineupSlotId": 2,
@@ -17252,6 +17309,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796830771139
+    },
+    {
+      "teamId": 1,
+      "playerId": 4686422,
+      "playerName": "Xavier Hutchinson",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797040107621
     },
     {
       "teamId": 2,
@@ -17993,7 +18058,7 @@
       "teamId": 7,
       "playerId": 4685702,
       "playerName": "Quinshon Judkins",
-      "lineupSlotId": 23,
+      "lineupSlotId": 21,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
@@ -18044,6 +18109,14 @@
       "lineupSlotId": 17,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198004
+    },
+    {
+      "teamId": 7,
+      "playerId": 4682648,
+      "playerName": "Malachi Fields",
+      "lineupSlotId": 23,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797015001111
     },
     {
       "teamId": 8,
@@ -18353,7 +18426,7 @@
       "teamId": 10,
       "playerId": 4688813,
       "playerName": "Josh Downs",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -18401,7 +18474,7 @@
       "teamId": 10,
       "playerId": 4595348,
       "playerName": "Malik Nabers",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
     },
