@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-12T07:44:14.967625+00:00"
+    "updatedAt": "2026-12-13T00:08:55.799926+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-12T07:44:14.967646+00:00",
+  "updatedAt": "2026-12-13T00:08:55.799946+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 68,
+      "transactionRecordCount": 71,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -5926,6 +5926,30 @@
             "fromTeamId": 1,
             "toTeamId": 0,
             "playerName": "Malachi Fields"
+          }
+        ]
+      },
+      {
+        "id": "c1eb1535-30eb-4134-9176-202f85339dc7",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4361529,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Isiah Pacheco"
+          },
+          {
+            "playerId": 4426515,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": "Puka Nacua"
           }
         ]
       },
@@ -17466,7 +17490,7 @@
       "teamId": 3,
       "playerId": 4890973,
       "playerName": "Ashton Jeanty",
-      "lineupSlotId": 2,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -17586,7 +17610,7 @@
       "teamId": 3,
       "playerId": 4568490,
       "playerName": "RJ Harvey",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198006
     },
@@ -17848,14 +17872,6 @@
     },
     {
       "teamId": 6,
-      "playerId": 4426515,
-      "playerName": "Puka Nacua",
-      "lineupSlotId": 20,
-      "acquisitionType": "DRAFT",
-      "acquisitionDate": 1785183613422
-    },
-    {
-      "teamId": 6,
       "playerId": 4426502,
       "playerName": "Drake London",
       "lineupSlotId": 4,
@@ -17981,6 +17997,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796840462546
+    },
+    {
+      "teamId": 6,
+      "playerId": 4361529,
+      "playerName": "Isiah Pacheco",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797111118265
     },
     {
       "teamId": 7,
@@ -18426,7 +18450,7 @@
       "teamId": 10,
       "playerId": 4688813,
       "playerName": "Josh Downs",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -18474,7 +18498,7 @@
       "teamId": 10,
       "playerId": 4595348,
       "playerName": "Malik Nabers",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
     },
