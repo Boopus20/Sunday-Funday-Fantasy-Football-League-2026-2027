@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-13T00:08:55.799926+00:00"
+    "updatedAt": "2026-12-13T13:28:54.225952+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-13T00:08:55.799946+00:00",
+  "updatedAt": "2026-12-13T13:28:54.225964+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 71,
+      "transactionRecordCount": 74,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -17762,7 +17762,7 @@
       "teamId": 5,
       "playerId": 4259545,
       "playerName": "D'Andre Swift",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183614122
     },
@@ -17802,7 +17802,7 @@
       "teamId": 5,
       "playerId": 3126486,
       "playerName": "Deebo Samuel Sr.",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1793868165337
     },
@@ -17842,7 +17842,7 @@
       "teamId": 5,
       "playerId": 4239996,
       "playerName": "Travis Etienne Jr.",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795675597301
     },
@@ -18090,7 +18090,7 @@
       "teamId": 7,
       "playerId": 2976212,
       "playerName": "Stefon Diggs",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
@@ -18138,7 +18138,7 @@
       "teamId": 7,
       "playerId": 4682648,
       "playerName": "Malachi Fields",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797015001111
     },
