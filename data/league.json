@@ -133,19 +133,19 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-13T13:28:54.225952+00:00"
+    "updatedAt": "2026-12-14T05:05:51.361350+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-13T13:28:54.225964+00:00",
+  "updatedAt": "2026-12-14T05:05:51.361378+00:00",
   "currentWeek": 14,
   "completedMatchups": 65,
   "completedWeeks": 13,
   "teams": [
     {
       "id": 1,
-      "name": "Luke Tates 49inch D",
-      "shortName": "Luke Tates 49in",
+      "name": "The Dissapointments",
+      "shortName": "The Dissapointm",
       "wins": 4,
       "losses": 9,
       "ties": 0,
@@ -2424,7 +2424,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 74,
+      "transactionRecordCount": 84,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 211
     },
@@ -17218,7 +17218,7 @@
       "teamId": 1,
       "playerId": 4608686,
       "playerName": "Kyle Monangai",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183609888
     },
@@ -17258,7 +17258,7 @@
       "teamId": 1,
       "playerId": 4429096,
       "playerName": "Blake Corum",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1792642500622
     },
@@ -17602,7 +17602,7 @@
       "teamId": 3,
       "playerId": 4912274,
       "playerName": "Sione Vaki",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198005
     },
@@ -17610,7 +17610,7 @@
       "teamId": 3,
       "playerId": 4568490,
       "playerName": "RJ Harvey",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198006
     },
@@ -18298,7 +18298,7 @@
       "teamId": 9,
       "playerId": 3915416,
       "playerName": "DJ Moore",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -18370,7 +18370,7 @@
       "teamId": 9,
       "playerId": 4429795,
       "playerName": "Jahmyr Gibbs",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795675597301
     },
