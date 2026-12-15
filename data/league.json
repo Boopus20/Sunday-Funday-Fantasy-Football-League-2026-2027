@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-15T12:34:47.329386+00:00"
+    "updatedAt": "2026-12-15T16:49:23.470492+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-15T12:34:47.329406+00:00",
+  "updatedAt": "2026-12-15T16:49:23.470512+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -581,8 +581,8 @@
     },
     {
       "id": 5,
-      "name": "Chasing My Brown Brides Milk",
-      "shortName": "Chasing My Brow",
+      "name": "Chasing My Gay Bride",
+      "shortName": "Chasing My Gay ",
       "wins": 6,
       "losses": 8,
       "ties": 0,
@@ -2255,9 +2255,11 @@
         14
       ],
       "weeksWithPartialRosters": [],
-      "errors": [],
+      "errors": [
+        "ESPN rejected all three paginated transaction filter variants"
+      ],
       "draftAvailable": true,
-      "transactionsAvailable": false,
+      "transactionsAvailable": true,
       "sampleScoreFields": {},
       "playersWithScores": 1260,
       "playersMissingScores": 0,
@@ -2495,11 +2497,21 @@
         {
           "filterVariant": 0,
           "offset": 0,
-          "count": 0
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 1,
+          "offset": 0,
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 2,
+          "offset": 0,
+          "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 0,
-      "transactionHistoryComplete": true,
+      "transactionRecordCount": 1,
+      "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
     "lineupIQ": [
@@ -5718,7 +5730,32 @@
         "playerName": "Chase McLaughlin"
       }
     ],
-    "transactions": [],
+    "transactions": [
+      {
+        "id": "94b7fead-7ade-4d9f-84c3-663e411d6b29",
+        "type": "WAIVER",
+        "status": "CANCELED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3124679,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": null
+          },
+          {
+            "playerId": 4249087,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Matt Gay"
+          }
+        ]
+      }
+    ],
     "weeklyPositions": [
       {
         "teamId": 1,
