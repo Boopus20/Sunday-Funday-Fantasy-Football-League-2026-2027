@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-16T08:03:57.387289+00:00"
+    "updatedAt": "2026-12-16T12:22:05.804813+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-16T08:03:57.387317+00:00",
+  "updatedAt": "2026-12-16T12:22:05.804839+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 2,
+      "transactionRecordCount": 15,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -5732,11 +5732,59 @@
     ],
     "transactions": [
       {
-        "id": "29602112-97a4-4b7d-9470-64f30e0ef4ce",
+        "id": "57d7ebcc-0705-4183-bbd6-4fd5837a67f9",
         "type": "WAIVER",
-        "status": "CANCELED",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
         "executionDate": null,
-        "processDate": null,
+        "processDate": 1797410647781,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16009,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Packers D/ST"
+          },
+          {
+            "playerId": 4242557,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Colby Parkinson"
+          }
+        ]
+      },
+      {
+        "id": "9a205a28-f494-4c94-8801-bee035764b86",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1797410647781,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4429084,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Anthony Richardson Sr."
+          },
+          {
+            "playerId": 4429205,
+            "type": "DROP",
+            "fromTeamId": 10,
+            "toTeamId": 0,
+            "playerName": "Jordan Addison"
+          }
+        ]
+      },
+      {
+        "id": "aeeebc66-a145-4b8c-abac-85fad779cc38",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1797410647780,
         "proposingTeamId": null,
         "items": [
           {
@@ -5744,14 +5792,182 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 5,
-            "playerName": null
+            "playerName": "Raheim Sanders"
           },
           {
-            "playerId": -16034,
+            "playerId": 3116389,
             "type": "DROP",
             "fromTeamId": 5,
             "toTeamId": 0,
-            "playerName": "Texans D/ST"
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "b246f60d-216b-4e18-aabb-5631600ba578",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1797410647780,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16009,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "Packers D/ST"
+          },
+          {
+            "playerId": -16013,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Raiders D/ST"
+          }
+        ]
+      },
+      {
+        "id": "80232a1d-04e7-4b76-b7ea-331c7667dc91",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1797410647780,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16004,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 7,
+            "playerName": "Bengals D/ST"
+          },
+          {
+            "playerId": 4832800,
+            "type": "DROP",
+            "fromTeamId": 7,
+            "toTeamId": 0,
+            "playerName": "Denzel Boston"
+          }
+        ]
+      },
+      {
+        "id": "4237cbab-127d-4feb-8907-e5206546248a",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1797410647780,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4429084,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Anthony Richardson Sr."
+          },
+          {
+            "playerId": 3128429,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": "Courtland Sutton"
+          }
+        ]
+      },
+      {
+        "id": "4d23c1b4-796b-4c7b-9aad-a3578adccf34",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1797410647780,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3124679,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Jason Sanders"
+          },
+          {
+            "playerId": 4576297,
+            "type": "DROP",
+            "fromTeamId": 10,
+            "toTeamId": 0,
+            "playerName": "AJ Barner"
+          }
+        ]
+      },
+      {
+        "id": "058a5c23-5971-4eb7-a479-5301e929726f",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1797410647779,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4430871,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 7,
+            "playerName": "Sean Tucker"
+          },
+          {
+            "playerId": 4361411,
+            "type": "DROP",
+            "fromTeamId": 7,
+            "toTeamId": 0,
+            "playerName": "Pat Freiermuth"
+          }
+        ]
+      },
+      {
+        "id": "3bfa3097-d4a4-43f9-bf1d-d23ea28faf6c",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1797410647779,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16009,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 7,
+            "playerName": "Packers D/ST"
+          },
+          {
+            "playerId": 4682648,
+            "type": "DROP",
+            "fromTeamId": 7,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "f62217c8-f632-40fe-8a96-d6d8042b6819",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1797410647778,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4430871,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Sean Tucker"
+          },
+          {
+            "playerId": 4360635,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
           }
         ]
       },
@@ -5768,7 +5984,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 5,
-            "playerName": null
+            "playerName": "Jason Sanders"
           },
           {
             "playerId": 4249087,
@@ -5776,6 +5992,30 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": "Matt Gay"
+          }
+        ]
+      },
+      {
+        "id": "29602112-97a4-4b7d-9470-64f30e0ef4ce",
+        "type": "WAIVER",
+        "status": "CANCELED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4601080,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Raheim Sanders"
+          },
+          {
+            "playerId": -16034,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Texans D/ST"
           }
         ]
       }
@@ -18141,14 +18381,6 @@
     },
     {
       "teamId": 5,
-      "playerId": 4360635,
-      "playerName": "Chig Okonkwo",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1794069593924
-    },
-    {
-      "teamId": 5,
       "playerId": -16034,
       "playerName": "Texans D/ST",
       "lineupSlotId": 20,
@@ -18181,14 +18413,6 @@
     },
     {
       "teamId": 5,
-      "playerId": 3116389,
-      "playerName": "Samaje Perine",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796200082204
-    },
-    {
-      "teamId": 5,
       "playerId": 4242557,
       "playerName": "Colby Parkinson",
       "lineupSlotId": 20,
@@ -18202,6 +18426,22 @@
       "lineupSlotId": 17,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796864927272
+    },
+    {
+      "teamId": 5,
+      "playerId": 4430871,
+      "playerName": "Sean Tucker",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797410647779
+    },
+    {
+      "teamId": 5,
+      "playerId": 4601080,
+      "playerName": "Raheim Sanders",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797410647780
     },
     {
       "teamId": 6,
@@ -18309,14 +18549,6 @@
     },
     {
       "teamId": 6,
-      "playerId": 3128429,
-      "playerName": "Courtland Sutton",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795007860210
-    },
-    {
-      "teamId": 6,
       "playerId": 4242335,
       "playerName": "Jonathan Taylor",
       "lineupSlotId": 2,
@@ -18340,6 +18572,14 @@
       "acquisitionDate": 1797111118265
     },
     {
+      "teamId": 6,
+      "playerId": 4429084,
+      "playerName": "Anthony Richardson Sr.",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797410647780
+    },
+    {
       "teamId": 7,
       "playerId": 4374302,
       "playerName": "Amon-Ra St. Brown",
@@ -18359,7 +18599,7 @@
       "teamId": 7,
       "playerId": 4596448,
       "playerName": "Bucky Irving",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -18384,14 +18624,6 @@
       "playerId": 3139477,
       "playerName": "Patrick Mahomes",
       "lineupSlotId": 0,
-      "acquisitionType": "DRAFT",
-      "acquisitionDate": 1785183616250
-    },
-    {
-      "teamId": 7,
-      "playerId": 4832800,
-      "playerName": "Denzel Boston",
-      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -18423,7 +18655,7 @@
       "teamId": 7,
       "playerId": 2976212,
       "playerName": "Stefon Diggs",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
@@ -18431,7 +18663,7 @@
       "teamId": 7,
       "playerId": -16002,
       "playerName": "Bills D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1794474702444
     },
@@ -18455,7 +18687,7 @@
       "teamId": 7,
       "playerId": 4575131,
       "playerName": "Jacory Croskey-Merritt",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795121239654
     },
@@ -18469,11 +18701,19 @@
     },
     {
       "teamId": 7,
-      "playerId": 4682648,
-      "playerName": "Malachi Fields",
+      "playerId": -16009,
+      "playerName": "Packers D/ST",
+      "lineupSlotId": 16,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797410647780
+    },
+    {
+      "teamId": 7,
+      "playerId": -16004,
+      "playerName": "Bengals D/ST",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1797015001111
+      "acquisitionDate": 1797410647781
     },
     {
       "teamId": 8,
@@ -18837,14 +19077,6 @@
     },
     {
       "teamId": 10,
-      "playerId": 4576297,
-      "playerName": "AJ Barner",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796216358255
-    },
-    {
-      "teamId": 10,
       "playerId": -16005,
       "playerName": "Browns D/ST",
       "lineupSlotId": 16,
@@ -18858,6 +19090,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796821448747
+    },
+    {
+      "teamId": 10,
+      "playerId": 3124679,
+      "playerName": "Jason Sanders",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797410647780
     }
   ],
   "currentRosterAsOfWeek": 15
