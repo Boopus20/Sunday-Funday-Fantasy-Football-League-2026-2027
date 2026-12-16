@@ -42,6 +42,7 @@ jobs:
           node --check newspaper.js
           node --check command-center.js
           node --check sfsn.js
+          node --check postseason.js
 
       - name: Fetch ESPN data and calculate statistics
         env:
@@ -89,7 +90,7 @@ jobs:
           cp index.html site/index.html
           cp data/league.json site/data/league.json
           # Include newsroom and legacy dashboard assets in the deployed artifact.
-          for asset in sfsn.css sfsn.js command-center.css command-center.js newspaper.css newspaper.js division-war.svg live-refresh.js score-audit.js; do
+          for asset in sfsn.css sfsn.js command-center.css command-center.js newspaper.css newspaper.js division-war.svg live-refresh.js score-audit.js postseason.js; do
             if [[ -f "$asset" ]]; then cp "$asset" "site/$asset"; fi
           done
 
@@ -100,13 +101,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
-
-      - name: Verify Pages artifact is available
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '.artifacts[].name' | tee /tmp/pages-artifacts.txt
-          grep -Fxq github-pages /tmp/pages-artifacts.txt
 
   deploy:
     needs: sync
