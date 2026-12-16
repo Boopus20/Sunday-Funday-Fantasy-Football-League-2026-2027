@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-15T19:24:07.669575+00:00"
+    "updatedAt": "2026-12-16T08:03:57.387289+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-15T19:24:07.669600+00:00",
+  "updatedAt": "2026-12-16T08:03:57.387317+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 1,
+      "transactionRecordCount": 2,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -5731,6 +5731,30 @@
       }
     ],
     "transactions": [
+      {
+        "id": "29602112-97a4-4b7d-9470-64f30e0ef4ce",
+        "type": "WAIVER",
+        "status": "CANCELED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4601080,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": null
+          },
+          {
+            "playerId": -16034,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": "Texans D/ST"
+          }
+        ]
+      },
       {
         "id": "94b7fead-7ade-4d9f-84c3-663e411d6b29",
         "type": "WAIVER",
