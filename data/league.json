@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-16T12:42:54.062226+00:00"
+    "updatedAt": "2026-12-16T18:56:55.236716+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-16T12:42:54.062272+00:00",
+  "updatedAt": "2026-12-16T18:56:55.236740+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 15,
+      "transactionRecordCount": 23,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -6016,6 +6016,30 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": "Texans D/ST"
+          }
+        ]
+      },
+      {
+        "id": "b09d96ae-8c82-4369-bf8c-02c19585e575",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16020,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "Jets D/ST"
+          },
+          {
+            "playerId": -16013,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Raiders D/ST"
           }
         ]
       }
@@ -18055,7 +18079,7 @@
       "teamId": 3,
       "playerId": 4241389,
       "playerName": "CeeDee Lamb",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -18087,7 +18111,7 @@
       "teamId": 3,
       "playerId": 4432620,
       "playerName": "Parker Washington",
-      "lineupSlotId": 21,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -18095,7 +18119,7 @@
       "teamId": 3,
       "playerId": 3916433,
       "playerName": "Jakobi Meyers",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -18127,7 +18151,7 @@
       "teamId": 3,
       "playerId": 4882093,
       "playerName": "Bhayshul Tuten",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -18170,14 +18194,6 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198004
-    },
-    {
-      "teamId": 3,
-      "playerId": 4912274,
-      "playerName": "Sione Vaki",
-      "lineupSlotId": 2,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796807198005
     },
     {
       "teamId": 3,
@@ -18583,7 +18599,7 @@
       "teamId": 7,
       "playerId": 4374302,
       "playerName": "Amon-Ra St. Brown",
-      "lineupSlotId": 4,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616249
     },
@@ -18615,7 +18631,7 @@
       "teamId": 7,
       "playerId": 4431611,
       "playerName": "Caleb Williams",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -18623,7 +18639,7 @@
       "teamId": 7,
       "playerId": 3139477,
       "playerName": "Patrick Mahomes",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183616250
     },
@@ -18655,7 +18671,7 @@
       "teamId": 7,
       "playerId": 2976212,
       "playerName": "Stefon Diggs",
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1793803146499
     },
@@ -18837,11 +18853,11 @@
     },
     {
       "teamId": 8,
-      "playerId": -16013,
-      "playerName": "Raiders D/ST",
+      "playerId": -16020,
+      "playerName": "Jets D/ST",
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796909699210
+      "acquisitionDate": 1797431865388
     },
     {
       "teamId": 9,
@@ -19047,7 +19063,7 @@
       "teamId": 10,
       "playerId": 3917232,
       "playerName": "Tyler Bass",
-      "lineupSlotId": 17,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1793196173045
     },
@@ -19095,7 +19111,7 @@
       "teamId": 10,
       "playerId": 3124679,
       "playerName": "Jason Sanders",
-      "lineupSlotId": 20,
+      "lineupSlotId": 17,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797410647780
     }
