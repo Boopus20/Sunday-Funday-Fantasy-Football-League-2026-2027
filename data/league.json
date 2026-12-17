@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-17T00:57:02.088025+00:00"
+    "updatedAt": "2026-12-17T07:19:14.216885+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-17T00:57:02.088048+00:00",
+  "updatedAt": "2026-12-17T07:19:14.216913+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 27,
+      "transactionRecordCount": 31,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -5968,6 +5968,30 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "f904c353-e536-4bf7-9d7f-bb9693f5f306",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 5220680,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Ted Hurst III"
+          },
+          {
+            "playerId": 3121023,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": "Dallas Goedert"
           }
         ]
       },
@@ -17983,7 +18007,7 @@
       "teamId": 2,
       "playerId": 4428331,
       "playerName": "Rashee Rice",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -18063,7 +18087,7 @@
       "teamId": 2,
       "playerId": 4869645,
       "playerName": "Caleb Douglas",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1789542364752
     },
@@ -18135,7 +18159,7 @@
       "teamId": 3,
       "playerId": 4432620,
       "playerName": "Parker Washington",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -18175,7 +18199,7 @@
       "teamId": 3,
       "playerId": 4882093,
       "playerName": "Bhayshul Tuten",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -18183,7 +18207,7 @@
       "teamId": 3,
       "playerId": 4685472,
       "playerName": "Tetairoa McMillan",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -18199,7 +18223,7 @@
       "teamId": 3,
       "playerId": 4362238,
       "playerName": "Chase Brown",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1796338156841
     },
@@ -18525,14 +18549,6 @@
     },
     {
       "teamId": 6,
-      "playerId": 3121023,
-      "playerName": "Dallas Goedert",
-      "lineupSlotId": 20,
-      "acquisitionType": "DRAFT",
-      "acquisitionDate": 1785183613422
-    },
-    {
-      "teamId": 6,
       "playerId": 4360310,
       "playerName": "Trevor Lawrence",
       "lineupSlotId": 20,
@@ -18618,6 +18634,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797456186567
+    },
+    {
+      "teamId": 6,
+      "playerId": 5220680,
+      "playerName": "Ted Hurst III",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797479599877
     },
     {
       "teamId": 7,
