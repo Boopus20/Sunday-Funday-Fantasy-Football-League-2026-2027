@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-16T18:56:55.236716+00:00"
+    "updatedAt": "2026-12-17T00:57:02.088025+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-16T18:56:55.236740+00:00",
+  "updatedAt": "2026-12-17T00:57:02.088048+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 23,
+      "transactionRecordCount": 27,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -5732,30 +5732,6 @@
     ],
     "transactions": [
       {
-        "id": "57d7ebcc-0705-4183-bbd6-4fd5837a67f9",
-        "type": "WAIVER",
-        "status": "FAILED_INVALIDPLAYERSOURCE",
-        "executionDate": null,
-        "processDate": 1797410647781,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16009,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 5,
-            "playerName": "Packers D/ST"
-          },
-          {
-            "playerId": 4242557,
-            "type": "DROP",
-            "fromTeamId": 5,
-            "toTeamId": 0,
-            "playerName": "Colby Parkinson"
-          }
-        ]
-      },
-      {
         "id": "9a205a28-f494-4c94-8801-bee035764b86",
         "type": "WAIVER",
         "status": "FAILED_INVALIDPLAYERSOURCE",
@@ -5780,26 +5756,26 @@
         ]
       },
       {
-        "id": "aeeebc66-a145-4b8c-abac-85fad779cc38",
+        "id": "57d7ebcc-0705-4183-bbd6-4fd5837a67f9",
         "type": "WAIVER",
-        "status": "EXECUTED",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
         "executionDate": null,
-        "processDate": 1797410647780,
+        "processDate": 1797410647781,
         "proposingTeamId": null,
         "items": [
           {
-            "playerId": 4601080,
+            "playerId": -16009,
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 5,
-            "playerName": "Raheim Sanders"
+            "playerName": "Packers D/ST"
           },
           {
-            "playerId": 3116389,
+            "playerId": 4242557,
             "type": "DROP",
             "fromTeamId": 5,
             "toTeamId": 0,
-            "playerName": null
+            "playerName": "Colby Parkinson"
           }
         ]
       },
@@ -5900,6 +5876,30 @@
         ]
       },
       {
+        "id": "aeeebc66-a145-4b8c-abac-85fad779cc38",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1797410647780,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4601080,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Raheim Sanders"
+          },
+          {
+            "playerId": 3116389,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
         "id": "058a5c23-5971-4eb7-a479-5301e929726f",
         "type": "WAIVER",
         "status": "FAILED_INVALIDPLAYERSOURCE",
@@ -5992,6 +5992,30 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": "Matt Gay"
+          }
+        ]
+      },
+      {
+        "id": "3d4f6a15-f6d8-41b6-bddc-1300abca3a1c",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4685555,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Nicholas Singleton"
+          },
+          {
+            "playerId": 4569682,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": null
           }
         ]
       },
@@ -17951,7 +17975,7 @@
       "teamId": 2,
       "playerId": 3929630,
       "playerName": "Saquon Barkley",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -17959,7 +17983,7 @@
       "teamId": 2,
       "playerId": 4428331,
       "playerName": "Rashee Rice",
-      "lineupSlotId": 4,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -17967,7 +17991,7 @@
       "teamId": 2,
       "playerId": 4361579,
       "playerName": "Javonte Williams",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -17975,7 +17999,7 @@
       "teamId": 2,
       "playerId": 4429615,
       "playerName": "Zay Flowers",
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -18031,7 +18055,7 @@
       "teamId": 2,
       "playerId": -16026,
       "playerName": "Seahawks D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -18063,7 +18087,7 @@
       "teamId": 2,
       "playerId": -16003,
       "playerName": "Bears D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198004
     },
@@ -18573,14 +18597,6 @@
     },
     {
       "teamId": 6,
-      "playerId": 4569682,
-      "playerName": "Audric Estime",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796840462546
-    },
-    {
-      "teamId": 6,
       "playerId": 4361529,
       "playerName": "Isiah Pacheco",
       "lineupSlotId": 20,
@@ -18594,6 +18610,14 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797410647780
+    },
+    {
+      "teamId": 6,
+      "playerId": 4685555,
+      "playerName": "Nicholas Singleton",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797456186567
     },
     {
       "teamId": 7,
