@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-17T15:05:34.662292+00:00"
+    "updatedAt": "2026-12-17T19:45:25.133010+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-17T15:05:34.662313+00:00",
+  "updatedAt": "2026-12-17T19:45:25.133039+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 35,
+      "transactionRecordCount": 36,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -19023,7 +19023,7 @@
       "teamId": 9,
       "playerId": -16012,
       "playerName": "Chiefs D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082204
     },
@@ -19031,7 +19031,7 @@
       "teamId": 9,
       "playerId": -16030,
       "playerName": "Jaguars D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796430880416
     },
