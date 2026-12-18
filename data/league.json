@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-18T18:07:40.001470+00:00"
+    "updatedAt": "2026-12-18T21:59:33.453948+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-18T18:07:40.001491+00:00",
+  "updatedAt": "2026-12-18T21:59:33.453970+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 38,
+      "transactionRecordCount": 39,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -18159,7 +18159,7 @@
       "teamId": 3,
       "playerId": 4432620,
       "playerName": "Parker Washington",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -18207,7 +18207,7 @@
       "teamId": 3,
       "playerId": 4685472,
       "playerName": "Tetairoa McMillan",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
