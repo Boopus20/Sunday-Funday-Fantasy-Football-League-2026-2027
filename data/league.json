@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-19T18:26:23.853779+00:00"
+    "updatedAt": "2026-12-19T22:09:56.217993+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-19T18:26:23.853815+00:00",
+  "updatedAt": "2026-12-19T22:09:56.218029+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 39,
+      "transactionRecordCount": 40,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -18935,7 +18935,7 @@
       "teamId": 9,
       "playerId": 3915416,
       "playerName": "DJ Moore",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -19007,7 +19007,7 @@
       "teamId": 9,
       "playerId": 4429795,
       "playerName": "Jahmyr Gibbs",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795675597301
     },
