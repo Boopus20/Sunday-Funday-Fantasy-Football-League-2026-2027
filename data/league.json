@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-20T13:20:04.410507+00:00"
+    "updatedAt": "2026-12-20T18:23:07.977672+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-20T13:20:04.410530+00:00",
+  "updatedAt": "2026-12-20T18:23:07.977692+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 41,
+      "transactionRecordCount": 42,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -5972,6 +5972,30 @@
         ]
       },
       {
+        "id": "845fe580-fefe-4f80-9f73-d574f72b6137",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4832800,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Denzel Boston"
+          },
+          {
+            "playerId": 4685555,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
         "id": "f904c353-e536-4bf7-9d7f-bb9693f5f306",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6032,7 +6056,7 @@
             "type": "ADD",
             "fromTeamId": 0,
             "toTeamId": 6,
-            "playerName": "Nicholas Singleton"
+            "playerName": null
           },
           {
             "playerId": 4569682,
@@ -18629,19 +18653,19 @@
     },
     {
       "teamId": 6,
-      "playerId": 4685555,
-      "playerName": "Nicholas Singleton",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1797456186567
-    },
-    {
-      "teamId": 6,
       "playerId": 5220680,
       "playerName": "Ted Hurst III",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797479599877
+    },
+    {
+      "teamId": 6,
+      "playerId": 4832800,
+      "playerName": "Denzel Boston",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1797788846810
     },
     {
       "teamId": 7,
