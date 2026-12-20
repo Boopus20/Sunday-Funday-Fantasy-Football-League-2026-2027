@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-19T22:09:56.217993+00:00"
+    "updatedAt": "2026-12-20T00:58:21.380763+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-19T22:09:56.218029+00:00",
+  "updatedAt": "2026-12-20T00:58:21.380791+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 40,
+      "transactionRecordCount": 41,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -18583,7 +18583,7 @@
       "teamId": 6,
       "playerId": 4685720,
       "playerName": "Bryce Young",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1789563587584
     },
@@ -18623,7 +18623,7 @@
       "teamId": 6,
       "playerId": 4429084,
       "playerName": "Anthony Richardson Sr.",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797410647780
     },
