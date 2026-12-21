@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-21T18:57:52.434682+00:00"
+    "updatedAt": "2026-12-21T22:55:39.855698+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-21T18:57:52.434705+00:00",
+  "updatedAt": "2026-12-21T22:55:39.855718+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 47,
+      "transactionRecordCount": 49,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
@@ -5780,30 +5780,6 @@
         ]
       },
       {
-        "id": "b246f60d-216b-4e18-aabb-5631600ba578",
-        "type": "WAIVER",
-        "status": "FAILED_INVALIDPLAYERSOURCE",
-        "executionDate": null,
-        "processDate": 1797410647780,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16009,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 8,
-            "playerName": "Packers D/ST"
-          },
-          {
-            "playerId": -16013,
-            "type": "DROP",
-            "fromTeamId": 8,
-            "toTeamId": 0,
-            "playerName": "Raiders D/ST"
-          }
-        ]
-      },
-      {
         "id": "80232a1d-04e7-4b76-b7ea-331c7667dc91",
         "type": "WAIVER",
         "status": "EXECUTED",
@@ -5828,30 +5804,6 @@
         ]
       },
       {
-        "id": "4237cbab-127d-4feb-8907-e5206546248a",
-        "type": "WAIVER",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": 1797410647780,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4429084,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 6,
-            "playerName": "Anthony Richardson Sr."
-          },
-          {
-            "playerId": 3128429,
-            "type": "DROP",
-            "fromTeamId": 6,
-            "toTeamId": 0,
-            "playerName": "Courtland Sutton"
-          }
-        ]
-      },
-      {
         "id": "4d23c1b4-796b-4c7b-9aad-a3578adccf34",
         "type": "WAIVER",
         "status": "EXECUTED",
@@ -5872,6 +5824,54 @@
             "fromTeamId": 10,
             "toTeamId": 0,
             "playerName": "AJ Barner"
+          }
+        ]
+      },
+      {
+        "id": "b246f60d-216b-4e18-aabb-5631600ba578",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1797410647780,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16009,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "Packers D/ST"
+          },
+          {
+            "playerId": -16013,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Raiders D/ST"
+          }
+        ]
+      },
+      {
+        "id": "4237cbab-127d-4feb-8907-e5206546248a",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1797410647780,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4429084,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Anthony Richardson Sr."
+          },
+          {
+            "playerId": 3128429,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": "Courtland Sutton"
           }
         ]
       },
@@ -5972,30 +5972,6 @@
         ]
       },
       {
-        "id": "845fe580-fefe-4f80-9f73-d574f72b6137",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4832800,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 6,
-            "playerName": "Denzel Boston"
-          },
-          {
-            "playerId": 4685555,
-            "type": "DROP",
-            "fromTeamId": 6,
-            "toTeamId": 0,
-            "playerName": null
-          }
-        ]
-      },
-      {
         "id": "f904c353-e536-4bf7-9d7f-bb9693f5f306",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6060,6 +6036,30 @@
           },
           {
             "playerId": 4569682,
+            "type": "DROP",
+            "fromTeamId": 6,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "845fe580-fefe-4f80-9f73-d574f72b6137",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4832800,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 6,
+            "playerName": "Denzel Boston"
+          },
+          {
+            "playerId": 4685555,
             "type": "DROP",
             "fromTeamId": 6,
             "toTeamId": 0,
