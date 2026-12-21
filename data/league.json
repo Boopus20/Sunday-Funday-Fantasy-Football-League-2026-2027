@@ -122,11 +122,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-21T13:16:23.340132+00:00"
+    "updatedAt": "2026-12-21T18:57:52.434682+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-21T13:16:23.340154+00:00",
+  "updatedAt": "2026-12-21T18:57:52.434705+00:00",
   "currentWeek": 15,
   "completedMatchups": 70,
   "completedWeeks": 14,
@@ -2510,7 +2510,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 43,
+      "transactionRecordCount": 47,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 217
     },
