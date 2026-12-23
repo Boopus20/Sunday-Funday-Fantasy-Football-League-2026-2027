@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-23T10:00:11.515197+00:00"
+    "updatedAt": "2026-12-23T17:17:34.267290+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-23T10:00:11.515219+00:00",
+  "updatedAt": "2026-12-23T17:17:34.267310+00:00",
   "currentWeek": 16,
   "completedMatchups": 74,
   "completedWeeks": 14,
@@ -2612,7 +2612,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 4,
+      "transactionRecordCount": 8,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 221
     },
@@ -6036,6 +6036,78 @@
             "fromTeamId": 5,
             "toTeamId": 0,
             "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "0060b6db-5e3b-4d37-8262-fd6fa4bb5ed3",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4887558,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Emanuel Wilson"
+          },
+          {
+            "playerId": 4710855,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "e08975ff-dd19-45f2-a0f1-adae09e988fd",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4699354,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Harrison Wallace III"
+          },
+          {
+            "playerId": 4038441,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "6ad1f423-d81d-4543-bf3b-7b65c98b7228",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16008,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "Lions D/ST"
+          },
+          {
+            "playerId": -16020,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Jets D/ST"
           }
         ]
       }
@@ -19133,22 +19205,6 @@
     },
     {
       "teamId": 5,
-      "playerId": 4710855,
-      "playerName": "Konata Mumpfield",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1794746364554
-    },
-    {
-      "teamId": 5,
-      "playerId": 4038441,
-      "playerName": "Justice Hill",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1795596392917
-    },
-    {
-      "teamId": 5,
       "playerId": 4239996,
       "playerName": "Travis Etienne Jr.",
       "lineupSlotId": 20,
@@ -19186,6 +19242,22 @@
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1798013057765
+    },
+    {
+      "teamId": 5,
+      "playerId": 4887558,
+      "playerName": "Emanuel Wilson",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1798044854796
+    },
+    {
+      "teamId": 5,
+      "playerId": 4699354,
+      "playerName": "Harrison Wallace III",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1798044875842
     },
     {
       "teamId": 6,
@@ -19581,11 +19653,11 @@
     },
     {
       "teamId": 8,
-      "playerId": -16020,
-      "playerName": "Jets D/ST",
+      "playerId": -16008,
+      "playerName": "Lions D/ST",
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1797431865388
+      "acquisitionDate": 1798046239097
     },
     {
       "teamId": 9,
@@ -19815,7 +19887,7 @@
       "teamId": 10,
       "playerId": -16005,
       "playerName": "Browns D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796408061204
     },
@@ -19839,7 +19911,7 @@
       "teamId": 10,
       "playerId": -16018,
       "playerName": "Saints D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1798013057766
     }
