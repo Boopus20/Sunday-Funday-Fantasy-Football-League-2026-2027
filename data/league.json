@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-23T02:21:11.497436+00:00"
+    "updatedAt": "2026-12-23T10:00:11.515197+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-23T02:21:11.497455+00:00",
+  "updatedAt": "2026-12-23T10:00:11.515219+00:00",
   "currentWeek": 16,
   "completedMatchups": 74,
   "completedWeeks": 14,
@@ -2346,9 +2346,11 @@
         15
       ],
       "weeksWithPartialRosters": [],
-      "errors": [],
+      "errors": [
+        "ESPN rejected all three paginated transaction filter variants"
+      ],
       "draftAvailable": true,
-      "transactionsAvailable": false,
+      "transactionsAvailable": true,
       "sampleScoreFields": {},
       "playersWithScores": 1350,
       "playersMissingScores": 0,
@@ -2597,11 +2599,21 @@
         {
           "filterVariant": 0,
           "offset": 0,
-          "count": 0
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 1,
+          "offset": 0,
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 2,
+          "offset": 0,
+          "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 0,
-      "transactionHistoryComplete": true,
+      "transactionRecordCount": 4,
+      "transactionHistoryComplete": false,
       "playerNamesResolved": 221
     },
     "lineupIQ": [
@@ -5930,7 +5942,104 @@
         "playerName": "Chase McLaughlin"
       }
     ],
-    "transactions": [],
+    "transactions": [
+      {
+        "id": "85b27974-aa7a-47b8-8f73-bd919bb5c348",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1798013057766,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16018,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Saints D/ST"
+          },
+          {
+            "playerId": 4432762,
+            "type": "DROP",
+            "fromTeamId": 10,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "e6101cb7-855c-485e-926a-915f60977d28",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1798013057765,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3116389,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Samaje Perine"
+          },
+          {
+            "playerId": 4429205,
+            "type": "DROP",
+            "fromTeamId": 10,
+            "toTeamId": 0,
+            "playerName": "Jordan Addison"
+          }
+        ]
+      },
+      {
+        "id": "307cdd6a-c7e9-492e-9f99-62398edcb09d",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1798013057765,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4241474,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Brian Robinson Jr."
+          },
+          {
+            "playerId": 4688813,
+            "type": "DROP",
+            "fromTeamId": 10,
+            "toTeamId": 0,
+            "playerName": "Josh Downs"
+          }
+        ]
+      },
+      {
+        "id": "e0d5d1f3-0544-4070-b9a9-4f95f6f141ad",
+        "type": "WAIVER",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": 1798013057764,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3116389,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Samaje Perine"
+          },
+          {
+            "playerId": 4601080,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      }
+    ],
     "weeklyPositions": [
       {
         "teamId": 1,
@@ -19072,11 +19181,11 @@
     },
     {
       "teamId": 5,
-      "playerId": 4601080,
-      "playerName": "Raheim Sanders",
+      "playerId": 3116389,
+      "playerName": "Samaje Perine",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1797410647780
+      "acquisitionDate": 1798013057765
     },
     {
       "teamId": 6,
@@ -19656,14 +19765,6 @@
     },
     {
       "teamId": 10,
-      "playerId": 4688813,
-      "playerName": "Josh Downs",
-      "lineupSlotId": 20,
-      "acquisitionType": "DRAFT",
-      "acquisitionDate": 1785183619130
-    },
-    {
-      "teamId": 10,
       "playerId": 4429205,
       "playerName": "Jordan Addison",
       "lineupSlotId": 20,
@@ -19720,19 +19821,27 @@
     },
     {
       "teamId": 10,
-      "playerId": 4432762,
-      "playerName": "Shedeur Sanders",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796821448747
-    },
-    {
-      "teamId": 10,
       "playerId": 3124679,
       "playerName": "Jason Sanders",
       "lineupSlotId": 17,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797410647780
+    },
+    {
+      "teamId": 10,
+      "playerId": 4241474,
+      "playerName": "Brian Robinson Jr.",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1798013057765
+    },
+    {
+      "teamId": 10,
+      "playerId": -16018,
+      "playerName": "Saints D/ST",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1798013057766
     }
   ],
   "currentRosterAsOfWeek": 16
