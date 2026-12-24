@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-24T17:44:58.789849+00:00"
+    "updatedAt": "2026-12-24T21:14:14.516014+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-24T17:44:58.789871+00:00",
+  "updatedAt": "2026-12-24T21:14:14.516036+00:00",
   "currentWeek": 16,
   "completedMatchups": 74,
   "completedWeeks": 14,
@@ -2612,7 +2612,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 12,
+      "transactionRecordCount": 15,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 221
     },
@@ -6058,6 +6058,30 @@
             "playerId": 4710855,
             "type": "DROP",
             "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "8e434992-7e9e-4450-a7bd-bec9f3f49c0d",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4883647,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Elic Ayomanor"
+          },
+          {
+            "playerId": 5081397,
+            "type": "DROP",
+            "fromTeamId": 1,
             "toTeamId": 0,
             "playerName": null
           }
@@ -18687,7 +18711,7 @@
       "teamId": 1,
       "playerId": 4871023,
       "playerName": "Carnell Tate",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795809086225
     },
@@ -18725,19 +18749,19 @@
     },
     {
       "teamId": 1,
-      "playerId": 5081397,
-      "playerName": "Dylan Sampson",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1796830771139
-    },
-    {
-      "teamId": 1,
       "playerId": 4686422,
       "playerName": "Xavier Hutchinson",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797040107621
+    },
+    {
+      "teamId": 1,
+      "playerId": 4883647,
+      "playerName": "Elic Ayomanor",
+      "lineupSlotId": 4,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1798136554624
     },
     {
       "teamId": 2,
