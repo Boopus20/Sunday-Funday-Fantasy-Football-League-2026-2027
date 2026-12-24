@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-24T10:33:22.873964+00:00"
+    "updatedAt": "2026-12-24T17:44:58.789849+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-24T10:33:22.873983+00:00",
+  "updatedAt": "2026-12-24T17:44:58.789871+00:00",
   "currentWeek": 16,
   "completedMatchups": 74,
   "completedWeeks": 14,
@@ -2612,7 +2612,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 8,
+      "transactionRecordCount": 12,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 221
     },
@@ -18935,7 +18935,7 @@
       "teamId": 3,
       "playerId": 2577417,
       "playerName": "Dak Prescott",
-      "lineupSlotId": 20,
+      "lineupSlotId": 0,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790698956994
     },
@@ -18967,7 +18967,7 @@
       "teamId": 3,
       "playerId": 4432577,
       "playerName": "C.J. Stroud",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1793780071074
     },
@@ -19167,7 +19167,7 @@
       "teamId": 5,
       "playerId": 4426385,
       "playerName": "Zach Charbonnet",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1791120862814
     },
@@ -19247,7 +19247,7 @@
       "teamId": 5,
       "playerId": 4887558,
       "playerName": "Emanuel Wilson",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
       "acquisitionDate": 1798044854796
     },
