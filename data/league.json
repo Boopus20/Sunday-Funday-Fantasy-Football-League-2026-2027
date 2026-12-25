@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-25T17:46:31.546015+00:00"
+    "updatedAt": "2026-12-25T22:55:57.127592+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-25T17:46:31.546035+00:00",
+  "updatedAt": "2026-12-25T22:55:57.127611+00:00",
   "currentWeek": 16,
   "completedMatchups": 74,
   "completedWeeks": 14,
@@ -2612,7 +2612,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 19,
+      "transactionRecordCount": 26,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 221
     },
@@ -5968,30 +5968,6 @@
         ]
       },
       {
-        "id": "e6101cb7-855c-485e-926a-915f60977d28",
-        "type": "WAIVER",
-        "status": "FAILED_INVALIDPLAYERSOURCE",
-        "executionDate": null,
-        "processDate": 1798013057765,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 3116389,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 10,
-            "playerName": "Samaje Perine"
-          },
-          {
-            "playerId": 4429205,
-            "type": "DROP",
-            "fromTeamId": 10,
-            "toTeamId": 0,
-            "playerName": "Jordan Addison"
-          }
-        ]
-      },
-      {
         "id": "307cdd6a-c7e9-492e-9f99-62398edcb09d",
         "type": "WAIVER",
         "status": "EXECUTED",
@@ -6012,6 +5988,30 @@
             "fromTeamId": 10,
             "toTeamId": 0,
             "playerName": "Josh Downs"
+          }
+        ]
+      },
+      {
+        "id": "e6101cb7-855c-485e-926a-915f60977d28",
+        "type": "WAIVER",
+        "status": "FAILED_INVALIDPLAYERSOURCE",
+        "executionDate": null,
+        "processDate": 1798013057765,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 3116389,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 10,
+            "playerName": "Samaje Perine"
+          },
+          {
+            "playerId": 4429205,
+            "type": "DROP",
+            "fromTeamId": 10,
+            "toTeamId": 0,
+            "playerName": "Jordan Addison"
           }
         ]
       },
@@ -6064,54 +6064,6 @@
         ]
       },
       {
-        "id": "8e434992-7e9e-4450-a7bd-bec9f3f49c0d",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": 4883647,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 1,
-            "playerName": "Elic Ayomanor"
-          },
-          {
-            "playerId": 5081397,
-            "type": "DROP",
-            "fromTeamId": 1,
-            "toTeamId": 0,
-            "playerName": null
-          }
-        ]
-      },
-      {
-        "id": "2aaaaf0e-de87-4306-b197-b69ca1e329ba",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16024,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 9,
-            "playerName": "Chargers D/ST"
-          },
-          {
-            "playerId": -16030,
-            "type": "DROP",
-            "fromTeamId": 9,
-            "toTeamId": 0,
-            "playerName": "Jaguars D/ST"
-          }
-        ]
-      },
-      {
         "id": "e08975ff-dd19-45f2-a0f1-adae09e988fd",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6156,6 +6108,54 @@
             "fromTeamId": 8,
             "toTeamId": 0,
             "playerName": "Jets D/ST"
+          }
+        ]
+      },
+      {
+        "id": "8e434992-7e9e-4450-a7bd-bec9f3f49c0d",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4883647,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Elic Ayomanor"
+          },
+          {
+            "playerId": 5081397,
+            "type": "DROP",
+            "fromTeamId": 1,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "2aaaaf0e-de87-4306-b197-b69ca1e329ba",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16024,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 9,
+            "playerName": "Chargers D/ST"
+          },
+          {
+            "playerId": -16030,
+            "type": "DROP",
+            "fromTeamId": 9,
+            "toTeamId": 0,
+            "playerName": "Jaguars D/ST"
           }
         ]
       }
@@ -18879,7 +18879,7 @@
       "teamId": 2,
       "playerId": -16026,
       "playerName": "Seahawks D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -18895,7 +18895,7 @@
       "teamId": 2,
       "playerId": -16027,
       "playerName": "Buccaneers D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795194372784
     },
@@ -19063,7 +19063,7 @@
       "teamId": 4,
       "playerId": 16737,
       "playerName": "Mike Evans",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183615037
     },
@@ -19119,7 +19119,7 @@
       "teamId": 4,
       "playerId": 4711533,
       "playerName": "Ollie Gordon II",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1790755002662
     },
@@ -19151,7 +19151,7 @@
       "teamId": 4,
       "playerId": 4373678,
       "playerName": "Khalil Shakir",
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "acquisitionType": "ADD",
       "acquisitionDate": 1794400857453
     },
@@ -19839,7 +19839,7 @@
       "teamId": 10,
       "playerId": 4430807,
       "playerName": "Bijan Robinson",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619129
     },
@@ -19951,7 +19951,7 @@
       "teamId": 10,
       "playerId": 4241474,
       "playerName": "Brian Robinson Jr.",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
       "acquisitionDate": 1798013057765
     },
