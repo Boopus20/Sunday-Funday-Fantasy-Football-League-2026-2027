@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-25T12:40:54.091767+00:00"
+    "updatedAt": "2026-12-25T17:46:31.546015+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-25T12:40:54.091791+00:00",
+  "updatedAt": "2026-12-25T17:46:31.546035+00:00",
   "currentWeek": 16,
   "completedMatchups": 74,
   "completedWeeks": 14,
@@ -2612,7 +2612,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 17,
+      "transactionRecordCount": 19,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 221
     },
@@ -6084,6 +6084,30 @@
             "fromTeamId": 1,
             "toTeamId": 0,
             "playerName": null
+          }
+        ]
+      },
+      {
+        "id": "2aaaaf0e-de87-4306-b197-b69ca1e329ba",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16024,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 9,
+            "playerName": "Chargers D/ST"
+          },
+          {
+            "playerId": -16030,
+            "type": "DROP",
+            "fromTeamId": 9,
+            "toTeamId": 0,
+            "playerName": "Jaguars D/ST"
           }
         ]
       },
@@ -19805,11 +19829,11 @@
     },
     {
       "teamId": 9,
-      "playerId": -16030,
-      "playerName": "Jaguars D/ST",
+      "playerId": -16024,
+      "playerName": "Chargers D/ST",
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796430880416
+      "acquisitionDate": 1798217868945
     },
     {
       "teamId": 10,
@@ -19831,7 +19855,7 @@
       "teamId": 10,
       "playerId": 4612826,
       "playerName": "Ladd McConkey",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
@@ -19839,7 +19863,7 @@
       "teamId": 10,
       "playerId": 4685278,
       "playerName": "Luther Burden III",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183619130
     },
