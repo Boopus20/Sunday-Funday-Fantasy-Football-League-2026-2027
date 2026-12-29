@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-29T09:37:26.897338+00:00"
+    "updatedAt": "2026-12-29T18:01:39.619778+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-29T09:37:26.897362+00:00",
+  "updatedAt": "2026-12-29T18:01:39.619800+00:00",
   "currentWeek": 17,
   "completedMatchups": 79,
   "completedWeeks": 15,
@@ -2438,9 +2438,11 @@
         16
       ],
       "weeksWithPartialRosters": [],
-      "errors": [],
+      "errors": [
+        "ESPN rejected all three paginated transaction filter variants"
+      ],
       "draftAvailable": true,
-      "transactionsAvailable": false,
+      "transactionsAvailable": true,
       "sampleScoreFields": {},
       "playersWithScores": 1439,
       "playersMissingScores": 0,
@@ -2700,11 +2702,21 @@
         {
           "filterVariant": 0,
           "offset": 0,
-          "count": 0
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 1,
+          "offset": 0,
+          "error": "HTTP Error 400: "
+        },
+        {
+          "filterVariant": 2,
+          "offset": 0,
+          "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 0,
-      "transactionHistoryComplete": true,
+      "transactionRecordCount": 2,
+      "transactionHistoryComplete": false,
       "playerNamesResolved": 224
     },
     "lineupIQ": [
@@ -19569,7 +19581,7 @@
       "teamId": 2,
       "playerId": -16026,
       "playerName": "Seahawks D/ST",
-      "lineupSlotId": 20,
+      "lineupSlotId": 16,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -19585,7 +19597,7 @@
       "teamId": 2,
       "playerId": -16027,
       "playerName": "Buccaneers D/ST",
-      "lineupSlotId": 16,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1795194372784
     },
@@ -19969,7 +19981,7 @@
       "teamId": 5,
       "playerId": 4430871,
       "playerName": "Sean Tucker",
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797410647779
     },
@@ -19985,7 +19997,7 @@
       "teamId": 5,
       "playerId": 4887558,
       "playerName": "Emanuel Wilson",
-      "lineupSlotId": 2,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1798044854796
     },
