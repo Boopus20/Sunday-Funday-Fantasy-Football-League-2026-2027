@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-30T15:11:10.705314+00:00"
+    "updatedAt": "2026-12-30T21:24:52.908427+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-30T15:11:10.705342+00:00",
+  "updatedAt": "2026-12-30T21:24:52.908449+00:00",
   "currentWeek": 17,
   "completedMatchups": 79,
   "completedWeeks": 15,
@@ -2715,7 +2715,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 2,
+      "transactionRecordCount": 3,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 224
     },
@@ -6149,7 +6149,32 @@
         "playerName": "Chase McLaughlin"
       }
     ],
-    "transactions": [],
+    "transactions": [
+      {
+        "id": "ab2aa136-750a-4b4c-8dc2-367bec761489",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4912274,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 9,
+            "playerName": "Sione Vaki"
+          },
+          {
+            "playerId": -16024,
+            "type": "DROP",
+            "fromTeamId": 9,
+            "toTeamId": 0,
+            "playerName": "Chargers D/ST"
+          }
+        ]
+      }
+    ],
     "weeklyPositions": [
       {
         "teamId": 1,
@@ -20531,11 +20556,11 @@
     },
     {
       "teamId": 9,
-      "playerId": -16024,
-      "playerName": "Chargers D/ST",
+      "playerId": 4912274,
+      "playerName": "Sione Vaki",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1798217868945
+      "acquisitionDate": 1798661405778
     },
     {
       "teamId": 10,
