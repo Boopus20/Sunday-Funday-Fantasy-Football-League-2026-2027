@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-31T10:56:15.734868+00:00"
+    "updatedAt": "2026-12-31T18:46:07.750351+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-31T10:56:15.734894+00:00",
+  "updatedAt": "2026-12-31T18:46:07.750374+00:00",
   "currentWeek": 17,
   "completedMatchups": 79,
   "completedWeeks": 15,
@@ -2715,7 +2715,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 3,
+      "transactionRecordCount": 4,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 224
     },
@@ -19942,7 +19942,7 @@
       "teamId": 5,
       "playerId": 4426385,
       "playerName": "Zach Charbonnet",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1791120862814
     },
@@ -20022,7 +20022,7 @@
       "teamId": 5,
       "playerId": 4887558,
       "playerName": "Emanuel Wilson",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1798044854796
     },
