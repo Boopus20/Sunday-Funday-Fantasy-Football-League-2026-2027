@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-31T18:46:07.750351+00:00"
+    "updatedAt": "2026-12-31T21:49:05.395313+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-31T18:46:07.750374+00:00",
+  "updatedAt": "2026-12-31T21:49:05.395335+00:00",
   "currentWeek": 17,
   "completedMatchups": 79,
   "completedWeeks": 15,
@@ -2715,7 +2715,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 4,
+      "transactionRecordCount": 5,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 224
     },
@@ -6150,6 +6150,30 @@
       }
     ],
     "transactions": [
+      {
+        "id": "27370eb3-1101-4668-8f69-99053f6021ad",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16014,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "Rams D/ST"
+          },
+          {
+            "playerId": -16008,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Lions D/ST"
+          }
+        ]
+      },
       {
         "id": "ab2aa136-750a-4b4c-8dc2-367bec761489",
         "type": "FREEAGENT",
@@ -20428,11 +20452,11 @@
     },
     {
       "teamId": 8,
-      "playerId": -16008,
-      "playerName": "Lions D/ST",
+      "playerId": -16014,
+      "playerName": "Rams D/ST",
       "lineupSlotId": 16,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1798046239097
+      "acquisitionDate": 1798750560887
     },
     {
       "teamId": 9,
