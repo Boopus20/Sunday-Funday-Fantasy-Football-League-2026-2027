@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2027-01-01T17:25:45.248705+00:00"
+    "updatedAt": "2027-01-01T23:38:51.943616+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2027-01-01T17:25:45.248725+00:00",
+  "updatedAt": "2027-01-01T23:38:51.943637+00:00",
   "currentWeek": 17,
   "completedMatchups": 79,
   "completedWeeks": 15,
@@ -2715,7 +2715,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 13,
+      "transactionRecordCount": 20,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 224
     },
@@ -6195,6 +6195,54 @@
             "fromTeamId": 9,
             "toTeamId": 0,
             "playerName": "Chargers D/ST"
+          }
+        ]
+      },
+      {
+        "id": "7f94317f-1a2e-44b2-87c5-ff58f5ea3b1f",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 5083754,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 9,
+            "playerName": "Ryan Flournoy"
+          },
+          {
+            "playerId": 4912274,
+            "type": "DROP",
+            "fromTeamId": 9,
+            "toTeamId": 0,
+            "playerName": "Sione Vaki"
+          }
+        ]
+      },
+      {
+        "id": "91444509-192c-4f4d-9848-654804fb3bbf",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 2969939,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 1,
+            "playerName": "Jameis Winston"
+          },
+          {
+            "playerId": 4686422,
+            "type": "DROP",
+            "fromTeamId": 1,
+            "toTeamId": 0,
+            "playerName": null
           }
         ]
       },
@@ -19566,7 +19614,7 @@
       "teamId": 1,
       "playerId": 4688380,
       "playerName": "Cam Ward",
-      "lineupSlotId": 0,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796200082203
     },
@@ -19596,19 +19644,19 @@
     },
     {
       "teamId": 1,
-      "playerId": 4686422,
-      "playerName": "Xavier Hutchinson",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1797040107621
-    },
-    {
-      "teamId": 1,
       "playerId": 4883647,
       "playerName": "Elic Ayomanor",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1798136554624
+    },
+    {
+      "teamId": 1,
+      "playerId": 2969939,
+      "playerName": "Jameis Winston",
+      "lineupSlotId": 0,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1798842434869
     },
     {
       "teamId": 2,
@@ -19750,7 +19798,7 @@
       "teamId": 3,
       "playerId": 4241389,
       "playerName": "CeeDee Lamb",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183611589
     },
@@ -19862,7 +19910,7 @@
       "teamId": 3,
       "playerId": 4600981,
       "playerName": "Pat Bryant",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198004
     },
@@ -20558,7 +20606,7 @@
       "teamId": 9,
       "playerId": 3915416,
       "playerName": "DJ Moore",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -20566,7 +20614,7 @@
       "teamId": 9,
       "playerId": 4047650,
       "playerName": "DK Metcalf",
-      "lineupSlotId": 20,
+      "lineupSlotId": 4,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -20582,7 +20630,7 @@
       "teamId": 9,
       "playerId": 4429059,
       "playerName": "Woody Marks",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -20598,7 +20646,7 @@
       "teamId": 9,
       "playerId": 4241478,
       "playerName": "DeVonta Smith",
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790821502653
     },
@@ -20652,11 +20700,11 @@
     },
     {
       "teamId": 9,
-      "playerId": 4912274,
-      "playerName": "Sione Vaki",
+      "playerId": 5083754,
+      "playerName": "Ryan Flournoy",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1798661405778
+      "acquisitionDate": 1798842487075
     },
     {
       "teamId": 10,
