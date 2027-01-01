@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-31T21:49:05.395313+00:00"
+    "updatedAt": "2027-01-01T00:36:11.966343+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2026-12-31T21:49:05.395335+00:00",
+  "updatedAt": "2027-01-01T00:36:11.966367+00:00",
   "currentWeek": 17,
   "completedMatchups": 79,
   "completedWeeks": 15,
@@ -2715,7 +2715,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 5,
+      "transactionRecordCount": 9,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 224
     },
@@ -6151,6 +6151,30 @@
     ],
     "transactions": [
       {
+        "id": "88bd222a-2417-4a90-b434-c1b3185508ba",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4710855,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Konata Mumpfield"
+          },
+          {
+            "playerId": 3116389,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
+          }
+        ]
+      },
+      {
         "id": "27370eb3-1101-4668-8f69-99053f6021ad",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6195,6 +6219,54 @@
             "fromTeamId": 9,
             "toTeamId": 0,
             "playerName": "Chargers D/ST"
+          }
+        ]
+      },
+      {
+        "id": "b164b0d9-fc5f-413a-a60e-c663bc673576",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4038441,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 2,
+            "playerName": "Justice Hill"
+          },
+          {
+            "playerId": 4430539,
+            "type": "DROP",
+            "fromTeamId": 2,
+            "toTeamId": 0,
+            "playerName": "Brenton Strange"
+          }
+        ]
+      },
+      {
+        "id": "24d9ed0d-8b3c-49a0-8263-2f07ef163d73",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": 4696044,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 5,
+            "playerName": "Kaelon Black"
+          },
+          {
+            "playerId": 4699354,
+            "type": "DROP",
+            "fromTeamId": 5,
+            "toTeamId": 0,
+            "playerName": null
           }
         ]
       }
@@ -19542,7 +19614,7 @@
       "teamId": 2,
       "playerId": 3117251,
       "playerName": "Christian McCaffrey",
-      "lineupSlotId": 2,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183610749
     },
@@ -19668,11 +19740,11 @@
     },
     {
       "teamId": 2,
-      "playerId": 4430539,
-      "playerName": "Brenton Strange",
-      "lineupSlotId": 20,
+      "playerId": 4038441,
+      "playerName": "Justice Hill",
+      "lineupSlotId": 2,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1796963231705
+      "acquisitionDate": 1798760588865
     },
     {
       "teamId": 3,
@@ -20036,14 +20108,6 @@
     },
     {
       "teamId": 5,
-      "playerId": 3116389,
-      "playerName": "Samaje Perine",
-      "lineupSlotId": 20,
-      "acquisitionType": "ADD",
-      "acquisitionDate": 1798013057765
-    },
-    {
-      "teamId": 5,
       "playerId": 4887558,
       "playerName": "Emanuel Wilson",
       "lineupSlotId": 20,
@@ -20052,11 +20116,19 @@
     },
     {
       "teamId": 5,
-      "playerId": 4699354,
-      "playerName": "Harrison Wallace III",
+      "playerId": 4696044,
+      "playerName": "Kaelon Black",
       "lineupSlotId": 20,
       "acquisitionType": "ADD",
-      "acquisitionDate": 1798044875842
+      "acquisitionDate": 1798760590715
+    },
+    {
+      "teamId": 5,
+      "playerId": 4710855,
+      "playerName": "Konata Mumpfield",
+      "lineupSlotId": 20,
+      "acquisitionType": "ADD",
+      "acquisitionDate": 1798760778248
     },
     {
       "teamId": 6,
