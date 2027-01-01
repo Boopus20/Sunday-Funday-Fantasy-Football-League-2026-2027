@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2027-01-01T08:20:36.621402+00:00"
+    "updatedAt": "2027-01-01T17:25:45.248705+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2027-01-01T08:20:36.621426+00:00",
+  "updatedAt": "2027-01-01T17:25:45.248725+00:00",
   "currentWeek": 17,
   "completedMatchups": 79,
   "completedWeeks": 15,
@@ -2715,7 +2715,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 9,
+      "transactionRecordCount": 13,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 224
     },
@@ -6175,30 +6175,6 @@
         ]
       },
       {
-        "id": "27370eb3-1101-4668-8f69-99053f6021ad",
-        "type": "FREEAGENT",
-        "status": "EXECUTED",
-        "executionDate": null,
-        "processDate": null,
-        "proposingTeamId": null,
-        "items": [
-          {
-            "playerId": -16014,
-            "type": "ADD",
-            "fromTeamId": 0,
-            "toTeamId": 8,
-            "playerName": "Rams D/ST"
-          },
-          {
-            "playerId": -16008,
-            "type": "DROP",
-            "fromTeamId": 8,
-            "toTeamId": 0,
-            "playerName": "Lions D/ST"
-          }
-        ]
-      },
-      {
         "id": "ab2aa136-750a-4b4c-8dc2-367bec761489",
         "type": "FREEAGENT",
         "status": "EXECUTED",
@@ -6219,6 +6195,30 @@
             "fromTeamId": 9,
             "toTeamId": 0,
             "playerName": "Chargers D/ST"
+          }
+        ]
+      },
+      {
+        "id": "27370eb3-1101-4668-8f69-99053f6021ad",
+        "type": "FREEAGENT",
+        "status": "EXECUTED",
+        "executionDate": null,
+        "processDate": null,
+        "proposingTeamId": null,
+        "items": [
+          {
+            "playerId": -16014,
+            "type": "ADD",
+            "fromTeamId": 0,
+            "toTeamId": 8,
+            "playerName": "Rams D/ST"
+          },
+          {
+            "playerId": -16008,
+            "type": "DROP",
+            "fromTeamId": 8,
+            "toTeamId": 0,
+            "playerName": "Lions D/ST"
           }
         ]
       },
@@ -19510,7 +19510,7 @@
       "teamId": 1,
       "playerId": 3953687,
       "playerName": "Brandon Aubrey",
-      "lineupSlotId": 17,
+      "lineupSlotId": 20,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1790698956994
     },
@@ -19526,7 +19526,7 @@
       "teamId": 1,
       "playerId": 4429096,
       "playerName": "Blake Corum",
-      "lineupSlotId": 20,
+      "lineupSlotId": 2,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1792642500622
     },
@@ -19550,7 +19550,7 @@
       "teamId": 1,
       "playerId": 4361050,
       "playerName": "Isaiah Likely",
-      "lineupSlotId": 20,
+      "lineupSlotId": 6,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1795559167615
     },
@@ -19574,7 +19574,7 @@
       "teamId": 1,
       "playerId": 4569173,
       "playerName": "Rhamondre Stevenson",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "TRADE",
       "acquisitionDate": 1796338156841
     },
@@ -19582,7 +19582,7 @@
       "teamId": 1,
       "playerId": 4258620,
       "playerName": "Andre Szmyt",
-      "lineupSlotId": 20,
+      "lineupSlotId": 17,
       "acquisitionType": "ADD",
       "acquisitionDate": 1796807198003
     },
@@ -19598,7 +19598,7 @@
       "teamId": 1,
       "playerId": 4686422,
       "playerName": "Xavier Hutchinson",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "ADD",
       "acquisitionDate": 1797040107621
     },
