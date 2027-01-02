@@ -133,11 +133,11 @@
         ]
       }
     ],
-    "updatedAt": "2027-01-01T23:38:51.943616+00:00"
+    "updatedAt": "2027-01-02T06:17:13.546844+00:00"
   },
   "leagueId": "204112345",
   "season": 2026,
-  "updatedAt": "2027-01-01T23:38:51.943637+00:00",
+  "updatedAt": "2027-01-02T06:17:13.546872+00:00",
   "currentWeek": 17,
   "completedMatchups": 79,
   "completedWeeks": 15,
@@ -2715,7 +2715,7 @@
           "error": "HTTP Error 400: "
         }
       ],
-      "transactionRecordCount": 20,
+      "transactionRecordCount": 21,
       "transactionHistoryComplete": false,
       "playerNamesResolved": 224
     },
@@ -20630,7 +20630,7 @@
       "teamId": 9,
       "playerId": 4429059,
       "playerName": "Woody Marks",
-      "lineupSlotId": 23,
+      "lineupSlotId": 20,
       "acquisitionType": "DRAFT",
       "acquisitionDate": 1785183617524
     },
@@ -20702,7 +20702,7 @@
       "teamId": 9,
       "playerId": 5083754,
       "playerName": "Ryan Flournoy",
-      "lineupSlotId": 20,
+      "lineupSlotId": 23,
       "acquisitionType": "ADD",
       "acquisitionDate": 1798842487075
     },
